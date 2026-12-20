@@ -1,0 +1,18 @@
+# MATLAB autosave and temporary files
+*.asv
+*.m~
+*.mat~
+
+# Compiled MEX binaries
+*.mex*
+
+# MATLAB App / Simulink artifacts
+*.slxc
+slprj/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
