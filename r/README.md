@@ -5,5 +5,5 @@ This directory will house the installable R package translating Prof. Tony E. Sm
 Once implemented, it will be installable directly from GitHub via:
 
 ```r
-remotes::install_github("<your-username>/ese502spatial", subdir = "r")
+remotes::install_github("kaloklee/ese502spatial", subdir = "r")
 ```

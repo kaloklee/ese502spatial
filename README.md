@@ -19,7 +19,7 @@ All original MATLAB routines, accompanying datasets, and lecture notes are the w
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/ese502spatial.git
+   git clone https://github.com/kaloklee/ese502spatial.git
    ```
 2. Open MATLAB and add the `matlab/` directory to your MATLAB path:
    ```matlab
