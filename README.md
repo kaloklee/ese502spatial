@@ -12,7 +12,7 @@ All original MATLAB routines, accompanying datasets, and lecture notes are the w
 
 - `matlab/` — Original MATLAB (`.m`) routines from the course and notebook (502 files, preserved as-is)
 - `data/` — Accompanying spatial datasets *(to be added)*
-- `notes/` — Course lecture note PDFs *(to be added)*
+- `notes/` — Archived PDF chapters from Prof. Smith's *Notebook on Spatial Data Analysis* (34 PDFs; see [notes/README.md](notes/README.md))
 - `r/` — Upcoming installable R package translating the MATLAB functions into R
 
 ## Getting Started (MATLAB)
