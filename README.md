@@ -16,7 +16,8 @@ All original MATLAB routines, accompanying datasets, and lecture notes are the w
 - `matlab/` — Original MATLAB routines from the course and notebook (556 `.m` files + 2 `.fig` files from Prof. Smith's official student archive `MATLAB_1.zip` plus unique legacy routines, preserved as-is)
 - `data/` — Course datasets organized by software (see [data/README.md](data/README.md)):
   - `data/matlab/` — 16 MATLAB (`.mat`) workspaces
-  - `data/arcmap/` — ArcMap `.mxd` projects and shapefiles *(opening `.mxd` requires licensed ArcGIS/ArcMap; `.shp` files can also be read in R/QGIS)*
+  - `data/shapefiles/` — Standalone copies of all 69 ESRI shapefile layers (`.shp`/`.shx`/`.dbf`/`.prj`/`.cpg`) by study area, ready for R (`sf`) or QGIS
+  - `data/arcmap/` — Complete ArcMap `.mxd` project folders preserved intact *(opening `.mxd` requires licensed ArcGIS/ArcMap)*
   - `data/jmp/` — JMP `.jmp` data tables *(requires licensed JMP software)*
 - `notes/` — Archived PDF chapters from Prof. Smith's *Notebook on Spatial Data Analysis* (34 PDFs; see [notes/README.md](notes/README.md)) plus TA assignment notes in `notes/assignments/`
 - `r/` — Upcoming installable R package translating the MATLAB functions into R
