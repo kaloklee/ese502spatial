@@ -1,9 +1,9 @@
-function C = centroids(bnd)
+function [C,A] = centroids_area(bnd)
 
 %CENTROIDS takes a boundary file in standard format (below) and outputs 
-%          the (approximate) centroid coordinates. 
+%          the centroid coordinates and areas of these polygons . 
 
-%Written by: TONY E. SMITH, April 21, 2002
+%Written by: TONY E. SMITH, December 7, 2013
 
 % INPUT: X = (n:2) matrix describing boundaries of k polygons in the form:
 %
@@ -33,6 +33,8 @@ n = size(Z,1);
 
 C = zeros(n:2);
 
+A = zeros(n:1);
+
 for i = 1:n
    
    n1 = Z(i,1);
@@ -41,7 +43,7 @@ for i = 1:n
    
    x_num = 0;
    y_num = 0;
-   denom = 0;
+   area = 0;
    
    for j = n1:n2-1 %note: bnd(n2,:) = bnd(n1,:)
       
@@ -50,15 +52,18 @@ for i = 1:n
       x2 = bnd(j+1,1);
       y2 = bnd(j+1,2);
       
-      len = sqrt((x1-x2)^2 + (y1-y2)^2);
+%     diff = (x1*y2 - x2*y1);
+      diff = (x1*y1 - x1*y2);  %clockwise sign correction
       
-      x_num = x_num + len*(x1 + x2)/2;
-      y_num = y_num + len*(y1 + y2)/2;
-      denom = denom + len;
+      x_num = x_num + diff*(x1 + x2);
+      y_num = y_num + diff*(y1 + y2);
+      area = area + diff/2;
       
    end
    
-   C(i,1) = x_num/denom;
-   C(i,2) = y_num/denom;   
+   C(i,1) = (1/6)*x_num/area;
+   C(i,2) = (1/6)*y_num/area;   
+   A(i) = area;
+   
       
 end

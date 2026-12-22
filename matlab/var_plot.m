@@ -13,7 +13,7 @@ D = DAT{2} ;
 
 G = DAT{3} ;
 
-plot(D,G,'.','MarkerSize',15) ;
+plot(D,G,'.','MarkerSize',16) ;
 
 hold on ;
 

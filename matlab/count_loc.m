@@ -7,7 +7,7 @@ function C = count_loc(loc,ref,D)
 
 % INPUTS:
 %     (i)   loc  = file of point locations (xi,yi), i=1:N
-%		(ii)  ref  = file of reference locations (xk,yk), k =1:n
+%	  (ii)  ref  = file of reference locations (xk,yk), k =1:n
 %     (iii) D    = vector of specified distance values
 %
 % OUTPUTS: DAT = (n:b) vector containing Point Counts

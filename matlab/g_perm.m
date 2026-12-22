@@ -102,10 +102,17 @@ end
 
 %Prepare Screen Output
 
-TABLE(1,:) = {'INDEX','VALUE','PROB'}; %Column labels
+%Make Value-Range Display
+   
+info.cnames = strvcat('VALUE','PROB');
+info.rnames = strvcat('INDEX','G','G*');
+  
+mat = OUT;
 
-TABLE(2:3,1) = {'G','G*'};  %Row labels
+disp(' ');
+disp('SPATIAL CONCENTRATION RESULTS');
+disp(' ');
 
-TABLE(2:3,2:3) = num2cell(OUT);
+mprint_new(mat,info) %Display Regression Results
 
-CLUSTERING_RESULTS = TABLE
+

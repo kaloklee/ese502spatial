@@ -1,10 +1,10 @@
 function W = dist_wts(L,info)
 
 %DIST_WTS computes a variety of weight matrices as functions of 
-%         pairwise distances between centroids.All matrices are 
-%         row normalized.
+%         pairwise distances between centroids. Additional normalizing
+%         options are also available.
 
-%Written by: TONY E. SMITH, 3/28/98 [modified 6/1/09]
+%Written by: TONY E. SMITH, 6/1/09
 
 %INPUTS: L = (Nx2) coordinate matrix (Xi,Yi),i=1:N
 %
@@ -12,13 +12,13 @@ function W = dist_wts(L,info)
 %
 %             info.type: specifies the TYPE of weight matrix desired. 
 %                        
-%             info.type = 1  yields the nearest-neighbor matrix, W, with 
-%                       Wij > 0 denoting that j is a nearest neighbor
-%                       of i. 
+%             info.type = [1,k] yields the first k nearest-neighbor matrix, W,
+%                       with Wij = 1 denoting that j is one of the first k
+%                       nearest neighbors of i. 
 %
-%             info.type = 2  yields a SYMMETRIC nearest-neighbor matrix, W,
-%                        Wij > 0 iff either i or j is a nearest neighbor 
-%                        of the other.
+%             info.type = [2,k] yields a SYMMETRIC version of type 1, where 
+%                       Wij > 1 iff either i or j is one of the first k 
+%                       nearest neighbors of the other.
 %
 %             info.type = [3,d,s]  yields a matrix indicating all neighbors, j, 
 %                              within distance d of i. To include i in the 
@@ -73,34 +73,47 @@ u = ones(N,1); %Unit column vector
 
 W = sparse(N,N) ;
 
-if info.type == 1
+if (info.type(1) == 1)|(info.type(1) == 2)
    
-   D = D + diag(D*u); %Eliminate diagonal elements as n-neighbors.   
+    D = D + diag(D*u); %Eliminate diagonal elements as n-neighbors.   
+         
+    k = info.type(2);
+
+    if max(k,N)==k 
+
+       error('k is too big for data set'); 
+
+    end
+
+    % Make neighbors
     
-   D = D - min(D')'*u' ; %Substract Row min from each element(nearest
-                         %neighbors are now exactly the zero elements).
-   
-   D = spones(sparse(D + eye(N))); %Converts all nonzero elements to ones
-   								   %(adding Identity matrix preserves the
-                                   %dimension of the sparse matrix). 
-   
-   W = sparse(u*u' - D) ; %Leaves ones in exactly the n-neighbor positions.        
+    for i = 1:N
+      
+        Di = D(i,:);  % Distances from i to all
+        
+        Di(i)= max(Di) + 1 ; %Eliminate diagonal elements as n-neighbors.
+                  
+        List = zeros(N,2);
+        
+        List(:,1) = [1:N]' ;
+        
+        List(:,2) = Di ;
+
+        List = sortrows(List,2) ; %orders distances to i
+
+        Rows = List(1:k,1)';   
+
+        W(i,Rows) = 1;         
+
+    end
     
-elseif info.type == 2
-   
-   D = D + diag(D*u); %Eliminate diagonal elements as n-neighbors.   
-    
-   D = D - min(D')'*u' ; %Substract Row min from each element(nearest
-                         %neighbors are now exactly the zero elements).
-   
-   D = spones(sparse(D + eye(N))); %Converts all nonzero elements to ones
-   								   %(adding Identity matrix preserves the
-                                   %dimension of the sparse matrix). 
-   
-   D = sparse(u*u' - D) ; %Leaves ones in exactly the n-neighbor positions.
-   
-   W = max(D,D') ; %SYMMETRIZES the matrix D so Dij = 1 iff either i or j
-                   %is a nearest neighbor of the other. 
+       
+    if info.type(1) == 2 % Symmetrize W
+        
+        W = real( W + W' > 0 ); % Wij = 1 iff Wij + Wji > 0
+        
+    end       
+        
 
 elseif info.type(1) == 3
     

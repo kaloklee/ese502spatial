@@ -100,23 +100,23 @@ axis image
 
 hold on;
 
-plot(z,upper,'r');
+plot(z,upper,'r-');
 
 hold on;
 
-plot(z,lower,'r');
+plot(z,lower,'r-');
 
 hold on;
+% 
+% plot(z,UPPER,'k');
+% 
+% hold on;
+% 
+% plot(z,LOWER,'k');
+% 
+% hold on;
 
-plot(z,UPPER,'k');
-
-hold on;
-
-plot(z,LOWER,'k');
-
-hold on;
-
-plot(z,z);
+plot(z,z,'r');
 
 
 

@@ -17,7 +17,7 @@ function OUT = ce_test(pts,a,m,test)
 %                  1 = one-sided test for clustering
 %                  2 = one-sided test for dispersion
 %
-% OUTPUTS: Dist = vector of all nearest-neighbor distances
+% OUTPUTS: OUT = vector of all nearest-neighbor distances
 %
 % SCREEN OUTPUT: critical z-value and p-value for test
 

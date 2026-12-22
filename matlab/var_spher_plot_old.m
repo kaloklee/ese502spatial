@@ -1,39 +1,46 @@
-function OUT = var_spher_plot_old(M,varargin)
+function OUT = var_spher_plot(M,opts)
 
-%VAR_SPHER estimates a spherical variogram for a given data set
-%using nonlinear least squares.
+%VAR_SPHER_PLOT estimates a spherical variogram for a given data set
+%using weighted nonlinear least squares.
 
 %Written by: TONY E. SMITH, 2/9/01
 
-%Functions called: variogram.m, var_fit.m, spher.m, var_plot.m
+% Functions called: variogram.m, var_fit.m, spher.m, var_plot.m
 %
-%INPUTS:  M = (nx3)-matrix of locations and data values,
+% INPUTS:  M = (nx3)-matrix of locations and data values,
 %              M(i) = (Xi,Yi,Zi), i = 1:n
-%         varargin = optional bandwidth specification (if not 
-%                    specified, the default value is Dmax/2).
+%      opts = (optional) structure of additional settings
+%             opts.maxdist = (approximate) maximum distance
+%                             to be considered. (Default = Dmax/2)
+%             opts.binmax = maximum number of bins to be used.
+%                            (Default = 100)
 %
-%SCREEN OUTPUT: Range, Sill, Nugget, plus Number of Iterations in fitting.
-
-%PLOT OUTPUT: Plot of Variogram plus Spherical Fit
-
-%OUTPUTS: OUT = cell(6,1) with
+% SCREEN OUTPUT: Range, Sill, Nugget, plus Number of Iterations in fitting.
+%
+%              NOTE: If Iterations exceed 600 you will get an error
+%              message telling you that the algorthm has failed to converge
+%              after 600 iterations (which is the default MAX ITERATIONS)
+%
+% LOT OUTPUT: Plot of Variogram plus Spherical Fit
+%
+% OUTPUTS: OUT = cell(6,1) with
 %         (i)   OUT{1}= [r,s,a] (= estimated [range,sill,nugget])
-%         (ii)  OUT{2}= distance values, (Di, i=1:b) 
+%         (ii)  OUT{2}= lag distance values, (Di, i=1:b) 
 %         (iii) OUT{3}= empirical variogram values Gi at Di
 %         (iv)  OUT{4}= spherical values Vi at Di
 %         (v)   OUT{5}= number of iterations in FMINS
-%         (vi)  OUT{6}= Bandwidth used in variogram estimates
+%         (vi)  OUT{6}= Max Distance used in variogram estimates
+
 
 
 if nargin > 1
    
-   d = varargin{:} ;
-      
-	[DAT,d] = variogram_old(M,d) ;
+       
+	[DAT,d] = variogram(M,opts) ;
 
 else
    
-   [DAT,d] = variogram_old(M) ;
+   [DAT,d] = variogram(M) ;
 
 end
 
@@ -41,9 +48,11 @@ D = DAT(:,1) ;
 
 G = DAT(:,2) ;
 
+%N = DAT(:,3);
+
 y = zeros(1,3) ;
 
-y(1) = max(D)/2 ;      %initial estimate of range = Dmax/2
+y(1) = max(D) ;      %initial estimate of range = max(D)
 
 y(2) = std(M(:,3))^2 ;   %initial estimate of sill = sample variance
 
@@ -72,6 +81,23 @@ OUT{6} = d;
 
 var_plot(OUT);
 
+%At this point we check to see if variogram is flat
+
+if p(2) - p(3) < 10^(-5)
+    
+    p(1) = 0;
+    
+    disp(' ');
+	disp('*************************************************');
+	disp(' ');
+	disp('VARIOGRAM is essentially FLAT. RANGE set to ZERO');
+	disp(' ');
+	disp('**************************************************');
+    
+    OUT{1} = p ;
+    
+end
+
 
 %Make Screen Output
 
@@ -89,5 +115,5 @@ disp(' ');
 disp('SPHERICAL VARIOGRAM:');
 mprint_new(mat,info) %Display Regression Results
 
-VARIOGRAM_BANDWIDTH = OUT{6}
+disp(['MAXDIST = ',num2str(OUT{6})]);
 

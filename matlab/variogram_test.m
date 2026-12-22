@@ -1,4 +1,4 @@
-function [DAT,BW] = variogram(M,varargin)
+function [DAT,maxdist,bin_size,bin_last] = variogram(M,opts);
 
 %VARIOGRAM computes the empirical (semi)variogram for a given
 %set of spatial data. Bins are determined internally.[If you want 
@@ -8,15 +8,25 @@ function [DAT,BW] = variogram(M,varargin)
 %
 %INPUTS:  M = (nx3)-matrix of locations and values,
 %              M(i) = (Xi,Yi,Zi), i = 1:n
-%   varargin = optional value of bandwidth 
+%      opts = (optional) structure of additional settings
+%              opts.maxdist = (approximate) maximum distance
+%                             to be considered. (Default = Dmax/2)
+%              opts.binmax = maximum number of bins to be used.
+%                            (Default = 100)
+%              opts.binsize = min points per bin (Default =30)
+
 %
-%OUTPUTS: DAT = (bX3)-matrix with OUT(i)=(Di,Vi,Ni),i=1:b
-%                Di = distance value for bin i
+%OUTPUTS: DAT = (bX2)-matrix with OUT(i)=(Di,Vi),i=1:b
+%                Li = lag distance value for bin i
 %                Vi = variogram value at distance Di
-%                Ni = number of distinct pairs in bin i
-%          BW = Bandwidth used
+%              maxdist = Maximum Distance used for variogram.
+%              bin_size = (constant) number of distinct pairs 
+%                         in all but last bin
+%              bin_last = number of points in last bin
 
 %See also VARIOGRAM_PLOT
+
+dbstop if error;
 
 n = length(M(:,1)) ; %number of locations
 
@@ -38,157 +48,193 @@ clear('X','Y','XX','YY')
 
 D = tril(D) ;  %take lower triangular part
 
-
 %Now reduce to nonzero distances and determine range
 
-
-[SS(:,1),SS(:,2),SS(:,3)] = find(D) ;
+[S(:,1),S(:,2),S(:,3)] = find(D) ;
 
 clear('D');
 
-	%The matrix SS has rows (i,j,d) containing the row,
-   %column, and values of all positive cells of D 
+% Eliminate zero-distance pairs
 
-
-Dmin = min(min(SS(:,3))) ;
-
-Dmax = max(max(SS(:,3))) ;
-
-%Set BandWidth if not already specified
-
-if (nargin < 2)
-   
-   if (Dmin < Dmax/2)
-   
-   d = Dmax/2 ; %maximum relevant distance
-   
-	else
-   
-      error('Dmin >= Dmax/2') ; 
-      
-   end
-   
-else
-         
-   d = varargin{:};
-   
-   if (Dmax < d)  %check to see if d is too large
-      
-      d = Dmax ; 
-      
-   end
-   
-end
-
-BW = d;  %Bandwidth
-   
-%Now compute (Zi - Zj)^2
-
-Z = M(:,3) ;
-
-S(:,1) = (Z(SS(:,1)) - Z(SS(:,2))).^2 ; %squared values 
-
-S(:,2) = SS(:,3) ; %distances
-
-clear('SS') ;
-
-S = sortrows(S,2);
-
-	%The matrix S now contains (Zi - Zj)^2 values in column 1
-	%and distance values Dij in column 2 sorted from smallest
-   %to largest
-   
-%Now eliminate all pairs with distance > d
-
-Rows = find(S(:,2) <= d);
+Rows = find(S(:,3) > 0);
 
 S = S(Rows,:);
 
-%Now relabel
 
-V = S(:,1) ; %squared values
+% The matrix S has rows (i,j,d) containing the row,
+% column, and values of all positive distances 
 
-D = S(:,2) ; %distances
+Dmin = min(S(:,3)) ;
 
-clear('S') ;
+Dmax = max(S(:,3)) ;  
 
-	   
-%Now aggregate into bins
-   
-i = 1 ; %point counter
+dist_flag = 0;
 
-b = 1 ; %bin counter
+bin_flag = 0;
 
-c = 0 ; %bin size counter
+size_flag = 0;
 
-VV = 0 ; %cumulative values 
-
-d1 = D(1) ; %left end of bin 1
-
-%Choose bin size to be at least 30, and also large
-%enough so that there are no more than 100 bins 
-
-Length = length(D) ;
-
-binMax = 500 ;
-
-NUM = max([ceil(Length/binMax),30]);
-
-%Grouping into bins
-
-for i = 1:Length
-   
-   c = c + 1 ;
-   
-   VV = VV + V(i) ;
-   
-   if (c>=NUM)&((i == Length)|(D(i)<D(i+1)))
-      
-      DAT(b,1) = (D(i) + d1)/2 ; %assign bin distance
-      
-      DAT(b,2) = VV/(2*c) ; %assign bin value
-      
-      DAT(b,3) = c ; %assign bin count
-          
-      b = b+1; 
-      
-      d1 = D(i) ; %Reinitialize left-end bin distance
-      
-      c = 0 ; 
-      
-      VV = 0 ;
-      
-   end
-   
-      
-end
-
-%Make last bin
-
-if (c > 0) %if last bin is not completed
-   
-   if (c < NUM)&(b > 1)  %if last bin is not filled, merge with previous one 
-   
-   DAT(b-1,1) = (D(i) + d1)/2 ; %reassign bin distance
-   
-   DAT(b-1,2) = (VV + DAT(b-1,2)*(2*DAT(b-1,3)))/(2*(c + DAT(b-1,3))) ;    
+if nargin == 2 % parse user input options
+    
+    fields = fieldnames(opts);
+    
+    nf = length(fields);
+    
+    for i=1:nf
+        
+        if strcmp(fields{i},'maxdist')            
+            
+            dist_flag = 1;
+            
+        elseif strcmp(fields{i},'binmax')
+            
+            bin_flag = 1; 
+            
+        elseif strcmp(fields{i},'binsize')
+            
+            size_flag = 1;
+        
+        end;
+        
+     end;
      
-   DAT(b-1,3) = DAT(b-1,3) + c ; %reassign bin count
-   
-   else   
-   
-   DAT(b,1) = (D(i) + d1)/2 ; %assign bin distance
-      
-   DAT(b,2) = VV/(2*c) ; %assign bin value
-      
-   DAT(b,3) = c ; %assign bin count
-   
-   end
+ end; %End Parsing
+
+
+% Define maxdist
+
+
+if dist_flag == 1
+    
+    maxdist = opts.maxdist;
+    
+else
+    
+    maxdist = Dmax/2;
     
 end
- 
 
+%Define binmax
 
+if bin_flag == 1
+    
+    binmax = opts.binmax;
+    
+else
+    
+    binmax = 100;
+    
+end
+
+if size_flag == 1;
+    
+    ptnum = opts.binsize;
+    
+else ptnum = 30;
+    
+end
+
+% Check maxdist
    
+if Dmin >= maxdist 
+
+  error('Dmin >= maxdist') ; 
+  
+end
+
+% Now decide on number of bins required, bin_num
+
+% There are two cases to be considered, depending on whether 
+% the binmax constraint is binding. First let
+
+S = sortrows(S,3); %sort by distance
+
+n_S = size(S,1);
+
+Rows = find(S(:,3) <= maxdist);
+
+n0_S = sum(S(:,3) <= maxdist); %Number of distances <= maxdist 
+
+bin_size = ceil(n0_S/binmax);
+
+if bin_size >= ptnum % Binmax constraint is in effect
+    
+    N = bin_size*binmax;
+    
+    bin_num = binmax;
+    
+else % must use  in each bin
+    
+    bin_size = ptnum;
+    
+    bin_num = ceil(n0_S/bin_size);
+    
+    N = bin_num*bin_size;
+    
+end
+
+% Now    bin_num = number of bins
+%       bin_size = number of point-pairs in each bin
+%              N = maximum number of point-pairs to be used
+    
+DAT = zeros(bin_num,2);
+
+for i = 1:bin_num-1 %make all but last bin
+    
+    n0 = (i-1)*bin_size + 1;
+    
+    n1 = i*bin_size;
+    
+    S1 = S([n0:n1],1);
+    
+    S2 = S([n0:n1],2);
+    
+    Di = S([n0:n1],3);
+    
+    Li = mean(Di); %Lag distance i = average bin distance
+    
+    Z = M(:,3);
+    
+    Vi = sum( (Z(S1) - Z(S2)).^2 )/(2*bin_size); %Variogram estimate
+    
+    DAT(i,1) = Li;
+    
+    DAT(i,2) = Vi;
+    
+end
+
+% Now make last bin
+
+n0 = (bin_num -1)*bin_size +1;
+
+n1 = bin_num*bin_size;
+
+if n1 > n_S  %Last bin will be smaller than bin_size
+    
+    n1 = n_S;
+    
+end
+    
+S1 = S([n0:n1],1);
+    
+S2 = S([n0:n1],2);
+
+D_last = S([n0:n1],3);
+
+bin_last = length(D_last); % Number of points in last bin
+
+L_last = mean(D_last); %Lag distance i = average bin distance
+
+Z = M(:,3);
+
+V_last = sum( (Z(S1) - Z(S2)).^2 )/(2*bin_last); %Variogram estimate
+
+DAT(end,1) = L_last;
+
+DAT(end,2) = V_last;
+
+Lmax = L_last;
 
 
+    
+    

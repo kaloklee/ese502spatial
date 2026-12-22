@@ -43,7 +43,7 @@ if p(3) < 0
     
     [p0,err,exitflag,output] = fminsearch('err_fit_zeroed',y0,[],u,D,G);
     
-    p = [p0,0];
+    p = [abs(p0),0];  % ensure positivity
     
 	disp(' ');
 	disp('*******************************************************');

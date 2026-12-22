@@ -1,0 +1,66 @@
+
+» sar(y,x,W,'pale');
+ 
+FINAL REGRESSION RESULTS:
+ 
+VAR          COEFF        Z-VAL         PROB 
+const    28.824928    20.658853     0.000000 
+pale      1.553077     1.757511     0.078831 
+
+ 
+AUTOCORRELATION RESULTS:
+ 
+             VAL        Z-VAL         PROB 
+rho     0.788483     7.467660     0.000000 
+
+ 
+GOODNESS-OF-FIT RESULTS:
+ 
+             
+Ps_R^2     =     0.106187 
+Ps_R^2_Adj =     0.068944 
+Sq-Corr    =     0.554826 
+Lik        =   -49.877276 
+
+ 
+TESTS OF SAR MODEL:
+ 
+TEST            VAL         PROB 
+LR         7.374837     0.006614 
+Com-LR    18.427035     0.000018 
+
+
+ELAPSED_TIME =
+
+        0.832
+
+» sp_lag(y,x,W,'pale');
+ 
+FINAL REGRESSION RESULTS:
+ 
+VAR          COEFF        Z-VAL         PROB 
+const     7.130157     2.218746     0.026504 
+pale      2.014177     3.471544     0.000517 
+
+ 
+AUTOCORRELATION RESULTS:
+ 
+             VAL        Z-VAL         PROB 
+lam     0.726419     6.466525     0.000000 
+
+ 
+GOODNESS-OF-FIT RESULTS:
+ 
+             
+Ps_R^2     =     0.384411 
+Ps_R^2_Adj =     0.358761 
+Sq-Corr    =     0.804468 
+Lik        =   -45.663156 
+
+ 
+TEST OF SP_LAG MODEL:
+ 
+TEST          VAL         PROB 
+LR      15.803078     0.000070 
+
+»

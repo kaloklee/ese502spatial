@@ -1,4 +1,4 @@
-function [OUT,cov] = sp_lag(y,X,W,vnames,eigvals)
+function [OUT,cov] = sp_lag_test(y,X,W,vnames,eigvals)
 
 %SP_LAG computes the Spatial Lag Model of y on X given lag weights
 %    matrix,W (and using the multivariate FMINS procedure in MATLAB).
@@ -92,7 +92,7 @@ elseif nargin < 5
    
    val = real(eig(full(W)));
 
-	[~,~,V] = find(val); %find nonzero values
+	[II,JJ,V] = find(val); %find nonzero values
 
 	v0 = min(V);
 
@@ -124,14 +124,16 @@ e0 = M*y ;
 e1 = M*(W*y) ;
 
 
-z = fminbnd('sp_lag_lik',low,high,[],val,e0,e1,n) ; 
+% z = fminbnd('sp_lag_lik',low,high,[],low,high,val,e0,e1,n) ; 
+% 
+% 
+% %Compute Log Likelihood
+% 
+% lam = min([z ,high - .001]) ;
+% 
+% lam = max([lam,low + .001]) ;
 
-
-%Compute Log Likelihood
-
-lam = min([z ,high - .001]) ;
-
-lam = max([lam,low + .001]) ;
+lam = .5;
 
 W = sparse(W);
 

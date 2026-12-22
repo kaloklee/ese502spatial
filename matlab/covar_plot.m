@@ -18,7 +18,7 @@ sill = p(2);
 
 C = sill - G;
 
-plot(D,C,'.','MarkerSize',15) ;
+plot(D,C,'.','MarkerSize',16) ;
 
 hold on ;
 

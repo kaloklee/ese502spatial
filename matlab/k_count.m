@@ -55,7 +55,7 @@ disp('Construct Count for given points in loc');
 
 Z = polyform(poly) ;
 
-C0 = count(loc,b,d);
+C0 = count_k(loc,b,d);
 
 disp('Construct Polygon Sampling Distribution');
 
@@ -134,7 +134,7 @@ while ctr <= sims
       
    %Construct Count
    
-   C = count(LL,b,d) ;
+   C = count_k(LL,b,d) ;
         
    j = 1 ;
    

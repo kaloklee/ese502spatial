@@ -1,4 +1,4 @@
-function [OUT,cov,DAT] = sar(y,X,W,vnames,eigvals)
+function [OUT,cov,DAT] = sar_test(y,X,W,vnames,eigvals)
 
 %SAR computes Simultaneous AutoRegression of y on X given weights W 
 %    using the multivariate FMINS procedure in MATLAB.
@@ -12,7 +12,7 @@ function [OUT,cov,DAT] = sar(y,X,W,vnames,eigvals)
 %        (ii)  X = (nxk)-matrix of explanatory variables
 %                  (Xi1,..,Xik) [NOT including unit vector]
 %        (iii) W = (nxn)-matrix of spatial weights
-%        (iv)  vnames = names of variables in X. If the variables 
+%        (iv)  vnames = (optional) names of variables in X. If the variables 
 %              are say "altitude" and "temperature", then set:
 %              vnames = strvcat('altitude','temperature');For the 
 %              case of a single variable, say "altitude", just 
@@ -64,21 +64,36 @@ function [OUT,cov,DAT] = sar(y,X,W,vnames,eigvals)
 
 %PLOT OUTPUT: See the program SAR_PLOT to plot output.
 
-dbstop if error;
+%dbstop if error;
 
 t0 = clock;  %start timer
 
-[n,k] = size(X) ;
+if isempty(X)
+    n = length(y);
+    k = 0;
+else
+    
+    [n,k] = size(X) ;
+    
+end
 
 %Augment X with unit vector
 
-X0 = X ;
+if isempty(X)
+    
+    X = ones(n,1);
+    
+else
+    
+    X0 = X ;
 
-clear('X') ;
+    clear('X') ;
 
-X(:,1) = ones(n,1) ;
+    X(:,1) = ones(n,1) ;
 
-X(:,2:k+1) = X0 ;
+    X(:,2:k+1) = X0 ;
+    
+end
 
 %Initial OLS estimation of beta
 
@@ -98,20 +113,16 @@ if nargin == 5
    
    v1 = max(val);
    
-elseif nargin == 4
+elseif nargin < 5
    
    val = real(eig(full(W)));
 
-	[II,JJ,V] = find(val); %find nonzero values
+	[~,~,V] = find(val); %find nonzero values
 
 	v0 = min(V);
 
 	v1 = max(V) ;
-
-else
-   
-   error('Wrong number of input arguments');
-   
+ 
 end
 
 if (exist('V'))&(isempty(V))
@@ -122,9 +133,17 @@ if (exist('V'))&(isempty(V))
     
 else
 
-	low = max(-.99999,1/(-abs(v0))) ;
-	
-	high = min(.99999,1/v1) ;
+	if v0 ~= 0
+        
+        low = 1/(-abs(v0)) ;
+        
+    else 
+        
+        low = 0;
+        
+    end
+
+    high = 1/v1 ;
     
 end
 
@@ -179,65 +198,7 @@ L = -(n/2)*(1 + log(2*pi) + log(var)) + LogDet ;
 LR = n * (log(var0) - log(var)) + 2 * LogDet ;
 
 
-%COMMON FACTOR HYPOTHESIS
 
-XX(:,1:k+1) = X ;
-
-XX(:,(k+2):(2*k)+1) = W*X0 ; %Note that X0 is used to avoid (1,W*1) singularity
-
-if rank(XX'*XX) < (2*k)+1
-    
-    S = inv(diag(max(abs(XX))));
-    
-    XX = XX*S;
-    
-end
-         
-   M = eye(n) - XX*inv(XX'*XX)*XX' ;
-   
-   e0 = M*y ;
-   
-   e1 = M*(W*y) ;
-   
-   z = fminbnd('sp_lag_lik',low,high,[],low,high,val,e0,e1,n) ; 
-   
-   
-   %Compute Log Likelihood
-   
-   lam = min([z ,high - .001]) ;
-   
-   lam = max([lam,low + .001]) ;
-   
-   B0 = eye(n) - lam * W;
-   
-   b0 = inv(XX'*XX)*XX'*B0*y ;
-   
-   e0 = y - lam*W*y - XX*b0 ;
-   
-   var0 = (1/n) * e0'*e0 ;
-   
-   u = ones(length(val),1);
-   
-   LogDet = u'*log(1 - lam*val) ;
-   
-   L0 = -(n/2)*(1 + log(2*pi) + log(var0)) + LogDet ;
-   
-   %Need to compute L1 (for SAR) as a special case of L0
-   
-   b1(1,1) = (1 - rho)*b(1);
-   b1(2:k+1,1) = b(2:k+1);
-   b1(k+2:2*k+1,1) = - rho*b(2:k+1);
-   
-   e1 = y - rho*W*y - XX*b1 ; %(I-rho*W)*(y - X*b) = B*(y - X*b)
-   
-   var1 = (1/n) * e1'*e1 ;
-        
-   LogDet = u'*log(1 - rho*val) ;
-   
-   L1 = -(n/2)*(1 + log(2*pi) + log(var1)) + LogDet ;
-     
-   LR0 = 2*(L0 - L1) ;
-   
 
 
 %Calculate Asymptotic Covariance Matrix for the parameter
@@ -275,6 +236,25 @@ info.fmt = '%12.6f'; %print format
 %Make Coefficient Display
 
 z = b./se(1:k+1);
+
+%Construct Variable Names
+
+if ~exist('vnames')
+
+    nvar = k;
+    
+    vnames = [];
+    
+    for i=1:nvar
+        
+        tmp = ['Variable ',num2str(i)];
+    
+        vnames = strvcat(vnames,tmp);
+        
+    end;
+    
+ end;
+
 
 if exist('normcdf') == 2  %check to see if statistics toolbox exists
    
@@ -333,6 +313,8 @@ else
    
 end
 
+disp(['Variance = ',num2str(var)]);
+
 disp(' ');
 disp('AUTOCORRELATION RESULTS:');
 disp(' ');
@@ -378,10 +360,6 @@ yhat = X*b;
 
 corr = (yhat'*D*y)/((n-1)*std(yhat)*std(y));
 
-res = y - X*b;
-
-R_sq = 1 - (res'*res/(y'*D*y))
-
 %Compute Kullback_Leibler (KL) R-SQUARE
 
 % uu = ones(n,1);
@@ -418,37 +396,6 @@ disp(strvcat(['AIC_corrected = ',num2str(AIC_c)]));
 
 
 
-
-
-%Test Display
-
-clear('mat','info');
-
-info.fmt = '%12.6f';
-
-mat(1,1) = LR;
-mat(2,1) = LR0;
-
-info.rnames = strvcat('TEST','LR','Com-LR');
-
-if exist('chi2cdf') == 2 %Check for Stat Toolbox     
-        
-   mat(1,2) = 1 - chi2cdf(LR,1);
-   mat(2,2) = 1 - chi2cdf(LR0,k);
-   
-   info.cnames = strvcat('VAL','PROB');
-   
-else
-   
-   info.cnames = strvcat('VAL');
-      
-end
-
-disp(' ');
-disp('TESTS OF SAR MODEL:');
-disp(' ');
-
-mprint_new(mat,info);
 
 
 %Prepare OUTPUT

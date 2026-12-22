@@ -36,7 +36,7 @@ function PVal = k2_diff(loc,n1,sims,D,s)
 
 rand('seed',s);
 
-[n,junk] = size(loc) ;
+[n,~] = size(loc) ;
 
 n2 = n - n1;
 

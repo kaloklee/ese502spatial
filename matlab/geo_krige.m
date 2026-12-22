@@ -192,19 +192,23 @@ STD_ERR = zeros(N,1) ;
 
 RES = y0 - XX*b ;
 
-for i = 1:N   
-     
+for i = 1:N 
+    
+    if i == 1985;
+        i=i;
+    end
+       
    %Identify points within distance h of location i
    
    x1 = L1(i,1)* U - L0(:,1) ;
    
    x2 = L1(i,2)* U - L0(:,2) ;
    
-   if L1(i,:) == [460,340]
-       
-       i = i;
-       
-   end
+%    if L1(i,:) == [460,340]
+%        
+%        i = i;
+%        
+%    end
    
    DD = sqrt(x1.^2 + x2.^2) ;
    

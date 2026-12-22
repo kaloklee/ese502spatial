@@ -25,18 +25,12 @@ end
 
 set(h,'LineWidth',2);
 
-% colormap(parula);
-
-colormap(flipud(parula)); % Reverses color order of 'parula"
+% colormap cool
 
 colorbar('vert');
-
-% colormap(flipud()); % Reverses color order
 
 pause;
 
 surf(x,y,Z);
-
-colormap(flipud(parula)); % Reverses color order of 'parula"
 
 view([110 70]) %view skewness

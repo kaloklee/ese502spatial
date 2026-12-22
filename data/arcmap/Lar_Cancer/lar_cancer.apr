@@ -1,0 +1,8930 @@
+/3.0
+(ODB.1
+	Dependencies:	"$AVEXT/spatial.avx\n"
+	FirstRootClassName:	"Project"
+	Roots:	2
+	Version:	30
+)
+
+(Project.2
+	Name:	"lar_cancer.apr"
+	CreationDate:	"Sunday, February 04, 2001 03:25:39"
+	GUIName:	"Project"
+	Win:	3
+	CSMgr:	4
+	VisGUIWidth:	70
+	Doc:	5
+	Doc:	195
+	Doc:	363
+	Doc:	471
+	Doc:	628
+	Doc:	760
+	Doc:	896
+	Buttons:	1028
+	Buttons:	1029
+	Buttons:	1030
+	Dependencies:	1031
+	Scripts:	1032
+	Prefs:	1033
+	GUI:	1039
+	WorkDir:	1831
+	WinX:	-4
+	WinY:	-4
+	WinW:	1032
+	WinH:	748
+	SerialNumber:	"752151142281"
+	SelColor:	1832
+	GUINames:	1833
+	GUINames:	1834
+	GUINames:	1835
+	GUINames:	1836
+	GUINames:	1837
+	GUINames:	1838
+	GUINames:	1839
+)
+
+(DocWin.3
+	Owner:	2
+	Open:	1
+	X:	-4
+	Y:	-4
+	W:	1054
+	H:	644
+)
+
+(CSMgr.4
+)
+
+(View.5
+	Name:	"4000 Radius"
+	CreationDate:	"Sunday, February 04, 2001 04:09:23"
+	GUIName:	"View"
+	Win:	6
+	CSMgr:	7
+	DocExts:	8
+	Graphics:	11
+	Theme:	26
+	Theme:	59
+	Theme:	99
+	Theme:	134
+	Dpy:	20
+	TOCWidth:	150
+)
+
+(DocWin.6
+	Owner:	5
+	X:	-4
+	Y:	-4
+	W:	1034
+	H:	644
+)
+
+(CSMgr.7
+)
+
+(SpAnEnv.8
+	CellEnum:	9
+	CellSize:	10
+	ExtEnum:	9
+	Extent:	10
+)
+
+(AVEnum.9
+	Name:	"ANALYSISENV_MAXOF"
+)
+
+(Nil.10
+)
+
+(GList.11
+	Child:	12
+	Dpy:	20
+	FormatNumb:	25
+)
+
+(GShape.12
+	Bounds:	13
+	Sym:	14
+	Shape:	19
+)
+
+(RectD.13
+	Left:	350806.41172267206000
+	Top:	417669.29579366784000
+	Right:	358826.91180673975000
+	Bottom:	409648.79570960015000
+)
+
+(BShSym.14
+	Color:	15
+	Outline:	1
+	OutlineColor:	16
+	OutlineWidth:	2.00000000000000
+	BgColor:	17
+	Style:	0x01
+	Stipple:	18
+)
+
+(TClr.15
+)
+
+(TClr.16
+)
+
+(TClr.17
+	Name:	"Transparent"
+)
+
+(Stipple.18
+	Columns:	8
+	Rows:	8
+	Bits:	00000000 00000000 
+)
+
+(CircleD.19
+	CX:	354816.66176470590000
+	CY:	413659.04575163400000
+	Radius:	4010.25004203383970
+)
+
+(MapDpy.20
+	Left:	342591.09999999998000
+	Bottom:	410033.00000000000000
+	Top:	430207.00000000000000
+	Right:	367338.90000000002000
+	Scale:	21
+	FrameTop:	6.37500000000000
+	FrameRight:	9.05208333333333
+	PageDpy:	22
+	FitToPage:	1
+	MouseLoc:	24
+)
+
+(Numb.21
+	N:	0.00031600079310
+)
+
+(PageDpy.22
+	Top:	6.37500000000000
+	Right:	9.05208333333333
+	ReportUnits:	1
+	Units:	1
+	Scale:	23
+	ZoomRight:	9.05208333333333
+	ZoomTop:	6.37500000000000
+	GridSpacingX:	0.25000000000000
+	GridSpacingY:	0.25000000000000
+)
+
+(Numb.23
+	N:	0.11047180667434
+)
+
+(PointD.24
+	x:	340773.97549019608000
+	y:	425328.32026143791000
+)
+
+(Numb.25
+)
+
+(FTheme.26
+	Name:	"Incin_loc.shp"
+	Source:	27
+	Flags:	0x06
+	Legend:	37
+	Threshold:	56
+	View:	5
+	GSet:	57
+	LegEditScript:	"View.EditLegend"
+	TxPos:	58
+)
+
+(ShpSrc.27
+	Name:	28
+	FTab:	30
+)
+
+(SrcName.28
+	FileName:	29
+	Name:	"incin_loc.shp"
+	SubName:	"Point"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.29
+	Path:	"f:/sys502/arcview/projects/lar_cancer/incin_loc.shp"
+)
+
+(FTab.30
+	Name:	"incin_loc.dbf"
+	BTab:	31
+	Fields:	35
+	Fields:	32
+	Fields:	33
+	SelBits:	36
+	FSrc:	27
+)
+
+(dBASE.31
+	Name:	"incin_loc.dbf"
+	Fields:	32
+	Fields:	33
+	FileName:	34
+)
+
+(Field.32
+	Name:	"X"
+	Btab:	31
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.33
+	Name:	"Y"
+	Btab:	31
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.34
+	Path:	"f:/sys502/arcview/projects/lar_cancer/incin_loc.dbf"
+)
+
+(Field.35
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	17
+	Order:	-1
+)
+
+(Bitmap.36
+	NumBits:	1
+
+)
+
+(Legend.37
+	LegType:	0x01
+	ClassType:	0x03
+	Symbols:	38
+	Class:	46
+	StdDevs:	1.00000000000000
+	NullSym:	47
+	NullValues:	54
+	StatValues:	55
+	Precision:	-3
+)
+
+(SymList.38
+	Child:	39
+)
+
+(BMkSym.39
+	Color:	40
+	BgColor:	41
+	Font:	42
+	Size:	8.00000000000000
+	Pattern:	37
+	Angle:	360.00000000000000
+)
+
+(TClr.40
+)
+
+(TClr.41
+	Name:	"Transparent"
+)
+
+(NFont.42
+	Family:	43
+	Name:	44
+	Style:	45
+	Weight:	1
+	Wideness:	1
+)
+
+(AVStr.43
+	S:	"ESRI Geometric Symbols"
+)
+
+(AVStr.44
+	S:	"ESRI Geometric Symbols"
+)
+
+(AVStr.45
+	S:	"Normal"
+)
+
+(LClass.46
+	IsText:	1
+	Precision:	-3
+)
+
+(BMkSym.47
+	Color:	48
+	BgColor:	49
+	Font:	50
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.48
+	Name:	"Transparent"
+)
+
+(TClr.49
+	Name:	"Transparent"
+)
+
+(NFont.50
+	Family:	51
+	Name:	52
+	Style:	53
+	Weight:	1
+	Wideness:	1
+)
+
+(AVStr.51
+	S:	"ESRI Geometric Symbols"
+)
+
+(AVStr.52
+	S:	"ESRI Geometric Symbols"
+)
+
+(AVStr.53
+	S:	"Normal"
+)
+
+(NameDict.54
+)
+
+(NameDict.55
+)
+
+(Thresh.56
+)
+
+(GSet.57
+)
+
+(TxPosPt.58
+	HAlign:	4
+	VAlign:	3
+)
+
+(FTheme.59
+	Name:	"Cancers.shp"
+	Source:	60
+	Flags:	0x06
+	Legend:	72
+	Threshold:	96
+	View:	5
+	GSet:	97
+	LegEditScript:	"View.EditLegend"
+	TxPos:	98
+)
+
+(ShpSrc.60
+	Name:	61
+	FTab:	63
+)
+
+(SrcName.61
+	FileName:	62
+	Name:	"cancers.shp"
+	SubName:	"Point"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.62
+	Path:	"f:/sys502/arcview/projects/lar_cancer/cancers.shp"
+)
+
+(FTab.63
+	Name:	"cancers.dbf"
+	BTab:	64
+	Fields:	70
+	Fields:	65
+	Fields:	66
+	Fields:	67
+	Fields:	68
+	SelBits:	71
+	FSrc:	60
+)
+
+(dBASE.64
+	Name:	"cancers.dbf"
+	Fields:	65
+	Fields:	66
+	Fields:	67
+	Fields:	68
+	FileName:	69
+)
+
+(Field.65
+	Name:	"X"
+	Btab:	64
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.66
+	Name:	"Y"
+	Btab:	64
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.67
+	Name:	"Type"
+	Btab:	64
+	Alias:	"Type"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.68
+	Name:	"Join"
+	Btab:	64
+	Alias:	"Join"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.69
+	Path:	"f:/sys502/arcview/projects/lar_cancer/cancers.dbf"
+)
+
+(Field.70
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	17
+	Order:	-1
+)
+
+(Bitmap.71
+	NumBits:	974
+
+)
+
+(Legend.72
+	LegType:	0x02
+	ClassType:	0x03
+	FieldNames:	73
+	Symbols:	74
+	Class:	88
+	Class:	89
+	Class:	90
+	StdDevs:	1.00000000000000
+	NullSym:	91
+	NullValues:	94
+	StatValues:	95
+	Precision:	-3
+)
+
+(AVStr.73
+	S:	"Type"
+)
+
+(SymList.74
+	Child:	75
+	Child:	82
+	Child:	85
+)
+
+(BMkSym.75
+	Color:	76
+	BgColor:	77
+	Font:	78
+	Size:	4.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.76
+	Red:	0xffff
+)
+
+(TClr.77
+	Name:	"Transparent"
+)
+
+(NFont.78
+	Family:	79
+	Name:	80
+	Style:	81
+	Weight:	1
+	Wideness:	1
+)
+
+(AVStr.79
+	S:	"ESRI Geometric Symbols"
+)
+
+(AVStr.80
+	S:	"ESRI Geometric Symbols"
+)
+
+(AVStr.81
+	S:	"Normal"
+)
+
+(BMkSym.82
+	Color:	83
+	BgColor:	84
+	Font:	78
+	Size:	4.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.83
+	Blue:	0xffff
+)
+
+(TClr.84
+	Name:	"Transparent"
+)
+
+(BMkSym.85
+	Color:	86
+	BgColor:	87
+	Font:	78
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.86
+	Name:	"Transparent"
+)
+
+(TClr.87
+	Name:	"Transparent"
+)
+
+(LClass.88
+	Label:	"1"
+	MinNum:	1.00000000000000
+	MaxNum:	1.00000000000000
+	Precision:	-3
+)
+
+(LClass.89
+	Label:	"2"
+	MinNum:	2.00000000000000
+	MaxNum:	2.00000000000000
+	Precision:	-3
+)
+
+(LClass.90
+	IsNoData:	1
+	Label:	"No Data"
+	MaxNum:	-1.00000000000000
+	Precision:	-3
+)
+
+(BMkSym.91
+	Color:	92
+	BgColor:	93
+	Font:	78
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.92
+	Name:	"Transparent"
+)
+
+(TClr.93
+	Name:	"Transparent"
+)
+
+(NameDict.94
+)
+
+(NameDict.95
+)
+
+(Thresh.96
+)
+
+(GSet.97
+)
+
+(TxPosPt.98
+	HAlign:	4
+	VAlign:	3
+)
+
+(FTheme.99
+	Name:	"County_dat.shp"
+	Source:	100
+	Flags:	0x06
+	Legend:	113
+	Threshold:	126
+	View:	5
+	GSet:	127
+	LegEditScript:	"View.EditLegend"
+	TxPos:	128
+	AttrRules:	129
+	AttrRules:	130
+	AttrRules:	131
+	AttrRules:	132
+	AttrRules:	133
+)
+
+(ShpSrc.100
+	Name:	101
+	FTab:	103
+)
+
+(SrcName.101
+	FileName:	102
+	Name:	"county_dat.shp"
+	SubName:	"Polygon"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.102
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.shp"
+)
+
+(FTab.103
+	Name:	"county_dat.dbf"
+	BTab:	104
+	Fields:	111
+	Fields:	105
+	Fields:	106
+	Fields:	107
+	Fields:	108
+	Fields:	109
+	SelBits:	112
+	FSrc:	100
+)
+
+(dBASE.104
+	Name:	"county_dat.dbf"
+	Fields:	105
+	Fields:	106
+	Fields:	107
+	Fields:	108
+	Fields:	109
+	FileName:	110
+)
+
+(Field.105
+	Name:	"Area"
+	Btab:	104
+	Alias:	"Area"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.106
+	Name:	"Perimeter"
+	Btab:	104
+	Alias:	"Perimeter"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.107
+	Name:	"X"
+	Btab:	104
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.108
+	Name:	"Y"
+	Btab:	104
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.109
+	Name:	"Pop"
+	Btab:	104
+	Alias:	"Pop"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.110
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.dbf"
+)
+
+(Field.111
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	19
+	Order:	-1
+)
+
+(Bitmap.112
+	NumBits:	183
+
+)
+
+(Legend.113
+	SymType:	0x02
+	LegType:	0x01
+	ClassType:	0x03
+	Symbols:	114
+	Class:	119
+	StdDevs:	1.00000000000000
+	NullSym:	120
+	NullValues:	124
+	StatValues:	125
+	Precision:	-3
+)
+
+(SymList.114
+	Child:	115
+)
+
+(BShSym.115
+	Color:	116
+	Outline:	1
+	OutlineColor:	117
+	OutlineWidth:	0.10000000000000
+	BgColor:	118
+)
+
+(TClr.116
+	Red:	0xffff
+	Green:	0xffff
+)
+
+(TClr.117
+)
+
+(TClr.118
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(LClass.119
+	IsText:	1
+	Precision:	-3
+)
+
+(BShSym.120
+	Color:	121
+	Outline:	1
+	OutlineColor:	122
+	OutlineWidth:	0.10000000000000
+	BgColor:	123
+)
+
+(TClr.121
+	Name:	"Transparent"
+)
+
+(TClr.122
+	Name:	"Transparent"
+)
+
+(TClr.123
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(NameDict.124
+)
+
+(NameDict.125
+)
+
+(Thresh.126
+)
+
+(GSet.127
+)
+
+(TxPosPly.128
+	HAlign:	3
+	VAlign:	3
+)
+
+(AttrSingle.129
+	FTab:	103
+	Field:	105
+	UnionRule:	5
+	SplitRule:	3
+)
+
+(AttrSingle.130
+	FTab:	103
+	Field:	106
+	UnionRule:	6
+	SplitRule:	4
+)
+
+(AttrSingle.131
+	FTab:	103
+	Field:	107
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.132
+	FTab:	103
+	Field:	108
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.133
+	FTab:	103
+	Field:	109
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(FTheme.134
+	Name:	"County_dat.shp"
+	Source:	135
+	Flags:	0x05
+	Legend:	148
+	Threshold:	187
+	View:	5
+	GSet:	188
+	LegEditScript:	"View.EditLegend"
+	TxPos:	189
+	AttrRules:	190
+	AttrRules:	191
+	AttrRules:	192
+	AttrRules:	193
+	AttrRules:	194
+)
+
+(ShpSrc.135
+	Name:	136
+	FTab:	138
+)
+
+(SrcName.136
+	FileName:	137
+	Name:	"county_dat.shp"
+	SubName:	"Polygon"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.137
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.shp"
+)
+
+(FTab.138
+	Name:	"county_dat.dbf"
+	BTab:	139
+	Fields:	146
+	Fields:	140
+	Fields:	141
+	Fields:	142
+	Fields:	143
+	Fields:	144
+	SelBits:	147
+	FSrc:	135
+)
+
+(dBASE.139
+	Name:	"county_dat.dbf"
+	Fields:	140
+	Fields:	141
+	Fields:	142
+	Fields:	143
+	Fields:	144
+	FileName:	145
+)
+
+(Field.140
+	Name:	"Area"
+	Btab:	139
+	Alias:	"Area"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.141
+	Name:	"Perimeter"
+	Btab:	139
+	Alias:	"Perimeter"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.142
+	Name:	"X"
+	Btab:	139
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.143
+	Name:	"Y"
+	Btab:	139
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.144
+	Name:	"Pop"
+	Btab:	139
+	Alias:	"Pop"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.145
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.dbf"
+)
+
+(Field.146
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	19
+	Order:	-1
+)
+
+(Bitmap.147
+	NumBits:	183
+
+)
+
+(Legend.148
+	SymType:	0x02
+	LegType:	0x02
+	ClassType:	0x03
+	FieldNames:	149
+	Symbols:	150
+	Class:	175
+	Class:	176
+	Class:	177
+	Class:	178
+	Class:	179
+	Class:	180
+	StdDevs:	1.00000000000000
+	NullSym:	181
+	NullValues:	185
+	StatValues:	186
+	Precision:	-3
+)
+
+(AVStr.149
+	S:	"Pop"
+)
+
+(SymList.150
+	Child:	151
+	Child:	155
+	Child:	159
+	Child:	163
+	Child:	167
+	Child:	171
+)
+
+(BShSym.151
+	Color:	152
+	Outline:	1
+	OutlineColor:	153
+	OutlineWidth:	0.10000000000000
+	BgColor:	154
+)
+
+(TClr.152
+	Red:	0xe6e1
+	Green:	0xfeff
+	Blue:	0xe618
+)
+
+(TClr.153
+)
+
+(TClr.154
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.155
+	Color:	156
+	Outline:	1
+	OutlineColor:	157
+	OutlineWidth:	0.10000000000000
+	BgColor:	158
+)
+
+(TClr.156
+	Red:	0x886b
+	Green:	0xfeff
+	Blue:	0x8777
+)
+
+(TClr.157
+)
+
+(TClr.158
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.159
+	Color:	160
+	Outline:	1
+	OutlineColor:	161
+	OutlineWidth:	0.10000000000000
+	BgColor:	162
+)
+
+(TClr.160
+	Green:	0xffff
+)
+
+(TClr.161
+)
+
+(TClr.162
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.163
+	Color:	164
+	Outline:	1
+	OutlineColor:	165
+	OutlineWidth:	0.10000000000000
+	BgColor:	166
+)
+
+(TClr.164
+	Red:	0x202
+	Green:	0xa9ff
+	Blue:	0xa9
+)
+
+(TClr.165
+)
+
+(TClr.166
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.167
+	Color:	168
+	Outline:	1
+	OutlineColor:	169
+	OutlineWidth:	0.10000000000000
+	BgColor:	170
+)
+
+(TClr.168
+	Red:	0x101
+	Green:	0x54ff
+	Blue:	0x54
+)
+
+(TClr.169
+)
+
+(TClr.170
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.171
+	Color:	172
+	Outline:	1
+	OutlineColor:	173
+	OutlineWidth:	0.10000000000000
+	BgColor:	174
+)
+
+(TClr.172
+	Name:	"Transparent"
+)
+
+(TClr.173
+	Name:	"Transparent"
+)
+
+(TClr.174
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(LClass.175
+	Label:	"1467 - 2819"
+	MinNum:	1467.00000000000000
+	MaxNum:	2819.00000000000000
+	Precision:	-3
+)
+
+(LClass.176
+	Label:	"2820 - 3766"
+	MinNum:	2820.00000000000000
+	MaxNum:	3766.00000000000000
+	Precision:	-3
+)
+
+(LClass.177
+	Label:	"3767 - 5094"
+	MinNum:	3767.00000000000000
+	MaxNum:	5094.00000000000000
+	Precision:	-3
+)
+
+(LClass.178
+	Label:	"5095 - 6200"
+	MinNum:	5095.00000000000000
+	MaxNum:	6200.00000000000000
+	Precision:	-3
+)
+
+(LClass.179
+	Label:	"6201 - 7713"
+	MinNum:	6201.00000000000000
+	MaxNum:	7713.00000000000000
+	Precision:	-3
+)
+
+(LClass.180
+	IsNoData:	1
+	Label:	"No Data"
+	MaxNum:	-1.00000000000000
+	Precision:	-3
+)
+
+(BShSym.181
+	Color:	182
+	Outline:	1
+	OutlineColor:	183
+	OutlineWidth:	0.10000000000000
+	BgColor:	184
+)
+
+(TClr.182
+	Name:	"Transparent"
+)
+
+(TClr.183
+	Name:	"Transparent"
+)
+
+(TClr.184
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(NameDict.185
+)
+
+(NameDict.186
+)
+
+(Thresh.187
+)
+
+(GSet.188
+)
+
+(TxPosPly.189
+	HAlign:	3
+	VAlign:	3
+)
+
+(AttrSingle.190
+	FTab:	138
+	Field:	140
+	UnionRule:	5
+	SplitRule:	3
+)
+
+(AttrSingle.191
+	FTab:	138
+	Field:	141
+	UnionRule:	6
+	SplitRule:	4
+)
+
+(AttrSingle.192
+	FTab:	138
+	Field:	142
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.193
+	FTab:	138
+	Field:	143
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.194
+	FTab:	138
+	Field:	144
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(View.195
+	Name:	"Cancer Locations"
+	CreationDate:	"Sunday, February 04, 2001 04:05:57"
+	GUIName:	"View"
+	Win:	196
+	CSMgr:	197
+	DocExts:	198
+	Graphics:	199
+	Theme:	206
+	Theme:	231
+	Theme:	267
+	Theme:	302
+	Dpy:	200
+	TOCWidth:	150
+)
+
+(DocWin.196
+	Owner:	195
+	X:	-4
+	Y:	-4
+	W:	1034
+	H:	644
+)
+
+(CSMgr.197
+)
+
+(SpAnEnv.198
+	CellEnum:	9
+	CellSize:	10
+	ExtEnum:	9
+	Extent:	10
+)
+
+(GList.199
+	Dpy:	200
+	FormatNumb:	205
+)
+
+(MapDpy.200
+	Left:	342591.09999999998000
+	Bottom:	410033.00000000000000
+	Top:	430207.00000000000000
+	Right:	367338.90000000002000
+	Scale:	201
+	FrameTop:	6.37500000000000
+	FrameRight:	9.05208333333333
+	PageDpy:	202
+	FitToPage:	1
+	MouseLoc:	204
+)
+
+(Numb.201
+	N:	0.00031600079310
+)
+
+(PageDpy.202
+	Top:	6.37500000000000
+	Right:	9.05208333333333
+	ReportUnits:	1
+	Units:	1
+	Scale:	203
+	ZoomRight:	9.05208333333333
+	ZoomTop:	6.37500000000000
+	GridSpacingX:	0.25000000000000
+	GridSpacingY:	0.25000000000000
+)
+
+(Numb.203
+	N:	0.11047180667434
+)
+
+(PointD.204
+	x:	340773.97549019608000
+	y:	429448.82679738564000
+)
+
+(Numb.205
+)
+
+(FTheme.206
+	Name:	"Incin_loc.shp"
+	Source:	207
+	Flags:	0x05
+	Legend:	217
+	Threshold:	228
+	View:	195
+	GSet:	229
+	LegEditScript:	"View.EditLegend"
+	TxPos:	230
+)
+
+(ShpSrc.207
+	Name:	208
+	FTab:	210
+)
+
+(SrcName.208
+	FileName:	209
+	Name:	"incin_loc.shp"
+	SubName:	"Point"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.209
+	Path:	"f:/sys502/arcview/projects/lar_cancer/incin_loc.shp"
+)
+
+(FTab.210
+	Name:	"incin_loc.dbf"
+	BTab:	211
+	Fields:	215
+	Fields:	212
+	Fields:	213
+	SelBits:	216
+	FSrc:	207
+)
+
+(dBASE.211
+	Name:	"incin_loc.dbf"
+	Fields:	212
+	Fields:	213
+	FileName:	214
+)
+
+(Field.212
+	Name:	"X"
+	Btab:	211
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.213
+	Name:	"Y"
+	Btab:	211
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.214
+	Path:	"f:/sys502/arcview/projects/lar_cancer/incin_loc.dbf"
+)
+
+(Field.215
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	17
+	Order:	-1
+)
+
+(Bitmap.216
+	NumBits:	1
+
+)
+
+(Legend.217
+	LegType:	0x01
+	ClassType:	0x03
+	Symbols:	218
+	Class:	222
+	StdDevs:	1.00000000000000
+	NullSym:	223
+	NullValues:	226
+	StatValues:	227
+	Precision:	-3
+)
+
+(SymList.218
+	Child:	219
+)
+
+(BMkSym.219
+	Color:	220
+	BgColor:	221
+	Font:	42
+	Size:	8.00000000000000
+	Pattern:	37
+	Angle:	360.00000000000000
+)
+
+(TClr.220
+)
+
+(TClr.221
+	Name:	"Transparent"
+)
+
+(LClass.222
+	IsText:	1
+	Precision:	-3
+)
+
+(BMkSym.223
+	Color:	224
+	BgColor:	225
+	Font:	50
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.224
+	Name:	"Transparent"
+)
+
+(TClr.225
+	Name:	"Transparent"
+)
+
+(NameDict.226
+)
+
+(NameDict.227
+)
+
+(Thresh.228
+)
+
+(GSet.229
+)
+
+(TxPosPt.230
+	HAlign:	4
+	VAlign:	3
+)
+
+(FTheme.231
+	Name:	"Cancers.shp"
+	Source:	232
+	Flags:	0x06
+	Legend:	244
+	Threshold:	264
+	View:	195
+	GSet:	265
+	LegEditScript:	"View.EditLegend"
+	TxPos:	266
+)
+
+(ShpSrc.232
+	Name:	233
+	FTab:	235
+)
+
+(SrcName.233
+	FileName:	234
+	Name:	"cancers.shp"
+	SubName:	"Point"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.234
+	Path:	"f:/sys502/arcview/projects/lar_cancer/cancers.shp"
+)
+
+(FTab.235
+	Name:	"cancers.dbf"
+	BTab:	236
+	Fields:	242
+	Fields:	237
+	Fields:	238
+	Fields:	239
+	Fields:	240
+	SelBits:	243
+	FSrc:	232
+)
+
+(dBASE.236
+	Name:	"cancers.dbf"
+	Fields:	237
+	Fields:	238
+	Fields:	239
+	Fields:	240
+	FileName:	241
+)
+
+(Field.237
+	Name:	"X"
+	Btab:	236
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.238
+	Name:	"Y"
+	Btab:	236
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.239
+	Name:	"Type"
+	Btab:	236
+	Alias:	"Type"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.240
+	Name:	"Join"
+	Btab:	236
+	Alias:	"Join"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.241
+	Path:	"f:/sys502/arcview/projects/lar_cancer/cancers.dbf"
+)
+
+(Field.242
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	17
+	Order:	-1
+)
+
+(Bitmap.243
+	NumBits:	974
+
+)
+
+(Legend.244
+	LegType:	0x02
+	ClassType:	0x03
+	FieldNames:	245
+	Symbols:	246
+	Class:	256
+	Class:	257
+	Class:	258
+	StdDevs:	1.00000000000000
+	NullSym:	259
+	NullValues:	262
+	StatValues:	263
+	Precision:	-3
+)
+
+(AVStr.245
+	S:	"Type"
+)
+
+(SymList.246
+	Child:	247
+	Child:	250
+	Child:	253
+)
+
+(BMkSym.247
+	Color:	248
+	BgColor:	249
+	Font:	78
+	Size:	4.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.248
+	Red:	0xffff
+)
+
+(TClr.249
+	Name:	"Transparent"
+)
+
+(BMkSym.250
+	Color:	251
+	BgColor:	252
+	Font:	78
+	Size:	4.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.251
+	Blue:	0xffff
+)
+
+(TClr.252
+	Name:	"Transparent"
+)
+
+(BMkSym.253
+	Color:	254
+	BgColor:	255
+	Font:	78
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.254
+	Name:	"Transparent"
+)
+
+(TClr.255
+	Name:	"Transparent"
+)
+
+(LClass.256
+	Label:	"1"
+	MinNum:	1.00000000000000
+	MaxNum:	1.00000000000000
+	Precision:	-3
+)
+
+(LClass.257
+	Label:	"2"
+	MinNum:	2.00000000000000
+	MaxNum:	2.00000000000000
+	Precision:	-3
+)
+
+(LClass.258
+	IsNoData:	1
+	Label:	"No Data"
+	MaxNum:	-1.00000000000000
+	Precision:	-3
+)
+
+(BMkSym.259
+	Color:	260
+	BgColor:	261
+	Font:	78
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.260
+	Name:	"Transparent"
+)
+
+(TClr.261
+	Name:	"Transparent"
+)
+
+(NameDict.262
+)
+
+(NameDict.263
+)
+
+(Thresh.264
+)
+
+(GSet.265
+)
+
+(TxPosPt.266
+	HAlign:	4
+	VAlign:	3
+)
+
+(FTheme.267
+	Name:	"County_dat.shp"
+	Source:	268
+	Flags:	0x06
+	Legend:	281
+	Threshold:	294
+	View:	195
+	GSet:	295
+	LegEditScript:	"View.EditLegend"
+	TxPos:	296
+	AttrRules:	297
+	AttrRules:	298
+	AttrRules:	299
+	AttrRules:	300
+	AttrRules:	301
+)
+
+(ShpSrc.268
+	Name:	269
+	FTab:	271
+)
+
+(SrcName.269
+	FileName:	270
+	Name:	"county_dat.shp"
+	SubName:	"Polygon"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.270
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.shp"
+)
+
+(FTab.271
+	Name:	"county_dat.dbf"
+	BTab:	272
+	Fields:	279
+	Fields:	273
+	Fields:	274
+	Fields:	275
+	Fields:	276
+	Fields:	277
+	SelBits:	280
+	FSrc:	268
+)
+
+(dBASE.272
+	Name:	"county_dat.dbf"
+	Fields:	273
+	Fields:	274
+	Fields:	275
+	Fields:	276
+	Fields:	277
+	FileName:	278
+)
+
+(Field.273
+	Name:	"Area"
+	Btab:	272
+	Alias:	"Area"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.274
+	Name:	"Perimeter"
+	Btab:	272
+	Alias:	"Perimeter"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.275
+	Name:	"X"
+	Btab:	272
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.276
+	Name:	"Y"
+	Btab:	272
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.277
+	Name:	"Pop"
+	Btab:	272
+	Alias:	"Pop"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.278
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.dbf"
+)
+
+(Field.279
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	19
+	Order:	-1
+)
+
+(Bitmap.280
+	NumBits:	183
+
+)
+
+(Legend.281
+	SymType:	0x02
+	LegType:	0x01
+	ClassType:	0x03
+	Symbols:	282
+	Class:	287
+	StdDevs:	1.00000000000000
+	NullSym:	288
+	NullValues:	292
+	StatValues:	293
+	Precision:	-3
+)
+
+(SymList.282
+	Child:	283
+)
+
+(BShSym.283
+	Color:	284
+	Outline:	1
+	OutlineColor:	285
+	OutlineWidth:	0.10000000000000
+	BgColor:	286
+)
+
+(TClr.284
+	Red:	0xffff
+	Green:	0xffff
+)
+
+(TClr.285
+)
+
+(TClr.286
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(LClass.287
+	IsText:	1
+	Precision:	-3
+)
+
+(BShSym.288
+	Color:	289
+	Outline:	1
+	OutlineColor:	290
+	OutlineWidth:	0.10000000000000
+	BgColor:	291
+)
+
+(TClr.289
+	Name:	"Transparent"
+)
+
+(TClr.290
+	Name:	"Transparent"
+)
+
+(TClr.291
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(NameDict.292
+)
+
+(NameDict.293
+)
+
+(Thresh.294
+)
+
+(GSet.295
+)
+
+(TxPosPly.296
+	HAlign:	3
+	VAlign:	3
+)
+
+(AttrSingle.297
+	FTab:	271
+	Field:	273
+	UnionRule:	5
+	SplitRule:	3
+)
+
+(AttrSingle.298
+	FTab:	271
+	Field:	274
+	UnionRule:	6
+	SplitRule:	4
+)
+
+(AttrSingle.299
+	FTab:	271
+	Field:	275
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.300
+	FTab:	271
+	Field:	276
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.301
+	FTab:	271
+	Field:	277
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(FTheme.302
+	Name:	"County_dat.shp"
+	Source:	303
+	Flags:	0x06
+	Legend:	316
+	Threshold:	355
+	View:	195
+	GSet:	356
+	LegEditScript:	"View.EditLegend"
+	TxPos:	357
+	AttrRules:	358
+	AttrRules:	359
+	AttrRules:	360
+	AttrRules:	361
+	AttrRules:	362
+)
+
+(ShpSrc.303
+	Name:	304
+	FTab:	306
+)
+
+(SrcName.304
+	FileName:	305
+	Name:	"county_dat.shp"
+	SubName:	"Polygon"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.305
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.shp"
+)
+
+(FTab.306
+	Name:	"county_dat.dbf"
+	BTab:	307
+	Fields:	314
+	Fields:	308
+	Fields:	309
+	Fields:	310
+	Fields:	311
+	Fields:	312
+	SelBits:	315
+	FSrc:	303
+)
+
+(dBASE.307
+	Name:	"county_dat.dbf"
+	Fields:	308
+	Fields:	309
+	Fields:	310
+	Fields:	311
+	Fields:	312
+	FileName:	313
+)
+
+(Field.308
+	Name:	"Area"
+	Btab:	307
+	Alias:	"Area"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.309
+	Name:	"Perimeter"
+	Btab:	307
+	Alias:	"Perimeter"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.310
+	Name:	"X"
+	Btab:	307
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.311
+	Name:	"Y"
+	Btab:	307
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.312
+	Name:	"Pop"
+	Btab:	307
+	Alias:	"Pop"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.313
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.dbf"
+)
+
+(Field.314
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	19
+	Order:	-1
+)
+
+(Bitmap.315
+	NumBits:	183
+
+)
+
+(Legend.316
+	SymType:	0x02
+	LegType:	0x02
+	ClassType:	0x03
+	FieldNames:	317
+	Symbols:	318
+	Class:	343
+	Class:	344
+	Class:	345
+	Class:	346
+	Class:	347
+	Class:	348
+	StdDevs:	1.00000000000000
+	NullSym:	349
+	NullValues:	353
+	StatValues:	354
+	Precision:	-3
+)
+
+(AVStr.317
+	S:	"Pop"
+)
+
+(SymList.318
+	Child:	319
+	Child:	323
+	Child:	327
+	Child:	331
+	Child:	335
+	Child:	339
+)
+
+(BShSym.319
+	Color:	320
+	Outline:	1
+	OutlineColor:	321
+	OutlineWidth:	0.10000000000000
+	BgColor:	322
+)
+
+(TClr.320
+	Red:	0xe6e1
+	Green:	0xfeff
+	Blue:	0xe618
+)
+
+(TClr.321
+)
+
+(TClr.322
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.323
+	Color:	324
+	Outline:	1
+	OutlineColor:	325
+	OutlineWidth:	0.10000000000000
+	BgColor:	326
+)
+
+(TClr.324
+	Red:	0x886b
+	Green:	0xfeff
+	Blue:	0x8777
+)
+
+(TClr.325
+)
+
+(TClr.326
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.327
+	Color:	328
+	Outline:	1
+	OutlineColor:	329
+	OutlineWidth:	0.10000000000000
+	BgColor:	330
+)
+
+(TClr.328
+	Green:	0xffff
+)
+
+(TClr.329
+)
+
+(TClr.330
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.331
+	Color:	332
+	Outline:	1
+	OutlineColor:	333
+	OutlineWidth:	0.10000000000000
+	BgColor:	334
+)
+
+(TClr.332
+	Red:	0x202
+	Green:	0xa9ff
+	Blue:	0xa9
+)
+
+(TClr.333
+)
+
+(TClr.334
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.335
+	Color:	336
+	Outline:	1
+	OutlineColor:	337
+	OutlineWidth:	0.10000000000000
+	BgColor:	338
+)
+
+(TClr.336
+	Red:	0x101
+	Green:	0x54ff
+	Blue:	0x54
+)
+
+(TClr.337
+)
+
+(TClr.338
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.339
+	Color:	340
+	Outline:	1
+	OutlineColor:	341
+	OutlineWidth:	0.10000000000000
+	BgColor:	342
+)
+
+(TClr.340
+	Name:	"Transparent"
+)
+
+(TClr.341
+	Name:	"Transparent"
+)
+
+(TClr.342
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(LClass.343
+	Label:	"1467 - 2819"
+	MinNum:	1467.00000000000000
+	MaxNum:	2819.00000000000000
+	Precision:	-3
+)
+
+(LClass.344
+	Label:	"2820 - 3766"
+	MinNum:	2820.00000000000000
+	MaxNum:	3766.00000000000000
+	Precision:	-3
+)
+
+(LClass.345
+	Label:	"3767 - 5094"
+	MinNum:	3767.00000000000000
+	MaxNum:	5094.00000000000000
+	Precision:	-3
+)
+
+(LClass.346
+	Label:	"5095 - 6200"
+	MinNum:	5095.00000000000000
+	MaxNum:	6200.00000000000000
+	Precision:	-3
+)
+
+(LClass.347
+	Label:	"6201 - 7713"
+	MinNum:	6201.00000000000000
+	MaxNum:	7713.00000000000000
+	Precision:	-3
+)
+
+(LClass.348
+	IsNoData:	1
+	Label:	"No Data"
+	MaxNum:	-1.00000000000000
+	Precision:	-3
+)
+
+(BShSym.349
+	Color:	350
+	Outline:	1
+	OutlineColor:	351
+	OutlineWidth:	0.10000000000000
+	BgColor:	352
+)
+
+(TClr.350
+	Name:	"Transparent"
+)
+
+(TClr.351
+	Name:	"Transparent"
+)
+
+(TClr.352
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(NameDict.353
+)
+
+(NameDict.354
+)
+
+(Thresh.355
+)
+
+(GSet.356
+)
+
+(TxPosPly.357
+	HAlign:	3
+	VAlign:	3
+)
+
+(AttrSingle.358
+	FTab:	306
+	Field:	308
+	UnionRule:	5
+	SplitRule:	3
+)
+
+(AttrSingle.359
+	FTab:	306
+	Field:	309
+	UnionRule:	6
+	SplitRule:	4
+)
+
+(AttrSingle.360
+	FTab:	306
+	Field:	310
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.361
+	FTab:	306
+	Field:	311
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.362
+	FTab:	306
+	Field:	312
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(View.363
+	Name:	"County Populations"
+	CreationDate:	"Sunday, February 04, 2001 03:27:15"
+	GUIName:	"View"
+	Win:	364
+	CSMgr:	365
+	DocExts:	366
+	Graphics:	367
+	Theme:	374
+	Theme:	410
+	Dpy:	368
+	TOCWidth:	150
+)
+
+(DocWin.364
+	Owner:	363
+	X:	-4
+	Y:	-4
+	W:	1034
+	H:	644
+)
+
+(CSMgr.365
+)
+
+(SpAnEnv.366
+	CellEnum:	9
+	CellSize:	10
+	ExtEnum:	9
+	Extent:	10
+)
+
+(GList.367
+	Dpy:	368
+	FormatNumb:	373
+)
+
+(MapDpy.368
+	Left:	342591.09999999998000
+	Bottom:	410033.00000000000000
+	Top:	430207.00000000000000
+	Right:	367338.90000000002000
+	Scale:	369
+	FrameTop:	6.37500000000000
+	FrameRight:	9.05208333333333
+	PageDpy:	370
+	FitToPage:	1
+	MouseLoc:	372
+)
+
+(Numb.369
+	N:	0.00031600079310
+)
+
+(PageDpy.370
+	Top:	6.37500000000000
+	Right:	9.05208333333333
+	ReportUnits:	1
+	Units:	1
+	Scale:	371
+	ZoomRight:	9.05208333333333
+	ZoomTop:	6.37500000000000
+	GridSpacingX:	0.25000000000000
+	GridSpacingY:	0.25000000000000
+)
+
+(Numb.371
+	N:	0.11047180667434
+)
+
+(PointD.372
+	x:	367513.22800000000000
+	y:	430126.30400000000000
+)
+
+(Numb.373
+)
+
+(FTheme.374
+	Name:	"Cancers.shp"
+	Source:	375
+	Flags:	0x07
+	Legend:	387
+	Threshold:	407
+	View:	363
+	GSet:	408
+	LegEditScript:	"View.EditLegend"
+	TxPos:	409
+)
+
+(ShpSrc.375
+	Name:	376
+	FTab:	378
+)
+
+(SrcName.376
+	FileName:	377
+	Name:	"cancers.shp"
+	SubName:	"Point"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.377
+	Path:	"f:/sys502/arcview/projects/lar_cancer/cancers.shp"
+)
+
+(FTab.378
+	Name:	"cancers.dbf"
+	BTab:	379
+	Fields:	385
+	Fields:	380
+	Fields:	381
+	Fields:	382
+	Fields:	383
+	SelBits:	386
+	FSrc:	375
+)
+
+(dBASE.379
+	Name:	"cancers.dbf"
+	Fields:	380
+	Fields:	381
+	Fields:	382
+	Fields:	383
+	FileName:	384
+)
+
+(Field.380
+	Name:	"X"
+	Btab:	379
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.381
+	Name:	"Y"
+	Btab:	379
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.382
+	Name:	"Type"
+	Btab:	379
+	Alias:	"Type"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.383
+	Name:	"Join"
+	Btab:	379
+	Alias:	"Join"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.384
+	Path:	"f:/sys502/arcview/projects/lar_cancer/cancers.dbf"
+)
+
+(Field.385
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	17
+	Order:	-1
+)
+
+(Bitmap.386
+	NumBits:	974
+
+)
+
+(Legend.387
+	LegType:	0x02
+	ClassType:	0x03
+	FieldNames:	388
+	Symbols:	389
+	Class:	399
+	Class:	400
+	Class:	401
+	StdDevs:	1.00000000000000
+	NullSym:	402
+	NullValues:	405
+	StatValues:	406
+	Precision:	-3
+)
+
+(AVStr.388
+	S:	"Type"
+)
+
+(SymList.389
+	Child:	390
+	Child:	393
+	Child:	396
+)
+
+(BMkSym.390
+	Color:	391
+	BgColor:	392
+	Font:	78
+	Size:	4.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.391
+	Red:	0xffff
+)
+
+(TClr.392
+	Name:	"Transparent"
+)
+
+(BMkSym.393
+	Color:	394
+	BgColor:	395
+	Font:	78
+	Size:	4.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.394
+	Blue:	0xffff
+)
+
+(TClr.395
+	Name:	"Transparent"
+)
+
+(BMkSym.396
+	Color:	397
+	BgColor:	398
+	Font:	78
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.397
+	Name:	"Transparent"
+)
+
+(TClr.398
+	Name:	"Transparent"
+)
+
+(LClass.399
+	Label:	"1"
+	MinNum:	1.00000000000000
+	MaxNum:	1.00000000000000
+	Precision:	-3
+)
+
+(LClass.400
+	Label:	"2"
+	MinNum:	2.00000000000000
+	MaxNum:	2.00000000000000
+	Precision:	-3
+)
+
+(LClass.401
+	IsNoData:	1
+	Label:	"No Data"
+	MaxNum:	-1.00000000000000
+	Precision:	-3
+)
+
+(BMkSym.402
+	Color:	403
+	BgColor:	404
+	Font:	78
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.403
+	Name:	"Transparent"
+)
+
+(TClr.404
+	Name:	"Transparent"
+)
+
+(NameDict.405
+)
+
+(NameDict.406
+)
+
+(Thresh.407
+)
+
+(GSet.408
+)
+
+(TxPosPt.409
+	HAlign:	4
+	VAlign:	3
+)
+
+(FTheme.410
+	Name:	"County_dat.shp"
+	Source:	411
+	Flags:	0x07
+	Legend:	424
+	Threshold:	463
+	View:	363
+	GSet:	464
+	LegEditScript:	"View.EditLegend"
+	TxPos:	465
+	AttrRules:	466
+	AttrRules:	467
+	AttrRules:	468
+	AttrRules:	469
+	AttrRules:	470
+)
+
+(ShpSrc.411
+	Name:	412
+	FTab:	414
+)
+
+(SrcName.412
+	FileName:	413
+	Name:	"county_dat.shp"
+	SubName:	"Polygon"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.413
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.shp"
+)
+
+(FTab.414
+	Name:	"county_dat.dbf"
+	BTab:	415
+	Fields:	422
+	Fields:	416
+	Fields:	417
+	Fields:	418
+	Fields:	419
+	Fields:	420
+	SelBits:	423
+	FSrc:	411
+)
+
+(dBASE.415
+	Name:	"county_dat.dbf"
+	Fields:	416
+	Fields:	417
+	Fields:	418
+	Fields:	419
+	Fields:	420
+	FileName:	421
+)
+
+(Field.416
+	Name:	"Area"
+	Btab:	415
+	Alias:	"Area"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.417
+	Name:	"Perimeter"
+	Btab:	415
+	Alias:	"Perimeter"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.418
+	Name:	"X"
+	Btab:	415
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.419
+	Name:	"Y"
+	Btab:	415
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.420
+	Name:	"Pop"
+	Btab:	415
+	Alias:	"Pop"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.421
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.dbf"
+)
+
+(Field.422
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	19
+	Order:	-1
+)
+
+(Bitmap.423
+	NumBits:	183
+
+)
+
+(Legend.424
+	SymType:	0x02
+	LegType:	0x02
+	ClassType:	0x03
+	FieldNames:	425
+	Symbols:	426
+	Class:	451
+	Class:	452
+	Class:	453
+	Class:	454
+	Class:	455
+	Class:	456
+	StdDevs:	1.00000000000000
+	NullSym:	457
+	NullValues:	461
+	StatValues:	462
+	Precision:	-3
+)
+
+(AVStr.425
+	S:	"Pop"
+)
+
+(SymList.426
+	Child:	427
+	Child:	431
+	Child:	435
+	Child:	439
+	Child:	443
+	Child:	447
+)
+
+(BShSym.427
+	Color:	428
+	Outline:	1
+	OutlineColor:	429
+	OutlineWidth:	0.10000000000000
+	BgColor:	430
+)
+
+(TClr.428
+	Red:	0xe6e1
+	Green:	0xfeff
+	Blue:	0xe618
+)
+
+(TClr.429
+)
+
+(TClr.430
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.431
+	Color:	432
+	Outline:	1
+	OutlineColor:	433
+	OutlineWidth:	0.10000000000000
+	BgColor:	434
+)
+
+(TClr.432
+	Red:	0x886b
+	Green:	0xfeff
+	Blue:	0x8777
+)
+
+(TClr.433
+)
+
+(TClr.434
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.435
+	Color:	436
+	Outline:	1
+	OutlineColor:	437
+	OutlineWidth:	0.10000000000000
+	BgColor:	438
+)
+
+(TClr.436
+	Green:	0xffff
+)
+
+(TClr.437
+)
+
+(TClr.438
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.439
+	Color:	440
+	Outline:	1
+	OutlineColor:	441
+	OutlineWidth:	0.10000000000000
+	BgColor:	442
+)
+
+(TClr.440
+	Red:	0x202
+	Green:	0xa9ff
+	Blue:	0xa9
+)
+
+(TClr.441
+)
+
+(TClr.442
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.443
+	Color:	444
+	Outline:	1
+	OutlineColor:	445
+	OutlineWidth:	0.10000000000000
+	BgColor:	446
+)
+
+(TClr.444
+	Red:	0x101
+	Green:	0x54ff
+	Blue:	0x54
+)
+
+(TClr.445
+)
+
+(TClr.446
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.447
+	Color:	448
+	Outline:	1
+	OutlineColor:	449
+	OutlineWidth:	0.10000000000000
+	BgColor:	450
+)
+
+(TClr.448
+	Name:	"Transparent"
+)
+
+(TClr.449
+	Name:	"Transparent"
+)
+
+(TClr.450
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(LClass.451
+	Label:	"1467 - 2819"
+	MinNum:	1467.00000000000000
+	MaxNum:	2819.00000000000000
+	Precision:	-3
+)
+
+(LClass.452
+	Label:	"2820 - 3766"
+	MinNum:	2820.00000000000000
+	MaxNum:	3766.00000000000000
+	Precision:	-3
+)
+
+(LClass.453
+	Label:	"3767 - 5094"
+	MinNum:	3767.00000000000000
+	MaxNum:	5094.00000000000000
+	Precision:	-3
+)
+
+(LClass.454
+	Label:	"5095 - 6200"
+	MinNum:	5095.00000000000000
+	MaxNum:	6200.00000000000000
+	Precision:	-3
+)
+
+(LClass.455
+	Label:	"6201 - 7713"
+	MinNum:	6201.00000000000000
+	MaxNum:	7713.00000000000000
+	Precision:	-3
+)
+
+(LClass.456
+	IsNoData:	1
+	Label:	"No Data"
+	MaxNum:	-1.00000000000000
+	Precision:	-3
+)
+
+(BShSym.457
+	Color:	458
+	Outline:	1
+	OutlineColor:	459
+	OutlineWidth:	0.10000000000000
+	BgColor:	460
+)
+
+(TClr.458
+	Name:	"Transparent"
+)
+
+(TClr.459
+	Name:	"Transparent"
+)
+
+(TClr.460
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(NameDict.461
+)
+
+(NameDict.462
+)
+
+(Thresh.463
+)
+
+(GSet.464
+)
+
+(TxPosPly.465
+	HAlign:	3
+	VAlign:	3
+)
+
+(AttrSingle.466
+	FTab:	414
+	Field:	416
+	UnionRule:	5
+	SplitRule:	3
+)
+
+(AttrSingle.467
+	FTab:	414
+	Field:	417
+	UnionRule:	6
+	SplitRule:	4
+)
+
+(AttrSingle.468
+	FTab:	414
+	Field:	418
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.469
+	FTab:	414
+	Field:	419
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.470
+	FTab:	414
+	Field:	420
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(View.471
+	Name:	"Larynx Cases"
+	CreationDate:	"Sunday, February 04, 2001 04:15:08"
+	GUIName:	"View"
+	Win:	472
+	CSMgr:	473
+	DocExts:	474
+	Graphics:	475
+	Theme:	482
+	Theme:	507
+	Theme:	532
+	Theme:	567
+	Dpy:	476
+	TOCWidth:	150
+)
+
+(DocWin.472
+	Owner:	471
+	X:	307
+	Y:	56
+	W:	482
+	H:	282
+)
+
+(CSMgr.473
+)
+
+(SpAnEnv.474
+	CellEnum:	9
+	CellSize:	10
+	ExtEnum:	9
+	Extent:	10
+)
+
+(GList.475
+	Dpy:	476
+	FormatNumb:	481
+)
+
+(MapDpy.476
+	Left:	342591.09999999998000
+	Bottom:	410033.00000000000000
+	Top:	430207.00000000000000
+	Right:	367338.90000000002000
+	Scale:	477
+	FrameTop:	2.60416666666667
+	FrameRight:	3.30208333333333
+	PageDpy:	478
+	FitToPage:	1
+	MouseLoc:	480
+)
+
+(Numb.477
+	N:	0.00012908529130
+)
+
+(PageDpy.478
+	Top:	2.60416666666667
+	Right:	3.30208333333333
+	ReportUnits:	1
+	Units:	1
+	Scale:	479
+	ZoomRight:	3.30208333333333
+	ZoomTop:	2.60416666666667
+	GridSpacingX:	0.25000000000000
+	GridSpacingY:	0.25000000000000
+)
+
+(Numb.479
+	N:	0.30283911671924
+)
+
+(PointD.480
+	x:	358555.97200000001000
+	y:	430126.30400000000000
+)
+
+(Numb.481
+)
+
+(FTheme.482
+	Name:	"Incin_loc.shp"
+	Source:	483
+	Flags:	0x05
+	Legend:	493
+	Threshold:	504
+	View:	471
+	GSet:	505
+	LegEditScript:	"View.EditLegend"
+	TxPos:	506
+)
+
+(ShpSrc.483
+	Name:	484
+	FTab:	486
+)
+
+(SrcName.484
+	FileName:	485
+	Name:	"incin_loc.shp"
+	SubName:	"Point"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.485
+	Path:	"f:/sys502/arcview/projects/lar_cancer/incin_loc.shp"
+)
+
+(FTab.486
+	Name:	"incin_loc.dbf"
+	BTab:	487
+	Fields:	491
+	Fields:	488
+	Fields:	489
+	SelBits:	492
+	FSrc:	483
+)
+
+(dBASE.487
+	Name:	"incin_loc.dbf"
+	Fields:	488
+	Fields:	489
+	FileName:	490
+)
+
+(Field.488
+	Name:	"X"
+	Btab:	487
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.489
+	Name:	"Y"
+	Btab:	487
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.490
+	Path:	"f:/sys502/arcview/projects/lar_cancer/incin_loc.dbf"
+)
+
+(Field.491
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	17
+	Order:	-1
+)
+
+(Bitmap.492
+	NumBits:	1
+
+)
+
+(Legend.493
+	LegType:	0x01
+	ClassType:	0x03
+	Symbols:	494
+	Class:	498
+	StdDevs:	1.00000000000000
+	NullSym:	499
+	NullValues:	502
+	StatValues:	503
+	Precision:	-3
+)
+
+(SymList.494
+	Child:	495
+)
+
+(BMkSym.495
+	Color:	496
+	BgColor:	497
+	Font:	42
+	Size:	8.00000000000000
+	Pattern:	37
+	Angle:	360.00000000000000
+)
+
+(TClr.496
+)
+
+(TClr.497
+	Name:	"Transparent"
+)
+
+(LClass.498
+	IsText:	1
+	Precision:	-3
+)
+
+(BMkSym.499
+	Color:	500
+	BgColor:	501
+	Font:	50
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.500
+	Name:	"Transparent"
+)
+
+(TClr.501
+	Name:	"Transparent"
+)
+
+(NameDict.502
+)
+
+(NameDict.503
+)
+
+(Thresh.504
+)
+
+(GSet.505
+)
+
+(TxPosPt.506
+	HAlign:	4
+	VAlign:	3
+)
+
+(FTheme.507
+	Name:	"Larynx.shp"
+	Source:	508
+	Flags:	0x07
+	Legend:	518
+	Threshold:	529
+	View:	471
+	GSet:	530
+	LegEditScript:	"View.EditLegend"
+	TxPos:	531
+)
+
+(ShpSrc.508
+	Name:	509
+	FTab:	511
+)
+
+(SrcName.509
+	FileName:	510
+	Name:	"larynx.shp"
+	SubName:	"Point"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.510
+	Path:	"f:/sys502/arcview/projects/lar_cancer/larynx.shp"
+)
+
+(FTab.511
+	Name:	"larynx.dbf"
+	BTab:	512
+	Fields:	516
+	Fields:	513
+	Fields:	514
+	SelBits:	517
+	FSrc:	508
+)
+
+(dBASE.512
+	Name:	"larynx.dbf"
+	Fields:	513
+	Fields:	514
+	FileName:	515
+)
+
+(Field.513
+	Name:	"X"
+	Btab:	512
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.514
+	Name:	"Y"
+	Btab:	512
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.515
+	Path:	"f:/sys502/arcview/projects/lar_cancer/larynx.dbf"
+)
+
+(Field.516
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	17
+	Order:	-1
+)
+
+(Bitmap.517
+	NumBits:	57
+
+)
+
+(Legend.518
+	LegType:	0x01
+	ClassType:	0x03
+	Symbols:	519
+	Class:	523
+	StdDevs:	1.00000000000000
+	NullSym:	524
+	NullValues:	527
+	StatValues:	528
+	Precision:	-3
+)
+
+(SymList.519
+	Child:	520
+)
+
+(BMkSym.520
+	Color:	521
+	BgColor:	522
+	Font:	50
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.521
+	Red:	0xffff
+)
+
+(TClr.522
+	Name:	"Transparent"
+)
+
+(LClass.523
+	IsText:	1
+	Precision:	-3
+)
+
+(BMkSym.524
+	Color:	525
+	BgColor:	526
+	Font:	50
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.525
+	Name:	"Transparent"
+)
+
+(TClr.526
+	Name:	"Transparent"
+)
+
+(NameDict.527
+)
+
+(NameDict.528
+)
+
+(Thresh.529
+)
+
+(GSet.530
+)
+
+(TxPosPt.531
+	HAlign:	4
+	VAlign:	3
+)
+
+(FTheme.532
+	Name:	"County_dat.shp"
+	Source:	533
+	Flags:	0x06
+	Legend:	546
+	Threshold:	559
+	View:	471
+	GSet:	560
+	LegEditScript:	"View.EditLegend"
+	TxPos:	561
+	AttrRules:	562
+	AttrRules:	563
+	AttrRules:	564
+	AttrRules:	565
+	AttrRules:	566
+)
+
+(ShpSrc.533
+	Name:	534
+	FTab:	536
+)
+
+(SrcName.534
+	FileName:	535
+	Name:	"county_dat.shp"
+	SubName:	"Polygon"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.535
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.shp"
+)
+
+(FTab.536
+	Name:	"county_dat.dbf"
+	BTab:	537
+	Fields:	544
+	Fields:	538
+	Fields:	539
+	Fields:	540
+	Fields:	541
+	Fields:	542
+	SelBits:	545
+	FSrc:	533
+)
+
+(dBASE.537
+	Name:	"county_dat.dbf"
+	Fields:	538
+	Fields:	539
+	Fields:	540
+	Fields:	541
+	Fields:	542
+	FileName:	543
+)
+
+(Field.538
+	Name:	"Area"
+	Btab:	537
+	Alias:	"Area"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.539
+	Name:	"Perimeter"
+	Btab:	537
+	Alias:	"Perimeter"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.540
+	Name:	"X"
+	Btab:	537
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.541
+	Name:	"Y"
+	Btab:	537
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.542
+	Name:	"Pop"
+	Btab:	537
+	Alias:	"Pop"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.543
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.dbf"
+)
+
+(Field.544
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	19
+	Order:	-1
+)
+
+(Bitmap.545
+	NumBits:	183
+
+)
+
+(Legend.546
+	SymType:	0x02
+	LegType:	0x01
+	ClassType:	0x03
+	Symbols:	547
+	Class:	552
+	StdDevs:	1.00000000000000
+	NullSym:	553
+	NullValues:	557
+	StatValues:	558
+	Precision:	-3
+)
+
+(SymList.547
+	Child:	548
+)
+
+(BShSym.548
+	Color:	549
+	Outline:	1
+	OutlineColor:	550
+	OutlineWidth:	0.10000000000000
+	BgColor:	551
+)
+
+(TClr.549
+	Red:	0xffff
+	Green:	0xffff
+)
+
+(TClr.550
+)
+
+(TClr.551
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(LClass.552
+	IsText:	1
+	Precision:	-3
+)
+
+(BShSym.553
+	Color:	554
+	Outline:	1
+	OutlineColor:	555
+	OutlineWidth:	0.10000000000000
+	BgColor:	556
+)
+
+(TClr.554
+	Name:	"Transparent"
+)
+
+(TClr.555
+	Name:	"Transparent"
+)
+
+(TClr.556
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(NameDict.557
+)
+
+(NameDict.558
+)
+
+(Thresh.559
+)
+
+(GSet.560
+)
+
+(TxPosPly.561
+	HAlign:	3
+	VAlign:	3
+)
+
+(AttrSingle.562
+	FTab:	536
+	Field:	538
+	UnionRule:	5
+	SplitRule:	3
+)
+
+(AttrSingle.563
+	FTab:	536
+	Field:	539
+	UnionRule:	6
+	SplitRule:	4
+)
+
+(AttrSingle.564
+	FTab:	536
+	Field:	540
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.565
+	FTab:	536
+	Field:	541
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.566
+	FTab:	536
+	Field:	542
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(FTheme.567
+	Name:	"County_dat.shp"
+	Source:	568
+	Flags:	0x04
+	Legend:	581
+	Threshold:	620
+	View:	471
+	GSet:	621
+	LegEditScript:	"View.EditLegend"
+	TxPos:	622
+	AttrRules:	623
+	AttrRules:	624
+	AttrRules:	625
+	AttrRules:	626
+	AttrRules:	627
+)
+
+(ShpSrc.568
+	Name:	569
+	FTab:	571
+)
+
+(SrcName.569
+	FileName:	570
+	Name:	"county_dat.shp"
+	SubName:	"Polygon"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.570
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.shp"
+)
+
+(FTab.571
+	Name:	"county_dat.dbf"
+	BTab:	572
+	Fields:	579
+	Fields:	573
+	Fields:	574
+	Fields:	575
+	Fields:	576
+	Fields:	577
+	SelBits:	580
+	FSrc:	568
+)
+
+(dBASE.572
+	Name:	"county_dat.dbf"
+	Fields:	573
+	Fields:	574
+	Fields:	575
+	Fields:	576
+	Fields:	577
+	FileName:	578
+)
+
+(Field.573
+	Name:	"Area"
+	Btab:	572
+	Alias:	"Area"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.574
+	Name:	"Perimeter"
+	Btab:	572
+	Alias:	"Perimeter"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.575
+	Name:	"X"
+	Btab:	572
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.576
+	Name:	"Y"
+	Btab:	572
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.577
+	Name:	"Pop"
+	Btab:	572
+	Alias:	"Pop"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.578
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.dbf"
+)
+
+(Field.579
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	19
+	Order:	-1
+)
+
+(Bitmap.580
+	NumBits:	183
+
+)
+
+(Legend.581
+	SymType:	0x02
+	LegType:	0x02
+	ClassType:	0x03
+	FieldNames:	582
+	Symbols:	583
+	Class:	608
+	Class:	609
+	Class:	610
+	Class:	611
+	Class:	612
+	Class:	613
+	StdDevs:	1.00000000000000
+	NullSym:	614
+	NullValues:	618
+	StatValues:	619
+	Precision:	-3
+)
+
+(AVStr.582
+	S:	"Pop"
+)
+
+(SymList.583
+	Child:	584
+	Child:	588
+	Child:	592
+	Child:	596
+	Child:	600
+	Child:	604
+)
+
+(BShSym.584
+	Color:	585
+	Outline:	1
+	OutlineColor:	586
+	OutlineWidth:	0.10000000000000
+	BgColor:	587
+)
+
+(TClr.585
+	Red:	0xe6e1
+	Green:	0xfeff
+	Blue:	0xe618
+)
+
+(TClr.586
+)
+
+(TClr.587
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.588
+	Color:	589
+	Outline:	1
+	OutlineColor:	590
+	OutlineWidth:	0.10000000000000
+	BgColor:	591
+)
+
+(TClr.589
+	Red:	0x886b
+	Green:	0xfeff
+	Blue:	0x8777
+)
+
+(TClr.590
+)
+
+(TClr.591
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.592
+	Color:	593
+	Outline:	1
+	OutlineColor:	594
+	OutlineWidth:	0.10000000000000
+	BgColor:	595
+)
+
+(TClr.593
+	Green:	0xffff
+)
+
+(TClr.594
+)
+
+(TClr.595
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.596
+	Color:	597
+	Outline:	1
+	OutlineColor:	598
+	OutlineWidth:	0.10000000000000
+	BgColor:	599
+)
+
+(TClr.597
+	Red:	0x202
+	Green:	0xa9ff
+	Blue:	0xa9
+)
+
+(TClr.598
+)
+
+(TClr.599
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.600
+	Color:	601
+	Outline:	1
+	OutlineColor:	602
+	OutlineWidth:	0.10000000000000
+	BgColor:	603
+)
+
+(TClr.601
+	Red:	0x101
+	Green:	0x54ff
+	Blue:	0x54
+)
+
+(TClr.602
+)
+
+(TClr.603
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.604
+	Color:	605
+	Outline:	1
+	OutlineColor:	606
+	OutlineWidth:	0.10000000000000
+	BgColor:	607
+)
+
+(TClr.605
+	Name:	"Transparent"
+)
+
+(TClr.606
+	Name:	"Transparent"
+)
+
+(TClr.607
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(LClass.608
+	Label:	"1467 - 2819"
+	MinNum:	1467.00000000000000
+	MaxNum:	2819.00000000000000
+	Precision:	-3
+)
+
+(LClass.609
+	Label:	"2820 - 3766"
+	MinNum:	2820.00000000000000
+	MaxNum:	3766.00000000000000
+	Precision:	-3
+)
+
+(LClass.610
+	Label:	"3767 - 5094"
+	MinNum:	3767.00000000000000
+	MaxNum:	5094.00000000000000
+	Precision:	-3
+)
+
+(LClass.611
+	Label:	"5095 - 6200"
+	MinNum:	5095.00000000000000
+	MaxNum:	6200.00000000000000
+	Precision:	-3
+)
+
+(LClass.612
+	Label:	"6201 - 7713"
+	MinNum:	6201.00000000000000
+	MaxNum:	7713.00000000000000
+	Precision:	-3
+)
+
+(LClass.613
+	IsNoData:	1
+	Label:	"No Data"
+	MaxNum:	-1.00000000000000
+	Precision:	-3
+)
+
+(BShSym.614
+	Color:	615
+	Outline:	1
+	OutlineColor:	616
+	OutlineWidth:	0.10000000000000
+	BgColor:	617
+)
+
+(TClr.615
+	Name:	"Transparent"
+)
+
+(TClr.616
+	Name:	"Transparent"
+)
+
+(TClr.617
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(NameDict.618
+)
+
+(NameDict.619
+)
+
+(Thresh.620
+)
+
+(GSet.621
+)
+
+(TxPosPly.622
+	HAlign:	3
+	VAlign:	3
+)
+
+(AttrSingle.623
+	FTab:	571
+	Field:	573
+	UnionRule:	5
+	SplitRule:	3
+)
+
+(AttrSingle.624
+	FTab:	571
+	Field:	574
+	UnionRule:	6
+	SplitRule:	4
+)
+
+(AttrSingle.625
+	FTab:	571
+	Field:	575
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.626
+	FTab:	571
+	Field:	576
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.627
+	FTab:	571
+	Field:	577
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(View.628
+	Name:	"Lung Samples"
+	CreationDate:	"Sunday, February 04, 2001 04:12:30"
+	GUIName:	"View"
+	Win:	629
+	CSMgr:	630
+	DocExts:	631
+	Graphics:	632
+	Theme:	639
+	Theme:	664
+	Theme:	699
+	Dpy:	633
+	TOCWidth:	150
+)
+
+(DocWin.629
+	Owner:	628
+	X:	-4
+	Y:	-4
+	W:	1034
+	H:	644
+)
+
+(CSMgr.630
+)
+
+(SpAnEnv.631
+	CellEnum:	9
+	CellSize:	10
+	ExtEnum:	9
+	Extent:	10
+)
+
+(GList.632
+	Dpy:	633
+	FormatNumb:	638
+)
+
+(MapDpy.633
+	Left:	342591.09999999998000
+	Bottom:	410033.00000000000000
+	Top:	430207.00000000000000
+	Right:	367338.90000000002000
+	Scale:	634
+	FrameTop:	6.37500000000000
+	FrameRight:	9.05208333333333
+	PageDpy:	635
+	FitToPage:	1
+	MouseLoc:	637
+)
+
+(Numb.634
+	N:	0.00031600079310
+)
+
+(PageDpy.635
+	Top:	6.37500000000000
+	Right:	9.05208333333333
+	ReportUnits:	1
+	Units:	1
+	Scale:	636
+	ZoomRight:	9.05208333333333
+	ZoomTop:	6.37500000000000
+	GridSpacingX:	0.25000000000000
+	GridSpacingY:	0.25000000000000
+)
+
+(Numb.636
+	N:	0.11047180667434
+)
+
+(PointD.637
+	x:	365334.43599999999000
+	y:	430207.00000000000000
+)
+
+(Numb.638
+)
+
+(FTheme.639
+	Name:	"Sub_samp.shp"
+	Source:	640
+	Flags:	0x06
+	Legend:	650
+	Threshold:	661
+	View:	628
+	GSet:	662
+	LegEditScript:	"View.EditLegend"
+	TxPos:	663
+)
+
+(ShpSrc.640
+	Name:	641
+	FTab:	643
+)
+
+(SrcName.641
+	FileName:	642
+	Name:	"sub_samp.shp"
+	SubName:	"Point"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.642
+	Path:	"f:/sys502/arcview/projects/lar_cancer/sub_samp.shp"
+)
+
+(FTab.643
+	Name:	"sub_samp.dbf"
+	BTab:	644
+	Fields:	648
+	Fields:	645
+	Fields:	646
+	SelBits:	649
+	FSrc:	640
+)
+
+(dBASE.644
+	Name:	"sub_samp.dbf"
+	Fields:	645
+	Fields:	646
+	FileName:	647
+)
+
+(Field.645
+	Name:	"X"
+	Btab:	644
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.646
+	Name:	"Y"
+	Btab:	644
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.647
+	Path:	"f:/sys502/arcview/projects/lar_cancer/sub_samp.dbf"
+)
+
+(Field.648
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	17
+	Order:	-1
+)
+
+(Bitmap.649
+	NumBits:	100
+
+)
+
+(Legend.650
+	LegType:	0x01
+	ClassType:	0x03
+	Symbols:	651
+	Class:	655
+	StdDevs:	1.00000000000000
+	NullSym:	656
+	NullValues:	659
+	StatValues:	660
+	Precision:	-3
+)
+
+(SymList.651
+	Child:	652
+)
+
+(BMkSym.652
+	Color:	653
+	BgColor:	654
+	Font:	50
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.653
+	Red:	0xffff
+)
+
+(TClr.654
+	Name:	"Transparent"
+)
+
+(LClass.655
+	IsText:	1
+	Precision:	-3
+)
+
+(BMkSym.656
+	Color:	657
+	BgColor:	658
+	Font:	50
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.657
+	Name:	"Transparent"
+)
+
+(TClr.658
+	Name:	"Transparent"
+)
+
+(NameDict.659
+)
+
+(NameDict.660
+)
+
+(Thresh.661
+)
+
+(GSet.662
+)
+
+(TxPosPt.663
+	HAlign:	4
+	VAlign:	3
+)
+
+(FTheme.664
+	Name:	"County_dat.shp"
+	Source:	665
+	Flags:	0x05
+	Legend:	678
+	Threshold:	691
+	View:	628
+	GSet:	692
+	LegEditScript:	"View.EditLegend"
+	TxPos:	693
+	AttrRules:	694
+	AttrRules:	695
+	AttrRules:	696
+	AttrRules:	697
+	AttrRules:	698
+)
+
+(ShpSrc.665
+	Name:	666
+	FTab:	668
+)
+
+(SrcName.666
+	FileName:	667
+	Name:	"county_dat.shp"
+	SubName:	"Polygon"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.667
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.shp"
+)
+
+(FTab.668
+	Name:	"county_dat.dbf"
+	BTab:	669
+	Fields:	676
+	Fields:	670
+	Fields:	671
+	Fields:	672
+	Fields:	673
+	Fields:	674
+	SelBits:	677
+	FSrc:	665
+)
+
+(dBASE.669
+	Name:	"county_dat.dbf"
+	Fields:	670
+	Fields:	671
+	Fields:	672
+	Fields:	673
+	Fields:	674
+	FileName:	675
+)
+
+(Field.670
+	Name:	"Area"
+	Btab:	669
+	Alias:	"Area"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.671
+	Name:	"Perimeter"
+	Btab:	669
+	Alias:	"Perimeter"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.672
+	Name:	"X"
+	Btab:	669
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.673
+	Name:	"Y"
+	Btab:	669
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.674
+	Name:	"Pop"
+	Btab:	669
+	Alias:	"Pop"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.675
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.dbf"
+)
+
+(Field.676
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	19
+	Order:	-1
+)
+
+(Bitmap.677
+	NumBits:	183
+
+)
+
+(Legend.678
+	SymType:	0x02
+	LegType:	0x01
+	ClassType:	0x03
+	Symbols:	679
+	Class:	684
+	StdDevs:	1.00000000000000
+	NullSym:	685
+	NullValues:	689
+	StatValues:	690
+	Precision:	-3
+)
+
+(SymList.679
+	Child:	680
+)
+
+(BShSym.680
+	Color:	681
+	Outline:	1
+	OutlineColor:	682
+	OutlineWidth:	0.10000000000000
+	BgColor:	683
+)
+
+(TClr.681
+	Red:	0xffff
+	Green:	0xffff
+)
+
+(TClr.682
+)
+
+(TClr.683
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(LClass.684
+	IsText:	1
+	Precision:	-3
+)
+
+(BShSym.685
+	Color:	686
+	Outline:	1
+	OutlineColor:	687
+	OutlineWidth:	0.10000000000000
+	BgColor:	688
+)
+
+(TClr.686
+	Name:	"Transparent"
+)
+
+(TClr.687
+	Name:	"Transparent"
+)
+
+(TClr.688
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(NameDict.689
+)
+
+(NameDict.690
+)
+
+(Thresh.691
+)
+
+(GSet.692
+)
+
+(TxPosPly.693
+	HAlign:	3
+	VAlign:	3
+)
+
+(AttrSingle.694
+	FTab:	668
+	Field:	670
+	UnionRule:	5
+	SplitRule:	3
+)
+
+(AttrSingle.695
+	FTab:	668
+	Field:	671
+	UnionRule:	6
+	SplitRule:	4
+)
+
+(AttrSingle.696
+	FTab:	668
+	Field:	672
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.697
+	FTab:	668
+	Field:	673
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.698
+	FTab:	668
+	Field:	674
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(FTheme.699
+	Name:	"County_dat.shp"
+	Source:	700
+	Flags:	0x07
+	Legend:	713
+	Threshold:	752
+	View:	628
+	GSet:	753
+	LegEditScript:	"View.EditLegend"
+	TxPos:	754
+	AttrRules:	755
+	AttrRules:	756
+	AttrRules:	757
+	AttrRules:	758
+	AttrRules:	759
+)
+
+(ShpSrc.700
+	Name:	701
+	FTab:	703
+)
+
+(SrcName.701
+	FileName:	702
+	Name:	"county_dat.shp"
+	SubName:	"Polygon"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.702
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.shp"
+)
+
+(FTab.703
+	Name:	"county_dat.dbf"
+	BTab:	704
+	Fields:	711
+	Fields:	705
+	Fields:	706
+	Fields:	707
+	Fields:	708
+	Fields:	709
+	SelBits:	712
+	FSrc:	700
+)
+
+(dBASE.704
+	Name:	"county_dat.dbf"
+	Fields:	705
+	Fields:	706
+	Fields:	707
+	Fields:	708
+	Fields:	709
+	FileName:	710
+)
+
+(Field.705
+	Name:	"Area"
+	Btab:	704
+	Alias:	"Area"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.706
+	Name:	"Perimeter"
+	Btab:	704
+	Alias:	"Perimeter"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.707
+	Name:	"X"
+	Btab:	704
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.708
+	Name:	"Y"
+	Btab:	704
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.709
+	Name:	"Pop"
+	Btab:	704
+	Alias:	"Pop"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.710
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.dbf"
+)
+
+(Field.711
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	19
+	Order:	-1
+)
+
+(Bitmap.712
+	NumBits:	183
+
+)
+
+(Legend.713
+	SymType:	0x02
+	LegType:	0x02
+	ClassType:	0x03
+	FieldNames:	714
+	Symbols:	715
+	Class:	740
+	Class:	741
+	Class:	742
+	Class:	743
+	Class:	744
+	Class:	745
+	StdDevs:	1.00000000000000
+	NullSym:	746
+	NullValues:	750
+	StatValues:	751
+	Precision:	-3
+)
+
+(AVStr.714
+	S:	"Pop"
+)
+
+(SymList.715
+	Child:	716
+	Child:	720
+	Child:	724
+	Child:	728
+	Child:	732
+	Child:	736
+)
+
+(BShSym.716
+	Color:	717
+	Outline:	1
+	OutlineColor:	718
+	OutlineWidth:	0.10000000000000
+	BgColor:	719
+)
+
+(TClr.717
+	Red:	0xe6e1
+	Green:	0xfeff
+	Blue:	0xe618
+)
+
+(TClr.718
+)
+
+(TClr.719
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.720
+	Color:	721
+	Outline:	1
+	OutlineColor:	722
+	OutlineWidth:	0.10000000000000
+	BgColor:	723
+)
+
+(TClr.721
+	Red:	0x886b
+	Green:	0xfeff
+	Blue:	0x8777
+)
+
+(TClr.722
+)
+
+(TClr.723
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.724
+	Color:	725
+	Outline:	1
+	OutlineColor:	726
+	OutlineWidth:	0.10000000000000
+	BgColor:	727
+)
+
+(TClr.725
+	Green:	0xffff
+)
+
+(TClr.726
+)
+
+(TClr.727
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.728
+	Color:	729
+	Outline:	1
+	OutlineColor:	730
+	OutlineWidth:	0.10000000000000
+	BgColor:	731
+)
+
+(TClr.729
+	Red:	0x202
+	Green:	0xa9ff
+	Blue:	0xa9
+)
+
+(TClr.730
+)
+
+(TClr.731
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.732
+	Color:	733
+	Outline:	1
+	OutlineColor:	734
+	OutlineWidth:	0.10000000000000
+	BgColor:	735
+)
+
+(TClr.733
+	Red:	0x101
+	Green:	0x54ff
+	Blue:	0x54
+)
+
+(TClr.734
+)
+
+(TClr.735
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.736
+	Color:	737
+	Outline:	1
+	OutlineColor:	738
+	OutlineWidth:	0.10000000000000
+	BgColor:	739
+)
+
+(TClr.737
+	Name:	"Transparent"
+)
+
+(TClr.738
+	Name:	"Transparent"
+)
+
+(TClr.739
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(LClass.740
+	Label:	"1467 - 2819"
+	MinNum:	1467.00000000000000
+	MaxNum:	2819.00000000000000
+	Precision:	-3
+)
+
+(LClass.741
+	Label:	"2820 - 3766"
+	MinNum:	2820.00000000000000
+	MaxNum:	3766.00000000000000
+	Precision:	-3
+)
+
+(LClass.742
+	Label:	"3767 - 5094"
+	MinNum:	3767.00000000000000
+	MaxNum:	5094.00000000000000
+	Precision:	-3
+)
+
+(LClass.743
+	Label:	"5095 - 6200"
+	MinNum:	5095.00000000000000
+	MaxNum:	6200.00000000000000
+	Precision:	-3
+)
+
+(LClass.744
+	Label:	"6201 - 7713"
+	MinNum:	6201.00000000000000
+	MaxNum:	7713.00000000000000
+	Precision:	-3
+)
+
+(LClass.745
+	IsNoData:	1
+	Label:	"No Data"
+	MaxNum:	-1.00000000000000
+	Precision:	-3
+)
+
+(BShSym.746
+	Color:	747
+	Outline:	1
+	OutlineColor:	748
+	OutlineWidth:	0.10000000000000
+	BgColor:	749
+)
+
+(TClr.747
+	Name:	"Transparent"
+)
+
+(TClr.748
+	Name:	"Transparent"
+)
+
+(TClr.749
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(NameDict.750
+)
+
+(NameDict.751
+)
+
+(Thresh.752
+)
+
+(GSet.753
+)
+
+(TxPosPly.754
+	HAlign:	3
+	VAlign:	3
+)
+
+(AttrSingle.755
+	FTab:	703
+	Field:	705
+	UnionRule:	5
+	SplitRule:	3
+)
+
+(AttrSingle.756
+	FTab:	703
+	Field:	706
+	UnionRule:	6
+	SplitRule:	4
+)
+
+(AttrSingle.757
+	FTab:	703
+	Field:	707
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.758
+	FTab:	703
+	Field:	708
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.759
+	FTab:	703
+	Field:	709
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(View.760
+	Name:	"Sample 1"
+	CreationDate:	"Monday, February 05, 2001 11:18:51"
+	GUIName:	"View"
+	Win:	761
+	CSMgr:	762
+	DocExts:	763
+	Graphics:	764
+	Theme:	771
+	Theme:	800
+	Theme:	835
+	Dpy:	765
+	TOCWidth:	150
+)
+
+(DocWin.761
+	Owner:	760
+	X:	27
+	Y:	340
+	W:	478
+	H:	282
+)
+
+(CSMgr.762
+)
+
+(SpAnEnv.763
+	CellEnum:	9
+	CellSize:	10
+	ExtEnum:	9
+	Extent:	10
+)
+
+(GList.764
+	Dpy:	765
+	FormatNumb:	770
+)
+
+(MapDpy.765
+	Left:	342591.09999999998000
+	Bottom:	410033.00000000000000
+	Top:	430207.00000000000000
+	Right:	367338.90000000002000
+	Scale:	766
+	FrameTop:	2.60416666666667
+	FrameRight:	3.26041666666667
+	PageDpy:	767
+	FitToPage:	1
+	MouseLoc:	769
+)
+
+(Numb.766
+	N:	0.00012908529130
+)
+
+(PageDpy.767
+	Top:	2.60416666666667
+	Right:	3.26041666666667
+	ReportUnits:	1
+	Units:	1
+	Scale:	768
+	ZoomRight:	3.26041666666667
+	ZoomTop:	2.60416666666667
+	GridSpacingX:	0.25000000000000
+	GridSpacingY:	0.25000000000000
+)
+
+(Numb.768
+	N:	0.30670926517572
+)
+
+(PointD.769
+	x:	356780.65999999997000
+	y:	428996.56000000000000
+)
+
+(Numb.770
+)
+
+(FTheme.771
+	Name:	"Sample_1.shp"
+	Source:	772
+	Flags:	0x06
+	Legend:	782
+	Threshold:	797
+	View:	760
+	GSet:	798
+	LegEditScript:	"View.EditLegend"
+	TxPos:	799
+)
+
+(ShpSrc.772
+	Name:	773
+	FTab:	775
+)
+
+(SrcName.773
+	FileName:	774
+	Name:	"sample_1.shp"
+	SubName:	"Point"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.774
+	Path:	"f:/sys502/arcview/projects/lar_cancer/sample_1.shp"
+)
+
+(FTab.775
+	Name:	"sample_1.dbf"
+	BTab:	776
+	Fields:	780
+	Fields:	777
+	Fields:	778
+	SelBits:	781
+	FSrc:	772
+)
+
+(dBASE.776
+	Name:	"sample_1.dbf"
+	Fields:	777
+	Fields:	778
+	FileName:	779
+)
+
+(Field.777
+	Name:	"X"
+	Btab:	776
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.778
+	Name:	"Y"
+	Btab:	776
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.779
+	Path:	"f:/sys502/arcview/projects/lar_cancer/sample_1.dbf"
+)
+
+(Field.780
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	17
+	Order:	-1
+)
+
+(Bitmap.781
+	NumBits:	57
+
+)
+
+(Legend.782
+	LegType:	0x01
+	ClassType:	0x03
+	Symbols:	783
+	Class:	791
+	StdDevs:	1.00000000000000
+	NullSym:	792
+	NullValues:	795
+	StatValues:	796
+	Precision:	-3
+)
+
+(SymList.783
+	Child:	784
+)
+
+(BMkSym.784
+	Color:	785
+	BgColor:	786
+	Font:	787
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.785
+	Red:	0xffff
+)
+
+(TClr.786
+	Name:	"Transparent"
+)
+
+(NFont.787
+	Family:	788
+	Name:	789
+	Style:	790
+	Weight:	1
+	Wideness:	1
+)
+
+(AVStr.788
+	S:	"ESRI Geometric Symbols"
+)
+
+(AVStr.789
+	S:	"ESRI Geometric Symbols"
+)
+
+(AVStr.790
+	S:	"Normal"
+)
+
+(LClass.791
+	IsText:	1
+	Precision:	-3
+)
+
+(BMkSym.792
+	Color:	793
+	BgColor:	794
+	Font:	787
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.793
+	Name:	"Transparent"
+)
+
+(TClr.794
+	Name:	"Transparent"
+)
+
+(NameDict.795
+)
+
+(NameDict.796
+)
+
+(Thresh.797
+)
+
+(GSet.798
+)
+
+(TxPosPt.799
+	HAlign:	4
+	VAlign:	3
+)
+
+(FTheme.800
+	Name:	"County_dat.shp"
+	Source:	801
+	Flags:	0x07
+	Legend:	814
+	Threshold:	827
+	View:	760
+	GSet:	828
+	LegEditScript:	"View.EditLegend"
+	TxPos:	829
+	AttrRules:	830
+	AttrRules:	831
+	AttrRules:	832
+	AttrRules:	833
+	AttrRules:	834
+)
+
+(ShpSrc.801
+	Name:	802
+	FTab:	804
+)
+
+(SrcName.802
+	FileName:	803
+	Name:	"county_dat.shp"
+	SubName:	"Polygon"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.803
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.shp"
+)
+
+(FTab.804
+	Name:	"county_dat.dbf"
+	BTab:	805
+	Fields:	812
+	Fields:	806
+	Fields:	807
+	Fields:	808
+	Fields:	809
+	Fields:	810
+	SelBits:	813
+	FSrc:	801
+)
+
+(dBASE.805
+	Name:	"county_dat.dbf"
+	Fields:	806
+	Fields:	807
+	Fields:	808
+	Fields:	809
+	Fields:	810
+	FileName:	811
+)
+
+(Field.806
+	Name:	"Area"
+	Btab:	805
+	Alias:	"Area"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.807
+	Name:	"Perimeter"
+	Btab:	805
+	Alias:	"Perimeter"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.808
+	Name:	"X"
+	Btab:	805
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.809
+	Name:	"Y"
+	Btab:	805
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.810
+	Name:	"Pop"
+	Btab:	805
+	Alias:	"Pop"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.811
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.dbf"
+)
+
+(Field.812
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	19
+	Order:	-1
+)
+
+(Bitmap.813
+	NumBits:	183
+
+)
+
+(Legend.814
+	SymType:	0x02
+	LegType:	0x01
+	ClassType:	0x03
+	Symbols:	815
+	Class:	820
+	StdDevs:	1.00000000000000
+	NullSym:	821
+	NullValues:	825
+	StatValues:	826
+	Precision:	-3
+)
+
+(SymList.815
+	Child:	816
+)
+
+(BShSym.816
+	Color:	817
+	Outline:	1
+	OutlineColor:	818
+	OutlineWidth:	0.10000000000000
+	BgColor:	819
+)
+
+(TClr.817
+	Red:	0xffff
+	Green:	0xffff
+)
+
+(TClr.818
+)
+
+(TClr.819
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(LClass.820
+	IsText:	1
+	Precision:	-3
+)
+
+(BShSym.821
+	Color:	822
+	Outline:	1
+	OutlineColor:	823
+	OutlineWidth:	0.10000000000000
+	BgColor:	824
+)
+
+(TClr.822
+	Name:	"Transparent"
+)
+
+(TClr.823
+	Name:	"Transparent"
+)
+
+(TClr.824
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(NameDict.825
+)
+
+(NameDict.826
+)
+
+(Thresh.827
+)
+
+(GSet.828
+)
+
+(TxPosPly.829
+	HAlign:	3
+	VAlign:	3
+)
+
+(AttrSingle.830
+	FTab:	804
+	Field:	806
+	UnionRule:	5
+	SplitRule:	3
+)
+
+(AttrSingle.831
+	FTab:	804
+	Field:	807
+	UnionRule:	6
+	SplitRule:	4
+)
+
+(AttrSingle.832
+	FTab:	804
+	Field:	808
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.833
+	FTab:	804
+	Field:	809
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.834
+	FTab:	804
+	Field:	810
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(FTheme.835
+	Name:	"County_dat.shp"
+	Source:	836
+	Flags:	0x07
+	Legend:	849
+	Threshold:	888
+	View:	760
+	GSet:	889
+	LegEditScript:	"View.EditLegend"
+	TxPos:	890
+	AttrRules:	891
+	AttrRules:	892
+	AttrRules:	893
+	AttrRules:	894
+	AttrRules:	895
+)
+
+(ShpSrc.836
+	Name:	837
+	FTab:	839
+)
+
+(SrcName.837
+	FileName:	838
+	Name:	"county_dat.shp"
+	SubName:	"Polygon"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.838
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.shp"
+)
+
+(FTab.839
+	Name:	"county_dat.dbf"
+	BTab:	840
+	Fields:	847
+	Fields:	841
+	Fields:	842
+	Fields:	843
+	Fields:	844
+	Fields:	845
+	SelBits:	848
+	FSrc:	836
+)
+
+(dBASE.840
+	Name:	"county_dat.dbf"
+	Fields:	841
+	Fields:	842
+	Fields:	843
+	Fields:	844
+	Fields:	845
+	FileName:	846
+)
+
+(Field.841
+	Name:	"Area"
+	Btab:	840
+	Alias:	"Area"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.842
+	Name:	"Perimeter"
+	Btab:	840
+	Alias:	"Perimeter"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.843
+	Name:	"X"
+	Btab:	840
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.844
+	Name:	"Y"
+	Btab:	840
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.845
+	Name:	"Pop"
+	Btab:	840
+	Alias:	"Pop"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.846
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.dbf"
+)
+
+(Field.847
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	19
+	Order:	-1
+)
+
+(Bitmap.848
+	NumBits:	183
+
+)
+
+(Legend.849
+	SymType:	0x02
+	LegType:	0x02
+	ClassType:	0x03
+	FieldNames:	850
+	Symbols:	851
+	Class:	876
+	Class:	877
+	Class:	878
+	Class:	879
+	Class:	880
+	Class:	881
+	StdDevs:	1.00000000000000
+	NullSym:	882
+	NullValues:	886
+	StatValues:	887
+	Precision:	-3
+)
+
+(AVStr.850
+	S:	"Pop"
+)
+
+(SymList.851
+	Child:	852
+	Child:	856
+	Child:	860
+	Child:	864
+	Child:	868
+	Child:	872
+)
+
+(BShSym.852
+	Color:	853
+	Outline:	1
+	OutlineColor:	854
+	OutlineWidth:	0.10000000000000
+	BgColor:	855
+)
+
+(TClr.853
+	Red:	0xe6e1
+	Green:	0xfeff
+	Blue:	0xe618
+)
+
+(TClr.854
+)
+
+(TClr.855
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.856
+	Color:	857
+	Outline:	1
+	OutlineColor:	858
+	OutlineWidth:	0.10000000000000
+	BgColor:	859
+)
+
+(TClr.857
+	Red:	0x886b
+	Green:	0xfeff
+	Blue:	0x8777
+)
+
+(TClr.858
+)
+
+(TClr.859
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.860
+	Color:	861
+	Outline:	1
+	OutlineColor:	862
+	OutlineWidth:	0.10000000000000
+	BgColor:	863
+)
+
+(TClr.861
+	Green:	0xffff
+)
+
+(TClr.862
+)
+
+(TClr.863
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.864
+	Color:	865
+	Outline:	1
+	OutlineColor:	866
+	OutlineWidth:	0.10000000000000
+	BgColor:	867
+)
+
+(TClr.865
+	Red:	0x202
+	Green:	0xa9ff
+	Blue:	0xa9
+)
+
+(TClr.866
+)
+
+(TClr.867
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.868
+	Color:	869
+	Outline:	1
+	OutlineColor:	870
+	OutlineWidth:	0.10000000000000
+	BgColor:	871
+)
+
+(TClr.869
+	Red:	0x101
+	Green:	0x54ff
+	Blue:	0x54
+)
+
+(TClr.870
+)
+
+(TClr.871
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.872
+	Color:	873
+	Outline:	1
+	OutlineColor:	874
+	OutlineWidth:	0.10000000000000
+	BgColor:	875
+)
+
+(TClr.873
+	Name:	"Transparent"
+)
+
+(TClr.874
+	Name:	"Transparent"
+)
+
+(TClr.875
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(LClass.876
+	Label:	"1467 - 2819"
+	MinNum:	1467.00000000000000
+	MaxNum:	2819.00000000000000
+	Precision:	-3
+)
+
+(LClass.877
+	Label:	"2820 - 3766"
+	MinNum:	2820.00000000000000
+	MaxNum:	3766.00000000000000
+	Precision:	-3
+)
+
+(LClass.878
+	Label:	"3767 - 5094"
+	MinNum:	3767.00000000000000
+	MaxNum:	5094.00000000000000
+	Precision:	-3
+)
+
+(LClass.879
+	Label:	"5095 - 6200"
+	MinNum:	5095.00000000000000
+	MaxNum:	6200.00000000000000
+	Precision:	-3
+)
+
+(LClass.880
+	Label:	"6201 - 7713"
+	MinNum:	6201.00000000000000
+	MaxNum:	7713.00000000000000
+	Precision:	-3
+)
+
+(LClass.881
+	IsNoData:	1
+	Label:	"No Data"
+	MaxNum:	-1.00000000000000
+	Precision:	-3
+)
+
+(BShSym.882
+	Color:	883
+	Outline:	1
+	OutlineColor:	884
+	OutlineWidth:	0.10000000000000
+	BgColor:	885
+)
+
+(TClr.883
+	Name:	"Transparent"
+)
+
+(TClr.884
+	Name:	"Transparent"
+)
+
+(TClr.885
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(NameDict.886
+)
+
+(NameDict.887
+)
+
+(Thresh.888
+)
+
+(GSet.889
+)
+
+(TxPosPly.890
+	HAlign:	3
+	VAlign:	3
+)
+
+(AttrSingle.891
+	FTab:	839
+	Field:	841
+	UnionRule:	5
+	SplitRule:	3
+)
+
+(AttrSingle.892
+	FTab:	839
+	Field:	842
+	UnionRule:	6
+	SplitRule:	4
+)
+
+(AttrSingle.893
+	FTab:	839
+	Field:	843
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.894
+	FTab:	839
+	Field:	844
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.895
+	FTab:	839
+	Field:	845
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(View.896
+	Name:	"Sample 2"
+	CreationDate:	"Monday, February 05, 2001 11:20:17"
+	GUIName:	"View"
+	Win:	897
+	CSMgr:	898
+	DocExts:	899
+	Graphics:	900
+	Theme:	907
+	Theme:	932
+	Theme:	967
+	Dpy:	901
+	TOCWidth:	150
+)
+
+(DocWin.897
+	Owner:	896
+	X:	505
+	Y:	339
+	W:	478
+	H:	282
+)
+
+(CSMgr.898
+)
+
+(SpAnEnv.899
+	CellEnum:	9
+	CellSize:	10
+	ExtEnum:	9
+	Extent:	10
+)
+
+(GList.900
+	Dpy:	901
+	FormatNumb:	906
+)
+
+(MapDpy.901
+	Left:	342591.09999999998000
+	Bottom:	410033.00000000000000
+	Top:	430207.00000000000000
+	Right:	367338.90000000002000
+	Scale:	902
+	FrameTop:	2.60416666666667
+	FrameRight:	3.26041666666667
+	PageDpy:	903
+	FitToPage:	1
+	MouseLoc:	905
+)
+
+(Numb.902
+	N:	0.00012908529130
+)
+
+(PageDpy.903
+	Top:	2.60416666666667
+	Right:	3.26041666666667
+	ReportUnits:	1
+	Units:	1
+	Scale:	904
+	ZoomRight:	3.26041666666667
+	ZoomTop:	2.60416666666667
+	GridSpacingX:	0.25000000000000
+	GridSpacingY:	0.25000000000000
+)
+
+(Numb.904
+	N:	0.30670926517572
+)
+
+(PointD.905
+	x:	342578.16399999999000
+	y:	416972.85600000003000
+)
+
+(Numb.906
+)
+
+(FTheme.907
+	Name:	"Sample_2.shp"
+	Source:	908
+	Flags:	0x07
+	Legend:	918
+	Threshold:	929
+	View:	896
+	GSet:	930
+	LegEditScript:	"View.EditLegend"
+	TxPos:	931
+)
+
+(ShpSrc.908
+	Name:	909
+	FTab:	911
+)
+
+(SrcName.909
+	FileName:	910
+	Name:	"sample_2.shp"
+	SubName:	"Point"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.910
+	Path:	"f:/sys502/arcview/projects/lar_cancer/sample_2.shp"
+)
+
+(FTab.911
+	Name:	"sample_2.dbf"
+	BTab:	912
+	Fields:	916
+	Fields:	913
+	Fields:	914
+	SelBits:	917
+	FSrc:	908
+)
+
+(dBASE.912
+	Name:	"sample_2.dbf"
+	Fields:	913
+	Fields:	914
+	FileName:	915
+)
+
+(Field.913
+	Name:	"X"
+	Btab:	912
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.914
+	Name:	"Y"
+	Btab:	912
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.915
+	Path:	"f:/sys502/arcview/projects/lar_cancer/sample_2.dbf"
+)
+
+(Field.916
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	17
+	Order:	-1
+)
+
+(Bitmap.917
+	NumBits:	57
+
+)
+
+(Legend.918
+	LegType:	0x01
+	ClassType:	0x03
+	Symbols:	919
+	Class:	923
+	StdDevs:	1.00000000000000
+	NullSym:	924
+	NullValues:	927
+	StatValues:	928
+	Precision:	-3
+)
+
+(SymList.919
+	Child:	920
+)
+
+(BMkSym.920
+	Color:	921
+	BgColor:	922
+	Font:	787
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.921
+	Red:	0xffff
+)
+
+(TClr.922
+	Name:	"Transparent"
+)
+
+(LClass.923
+	IsText:	1
+	Precision:	-3
+)
+
+(BMkSym.924
+	Color:	925
+	BgColor:	926
+	Font:	787
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.925
+	Name:	"Transparent"
+)
+
+(TClr.926
+	Name:	"Transparent"
+)
+
+(NameDict.927
+)
+
+(NameDict.928
+)
+
+(Thresh.929
+)
+
+(GSet.930
+)
+
+(TxPosPt.931
+	HAlign:	4
+	VAlign:	3
+)
+
+(FTheme.932
+	Name:	"County_dat.shp"
+	Source:	933
+	Flags:	0x06
+	Legend:	946
+	Threshold:	959
+	View:	896
+	GSet:	960
+	LegEditScript:	"View.EditLegend"
+	TxPos:	961
+	AttrRules:	962
+	AttrRules:	963
+	AttrRules:	964
+	AttrRules:	965
+	AttrRules:	966
+)
+
+(ShpSrc.933
+	Name:	934
+	FTab:	936
+)
+
+(SrcName.934
+	FileName:	935
+	Name:	"county_dat.shp"
+	SubName:	"Polygon"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.935
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.shp"
+)
+
+(FTab.936
+	Name:	"county_dat.dbf"
+	BTab:	937
+	Fields:	944
+	Fields:	938
+	Fields:	939
+	Fields:	940
+	Fields:	941
+	Fields:	942
+	SelBits:	945
+	FSrc:	933
+)
+
+(dBASE.937
+	Name:	"county_dat.dbf"
+	Fields:	938
+	Fields:	939
+	Fields:	940
+	Fields:	941
+	Fields:	942
+	FileName:	943
+)
+
+(Field.938
+	Name:	"Area"
+	Btab:	937
+	Alias:	"Area"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.939
+	Name:	"Perimeter"
+	Btab:	937
+	Alias:	"Perimeter"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.940
+	Name:	"X"
+	Btab:	937
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.941
+	Name:	"Y"
+	Btab:	937
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.942
+	Name:	"Pop"
+	Btab:	937
+	Alias:	"Pop"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.943
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.dbf"
+)
+
+(Field.944
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	19
+	Order:	-1
+)
+
+(Bitmap.945
+	NumBits:	183
+
+)
+
+(Legend.946
+	SymType:	0x02
+	LegType:	0x01
+	ClassType:	0x03
+	Symbols:	947
+	Class:	952
+	StdDevs:	1.00000000000000
+	NullSym:	953
+	NullValues:	957
+	StatValues:	958
+	Precision:	-3
+)
+
+(SymList.947
+	Child:	948
+)
+
+(BShSym.948
+	Color:	949
+	Outline:	1
+	OutlineColor:	950
+	OutlineWidth:	0.10000000000000
+	BgColor:	951
+)
+
+(TClr.949
+	Red:	0xffff
+	Green:	0xffff
+)
+
+(TClr.950
+)
+
+(TClr.951
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(LClass.952
+	IsText:	1
+	Precision:	-3
+)
+
+(BShSym.953
+	Color:	954
+	Outline:	1
+	OutlineColor:	955
+	OutlineWidth:	0.10000000000000
+	BgColor:	956
+)
+
+(TClr.954
+	Name:	"Transparent"
+)
+
+(TClr.955
+	Name:	"Transparent"
+)
+
+(TClr.956
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(NameDict.957
+)
+
+(NameDict.958
+)
+
+(Thresh.959
+)
+
+(GSet.960
+)
+
+(TxPosPly.961
+	HAlign:	3
+	VAlign:	3
+)
+
+(AttrSingle.962
+	FTab:	936
+	Field:	938
+	UnionRule:	5
+	SplitRule:	3
+)
+
+(AttrSingle.963
+	FTab:	936
+	Field:	939
+	UnionRule:	6
+	SplitRule:	4
+)
+
+(AttrSingle.964
+	FTab:	936
+	Field:	940
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.965
+	FTab:	936
+	Field:	941
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.966
+	FTab:	936
+	Field:	942
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(FTheme.967
+	Name:	"County_dat.shp"
+	Source:	968
+	Flags:	0x06
+	Legend:	981
+	Threshold:	1020
+	View:	896
+	GSet:	1021
+	LegEditScript:	"View.EditLegend"
+	TxPos:	1022
+	AttrRules:	1023
+	AttrRules:	1024
+	AttrRules:	1025
+	AttrRules:	1026
+	AttrRules:	1027
+)
+
+(ShpSrc.968
+	Name:	969
+	FTab:	971
+)
+
+(SrcName.969
+	FileName:	970
+	Name:	"county_dat.shp"
+	SubName:	"Polygon"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.970
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.shp"
+)
+
+(FTab.971
+	Name:	"county_dat.dbf"
+	BTab:	972
+	Fields:	979
+	Fields:	973
+	Fields:	974
+	Fields:	975
+	Fields:	976
+	Fields:	977
+	SelBits:	980
+	FSrc:	968
+)
+
+(dBASE.972
+	Name:	"county_dat.dbf"
+	Fields:	973
+	Fields:	974
+	Fields:	975
+	Fields:	976
+	Fields:	977
+	FileName:	978
+)
+
+(Field.973
+	Name:	"Area"
+	Btab:	972
+	Alias:	"Area"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.974
+	Name:	"Perimeter"
+	Btab:	972
+	Alias:	"Perimeter"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.975
+	Name:	"X"
+	Btab:	972
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.976
+	Name:	"Y"
+	Btab:	972
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.977
+	Name:	"Pop"
+	Btab:	972
+	Alias:	"Pop"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.978
+	Path:	"f:/sys502/arcview/projects/lar_cancer/county_dat.dbf"
+)
+
+(Field.979
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	19
+	Order:	-1
+)
+
+(Bitmap.980
+	NumBits:	183
+
+)
+
+(Legend.981
+	SymType:	0x02
+	LegType:	0x02
+	ClassType:	0x03
+	FieldNames:	982
+	Symbols:	983
+	Class:	1008
+	Class:	1009
+	Class:	1010
+	Class:	1011
+	Class:	1012
+	Class:	1013
+	StdDevs:	1.00000000000000
+	NullSym:	1014
+	NullValues:	1018
+	StatValues:	1019
+	Precision:	-3
+)
+
+(AVStr.982
+	S:	"Pop"
+)
+
+(SymList.983
+	Child:	984
+	Child:	988
+	Child:	992
+	Child:	996
+	Child:	1000
+	Child:	1004
+)
+
+(BShSym.984
+	Color:	985
+	Outline:	1
+	OutlineColor:	986
+	OutlineWidth:	0.10000000000000
+	BgColor:	987
+)
+
+(TClr.985
+	Red:	0xe6e1
+	Green:	0xfeff
+	Blue:	0xe618
+)
+
+(TClr.986
+)
+
+(TClr.987
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.988
+	Color:	989
+	Outline:	1
+	OutlineColor:	990
+	OutlineWidth:	0.10000000000000
+	BgColor:	991
+)
+
+(TClr.989
+	Red:	0x886b
+	Green:	0xfeff
+	Blue:	0x8777
+)
+
+(TClr.990
+)
+
+(TClr.991
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.992
+	Color:	993
+	Outline:	1
+	OutlineColor:	994
+	OutlineWidth:	0.10000000000000
+	BgColor:	995
+)
+
+(TClr.993
+	Green:	0xffff
+)
+
+(TClr.994
+)
+
+(TClr.995
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.996
+	Color:	997
+	Outline:	1
+	OutlineColor:	998
+	OutlineWidth:	0.10000000000000
+	BgColor:	999
+)
+
+(TClr.997
+	Red:	0x202
+	Green:	0xa9ff
+	Blue:	0xa9
+)
+
+(TClr.998
+)
+
+(TClr.999
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.1000
+	Color:	1001
+	Outline:	1
+	OutlineColor:	1002
+	OutlineWidth:	0.10000000000000
+	BgColor:	1003
+)
+
+(TClr.1001
+	Red:	0x101
+	Green:	0x54ff
+	Blue:	0x54
+)
+
+(TClr.1002
+)
+
+(TClr.1003
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(BShSym.1004
+	Color:	1005
+	Outline:	1
+	OutlineColor:	1006
+	OutlineWidth:	0.10000000000000
+	BgColor:	1007
+)
+
+(TClr.1005
+	Name:	"Transparent"
+)
+
+(TClr.1006
+	Name:	"Transparent"
+)
+
+(TClr.1007
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(LClass.1008
+	Label:	"1467 - 2819"
+	MinNum:	1467.00000000000000
+	MaxNum:	2819.00000000000000
+	Precision:	-3
+)
+
+(LClass.1009
+	Label:	"2820 - 3766"
+	MinNum:	2820.00000000000000
+	MaxNum:	3766.00000000000000
+	Precision:	-3
+)
+
+(LClass.1010
+	Label:	"3767 - 5094"
+	MinNum:	3767.00000000000000
+	MaxNum:	5094.00000000000000
+	Precision:	-3
+)
+
+(LClass.1011
+	Label:	"5095 - 6200"
+	MinNum:	5095.00000000000000
+	MaxNum:	6200.00000000000000
+	Precision:	-3
+)
+
+(LClass.1012
+	Label:	"6201 - 7713"
+	MinNum:	6201.00000000000000
+	MaxNum:	7713.00000000000000
+	Precision:	-3
+)
+
+(LClass.1013
+	IsNoData:	1
+	Label:	"No Data"
+	MaxNum:	-1.00000000000000
+	Precision:	-3
+)
+
+(BShSym.1014
+	Color:	1015
+	Outline:	1
+	OutlineColor:	1016
+	OutlineWidth:	0.10000000000000
+	BgColor:	1017
+)
+
+(TClr.1015
+	Name:	"Transparent"
+)
+
+(TClr.1016
+	Name:	"Transparent"
+)
+
+(TClr.1017
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(NameDict.1018
+)
+
+(NameDict.1019
+)
+
+(Thresh.1020
+)
+
+(GSet.1021
+)
+
+(TxPosPly.1022
+	HAlign:	3
+	VAlign:	3
+)
+
+(AttrSingle.1023
+	FTab:	971
+	Field:	973
+	UnionRule:	5
+	SplitRule:	3
+)
+
+(AttrSingle.1024
+	FTab:	971
+	Field:	974
+	UnionRule:	6
+	SplitRule:	4
+)
+
+(AttrSingle.1025
+	FTab:	971
+	Field:	975
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.1026
+	FTab:	971
+	Field:	976
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.1027
+	FTab:	971
+	Field:	977
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(LButn.1028
+	HelpTopic:	"New_button"
+	Update:	"Doc.NewUpdate"
+	Label:	"&New"
+	Click:	"View.New"
+)
+
+(LButn.1029
+	HelpTopic:	"Open_button"
+	Update:	"Doc.OpenUpdate"
+	Label:	"&Open"
+	Click:	"Doc.Open"
+)
+
+(LButn.1030
+	HelpTopic:	"Print_button"
+	Update:	"Doc.ActionUpdate"
+	Label:	"P&rint"
+	Click:	"Doc.Action"
+)
+
+(FN.1031
+	Path:	"$AVEXT/spatial.avx"
+)
+
+(NameDict.1032
+)
+
+(NameDict.1033
+	Obj:	1034
+)
+
+(AVDict.1034
+	InternalName:	"Spatial Analyst"
+	Key:	1035
+	Key:	1036
+	Value:	1037
+	Value:	1038
+)
+
+(AVStr.1035
+	S:	"Loaded"
+)
+
+(AVStr.1036
+	S:	"Version"
+)
+
+(Bool.1037
+	Truth:	1
+)
+
+(Numb.1038
+	N:	1001.00000000000000
+)
+
+(DocGUI.1039
+	Name:	"View"
+	Type:	"View"
+	Modified:	1
+	Visible:	1
+	MenuBar:	1040
+	ButnBar:	1177
+	Popups:	1221
+	ToolBar:	1240
+	NewScript:	"View.New"
+	OpenScript:	"Doc.Open"
+	ActionScript:	"Doc.Action"
+	NewUpdateScript:	"Doc.NewUpdate"
+	OpenUpdateScript:	"Doc.OpenUpdate"
+	ActionUpdateScript:	"Doc.ActionUpdate"
+	Title:	"Views"
+	Icon:	1291
+)
+
+(MenuBar.1040
+	Child:	1041
+	Child:	1057
+	Child:	1077
+	Child:	1098
+	Child:	1124
+	Child:	1148
+	Child:	1162
+	Child:	1172
+)
+
+(PMenu.1041
+	InternalName:	"File"
+	Child:	1042
+	Child:	1043
+	Child:	1044
+	Child:	1045
+	Child:	1046
+	Child:	1047
+	Child:	1048
+	Child:	1049
+	Child:	1050
+	Child:	1051
+	Child:	1052
+	Child:	1053
+	Child:	1054
+	Child:	1055
+	Child:	1056
+	Label:	"&File"
+)
+
+(Choice.1042
+	Help:	"Closes the active component"
+	HelpTopic:	"Close"
+	Label:	"&Close"
+	Click:	"Project.CloseDoc"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1043
+	Help:	"Closes all components"
+	HelpTopic:	"Close_All"
+	Label:	"Close &All"
+	Click:	"Project.CloseAll"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1044
+)
+
+(Choice.1045
+	Help:	"Allows you to specify the current working directory"
+	HelpTopic:	"Set_Working_Directory"
+	Label:	"Set &Working Directory..."
+	Click:	"Project.SetProjectWorkDir"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1046
+	Help:	"Saves the current project"
+	HelpTopic:	"Save_Project"
+	Label:	"&Save Project"
+	Click:	"Project.Save"
+	Shortcut:	"Keys.Ctrl+S"
+)
+
+(Space.1047
+)
+
+(Choice.1048
+	Help:	"Prints the view"
+	HelpTopic:	"Print"
+	Label:	"&Print..."
+	Click:	"View.Print"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1049
+	Help:	"Edits the printer and the printing options"
+	HelpTopic:	"Print_Setup"
+	Label:	"P&rint Setup..."
+	Click:	"Project.PrintSetup"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1050
+	Help:	"Exports the view"
+	HelpTopic:	"Export"
+	Update:	"View.HasThemesUpdate"
+	Label:	"&Export..."
+	Click:	"View.ExportDisp"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1051
+)
+
+(Choice.1052
+	InternalName:	"spatial"
+	Help:	"Displays the dialog box to delete, edit, and copy grid data sets"
+	HelpTopic:	"Manage_Grids@spatial.hlp"
+	Label:	"&Manage Grids..."
+	Click:	"Spatial.ManageGrids"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1053
+	InternalName:	"spatial"
+	Help:	"Imports ASCII, binary, DEM, and DTED files to grid data sets"
+	HelpTopic:	"Import_Grids@spatial.hlp"
+	Label:	"&Import Grids..."
+	Click:	"Spatial.Import"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1054
+	InternalName:	"spatial"
+	Help:	"Exports grid data sets to ASCII or binary files"
+	HelpTopic:	"Export_Grids@spatial.hlp"
+	Label:	"Export &Grids..."
+	Click:	"Spatial.Export"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1055
+	InternalName:	"spatial"
+)
+
+(Choice.1056
+	Help:	"Exits ArcView"
+	HelpTopic:	"Exit"
+	Label:	"E&xit"
+	Click:	"Project.Exit"
+	Shortcut:	"Keys.None"
+)
+
+(PMenu.1057
+	InternalName:	"Edit"
+	Child:	1058
+	Child:	1059
+	Child:	1060
+	Child:	1061
+	Child:	1062
+	Child:	1063
+	Child:	1064
+	Child:	1065
+	Child:	1066
+	Child:	1067
+	Child:	1068
+	Child:	1069
+	Child:	1070
+	Child:	1071
+	Child:	1072
+	Child:	1073
+	Child:	1074
+	Child:	1075
+	Child:	1076
+	Label:	"&Edit"
+)
+
+(Choice.1058
+	Help:	"Cuts the active themes to the clipboard"
+	HelpTopic:	"Cut_Themes"
+	Update:	"View.ActiveDeletableThemesUpdate"
+	Label:	"Cut T&hemes"
+	Click:	"View.CutThemes"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1059
+	Help:	"Copies the active themes to the clipboard"
+	HelpTopic:	"Copy_Themes"
+	Update:	"View.ActiveThemesUpdate"
+	Label:	"Cop&y Themes"
+	Click:	"View.CopyThemes"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1060
+	Help:	"Removes the active themes from the view"
+	HelpTopic:	"Delete_Themes"
+	Update:	"View.ActiveDeletableThemesUpdate"
+	Label:	"De&lete Themes"
+	Click:	"View.DeleteThemes"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1061
+)
+
+(Choice.1062
+	Disabled:	1
+	Help:	"Undo the last edit to graphics on a view"
+	HelpTopic:	"Undo_Graphic_Edit_on_a_view"
+	Update:	"View.UndoEditUpdate"
+	Label:	"&Undo Graphic Edit"
+	Click:	"View.UndoEdit"
+	Shortcut:	"Keys.Ctrl+Z"
+)
+
+(Choice.1063
+	Disabled:	1
+	Invisible:	1
+	Help:	"Redo the last edit operation on a theme that was undone"
+	HelpTopic:	"Redo_Edit_on_a_view"
+	Update:	"View.RedoEditUpdate"
+	Label:	"&Redo Feature Edit"
+	Click:	"View.RedoEdit"
+	Shortcut:	"Keys.Ctrl+Y"
+)
+
+(Space.1064
+)
+
+(Choice.1065
+	Disabled:	1
+	Help:	"Cuts the selected graphics to the clipboard"
+	HelpTopic:	"Cut_Graphics"
+	Update:	"View.CutUpdate"
+	Label:	"Cu&t Graphics"
+	Click:	"View.CutGraphics"
+	Shortcut:	"Keys.Ctrl+X"
+)
+
+(Choice.1066
+	Disabled:	1
+	Help:	"Copies the selected graphics to the clipboard"
+	HelpTopic:	"Copy_Graphics"
+	Update:	"View.CopyUpdate"
+	Label:	"&Copy Graphics"
+	Click:	"View.CopyGraphics"
+	Shortcut:	"Keys.Ctrl+C"
+)
+
+(Choice.1067
+	Disabled:	1
+	Help:	"Removes the selected graphics from the view"
+	HelpTopic:	"Delete_Graphics"
+	Update:	"View.DeleteUpdate"
+	Label:	"&Delete Graphics"
+	Click:	"View.DeleteGraphics"
+	Shortcut:	"Keys.Del"
+)
+
+(Space.1068
+)
+
+(Choice.1069
+	Disabled:	1
+	Help:	"Combines the selected polygons"
+	HelpTopic:	"Combine_Graphics"
+	Update:	"View.CombineUpdate"
+	Label:	"Com&bine Graphics"
+	Click:	"View.CombineGraphics"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1070
+	Disabled:	1
+	Help:	"Unions the selected graphics to create a new graphic"
+	HelpTopic:	"Union_Graphics"
+	Update:	"View.UnionUpdate"
+	Label:	"U&nion Graphics"
+	Click:	"View.UnionGraphics"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1071
+	Disabled:	1
+	Help:	"Subtracts one selected polygon from the other selected polygon"
+	HelpTopic:	"Subtract_Graphics"
+	Update:	"View.SubtractUpdate"
+	Label:	"&Subtract Graphics"
+	Click:	"View.SubtractGraphics"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1072
+	Disabled:	1
+	Help:	"Creates a new polygon from the area  of overlap between the selected polygons"
+	HelpTopic:	"Intersect_Graphics"
+	Update:	"View.IntersectUpdate"
+	Label:	"&Intersect Graphics"
+	Click:	"View.IntersectGraphics"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1073
+)
+
+(Choice.1074
+	Disabled:	1
+	Help:	"Inserts the contents of the clipboard"
+	HelpTopic:	"Paste"
+	Update:	"View.PasteUpdate"
+	Label:	"&Paste"
+	Click:	"View.Paste"
+	Shortcut:	"Keys.Ctrl+V"
+)
+
+(Space.1075
+)
+
+(Choice.1076
+	Disabled:	1
+	Help:	"Selects all graphics in the view"
+	HelpTopic:	"Select_All_Graphics"
+	Update:	"View.HasGraphicsUpdate"
+	Label:	"Select &All Graphics"
+	Click:	"Graphic.SelectAll"
+	Shortcut:	"Keys.None"
+)
+
+(PMenu.1077
+	InternalName:	"View"
+	Child:	1078
+	Child:	1079
+	Child:	1080
+	Child:	1081
+	Child:	1082
+	Child:	1083
+	Child:	1084
+	Child:	1085
+	Child:	1086
+	Child:	1087
+	Child:	1088
+	Child:	1089
+	Child:	1090
+	Child:	1091
+	Child:	1092
+	Child:	1093
+	Child:	1094
+	Child:	1095
+	Child:	1096
+	Child:	1097
+	Label:	"&View"
+)
+
+(Choice.1078
+	Help:	"Displays the dialog box to edit properties of the view"
+	HelpTopic:	"View_Properties"
+	Label:	"&Properties..."
+	Click:	"View.Properties"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1079
+)
+
+(Choice.1080
+	Help:	"Inserts themes into the view"
+	HelpTopic:	"Add_Theme"
+	Label:	"&Add Theme..."
+	Click:	"View.Add"
+	Shortcut:	"Keys.Ctrl+T"
+)
+
+(Choice.1081
+	Disabled:	1
+	Help:	"Displays a dialog box to create a geocoded theme"
+	HelpTopic:	"Geocode_Addresses"
+	Update:	"View.GeocodeUpdate"
+	Label:	"&Geocode Addresses..."
+	Click:	"View.Geocode"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1082
+	Disabled:	1
+	Help:	"Displays a dialog box to create an XY or dynamic segmentation event-based theme "
+	HelpTopic:	"Add_Event_Theme"
+	Update:	"View.AddEventUpdate"
+	Label:	"Add &Event Theme..."
+	Click:	"View.AddEvent"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1083
+	Help:	"Creates a new theme"
+	HelpTopic:	"New_Theme"
+	Label:	"&New Theme..."
+	Click:	"View.NewTheme"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1084
+	Help:	"Makes all themes visible"
+	HelpTopic:	"Themes_On_Themes_Off"
+	Update:	"View.HasThemesUpdate"
+	Label:	"&Themes On"
+	Click:	"View.ThemesOn"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1085
+	Help:	"Makes all themes invisible"
+	HelpTopic:	"Themes_On_Themes_Off"
+	Update:	"View.HasThemesUpdate"
+	Label:	"T&hemes Off"
+	Click:	"View.ThemesOff"
+	Shortcut:	"Keys.Esc"
+)
+
+(Space.1086
+)
+
+(Choice.1087
+	Help:	"Create a Layout from the View"
+	HelpTopic:	"Layout_menu_choice"
+	Update:	"View.HasThemesUpdate"
+	Label:	"La&yout..."
+	Click:	"View.Layout"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1088
+)
+
+(Choice.1089
+	Help:	"Zooms to the extent of all themes"
+	HelpTopic:	"Zoom_to_Full_Extent"
+	Update:	"View.HasDataUpdate"
+	Label:	"Full E&xtent"
+	Click:	"View.ZoomFullExtent"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1090
+	Help:	"Zooms in on the center of the display"
+	HelpTopic:	"Zoom_In"
+	Update:	"View.HasDataUpdate"
+	Label:	"Zoom &In"
+	Click:	"View.ZoomIn"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1091
+	Help:	"Zooms out from the center of the display"
+	HelpTopic:	"Zoom_Out"
+	Update:	"View.HasDataUpdate"
+	Label:	"Zoom &Out"
+	Click:	"View.ZoomOut"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1092
+	Help:	"Zooms to the extent of active themes"
+	HelpTopic:	"Zoom_to_Active_Theme"
+	Update:	"View.ActiveThemesUpdate"
+	Label:	"&Zoom To Themes"
+	Click:	"View.ZoomToThemes"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1093
+	Help:	"Zooms to the extent of the selected features"
+	HelpTopic:	"Zoom_to_Selected"
+	Update:	"View.SelectableThemesUpdate"
+	Label:	"Zoom To &Selected"
+	Click:	"View.ZoomToSelected"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1094
+	Disabled:	1
+	Help:	"Goes back to the previous extent you were viewing"
+	HelpTopic:	"Zoom_Previous"
+	Update:	"View.UndoZoomUpdate"
+	Label:	"Zoom Pre&vious"
+	Click:	"View.UndoZoom"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1095
+)
+
+(Choice.1096
+	Help:	"Finds features in the active themes using the text you enter"
+	HelpTopic:	"Find"
+	Update:	"View.TabularThemesUpdate"
+	Label:	"&Find..."
+	Click:	"View.Find"
+	Shortcut:	"Keys.Ctrl+F"
+)
+
+(Choice.1097
+	Disabled:	1
+	Help:	"Locates an address in the active, matchable theme"
+	HelpTopic:	"Locate_Address"
+	Update:	"View.LocateUpdate"
+	Label:	"&Locate Address..."
+	Click:	"View.Locate"
+	Shortcut:	"Keys.None"
+)
+
+(PMenu.1098
+	InternalName:	"Theme"
+	Child:	1099
+	Child:	1100
+	Child:	1101
+	Child:	1102
+	Child:	1103
+	Child:	1104
+	Child:	1105
+	Child:	1106
+	Child:	1107
+	Child:	1108
+	Child:	1109
+	Child:	1110
+	Child:	1111
+	Child:	1112
+	Child:	1113
+	Child:	1114
+	Child:	1115
+	Child:	1116
+	Child:	1117
+	Child:	1118
+	Child:	1119
+	Child:	1120
+	Child:	1121
+	Child:	1122
+	Child:	1123
+	Label:	"&Theme"
+)
+
+(Choice.1099
+	Help:	"Displays the dialog box to edit properties of the active theme"
+	HelpTopic:	"Theme_Properties"
+	Update:	"View.ActiveThemesUpdate"
+	Label:	"&Properties..."
+	Click:	"View.ThemeProperties"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1100
+)
+
+(Choice.1101
+	Help:	"Starts or stops editing of shapefile"
+	HelpTopic:	"Start_Stop_Editing_in_a_view"
+	Update:	"View.ToggleEditingUpdate"
+	Label:	"Start &Editing"
+	Click:	"View.ToggleEditing"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1102
+	Disabled:	1
+	Help:	"Save edits to the source shapefile"
+	HelpTopic:	"Save_edits_theme"
+	Update:	"View.SaveEditsUpdate"
+	Label:	"Save Ed&its"
+	Click:	"View.SaveEdits"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1103
+	Disabled:	1
+	Help:	"Saves edits to a new shapefile"
+	HelpTopic:	"Save_edits_as_theme"
+	Update:	"View.SaveEditsUpdate"
+	Label:	"Save E&dits As..."
+	Click:	"View.SaveEditsAs"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1104
+	Help:	"Converts a theme to a shapefile"
+	HelpTopic:	"Convert_to_Shapefile"
+	Update:	"View.ExportUpdate"
+	Label:	"Convert to &Shapefile..."
+	Click:	"View.Export"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1105
+	InternalName:	"spatial"
+	Help:	"Converts themes to grid themes"
+	HelpTopic:	"Convert_to_Grid@spatial.hlp"
+	Update:	"Spatial.ConvertToGridUpdate"
+	Label:	"Convert to &Grid..."
+	Click:	"Spatial.ConvertToGrid"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1106
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Saves the data set associated with a grid theme as a permanent data set"
+	HelpTopic:	"Save_Data_Set@spatial.hlp"
+	Update:	"Spatial.SaveDataSetUpdate"
+	Label:	"Sa&ve Data Set..."
+	Click:	"Spatial.SaveDataSet"
+	Shortcut:	"Keys.Ctrl+D"
+)
+
+(Space.1107
+)
+
+(Choice.1108
+	Help:	"Displays the legends of the active themes"
+	HelpTopic:	"Edit_Legend"
+	Update:	"View.ActiveThemesUpdate"
+	Label:	"Edit &Legend..."
+	Click:	"View.EditLegendClick"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1109
+	Help:	"Shows or hides the active themes' legends"
+	HelpTopic:	"Hide_show_Legend"
+	Update:	"View.ActiveThemesUpdate"
+	Label:	"&Hide/Show Legend"
+	Click:	"View.ToggleLegend"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1110
+)
+
+(Choice.1111
+	Disabled:	1
+	Help:	"Displays the Re-match dialog for re-matching addresses"
+	HelpTopic:	"Re_match_Addresses"
+	Update:	"View.EditMatchUpdate"
+	Label:	"&Re-match Addresses..."
+	Click:	"View.EditMatch"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1112
+)
+
+(Choice.1113
+	Help:	"Labels features in active, visible themes"
+	HelpTopic:	"Auto_label"
+	Update:	"View.LabelThemesUpdate"
+	Label:	"&Auto-label..."
+	Click:	"View.LabelThemes"
+	Shortcut:	"Keys.Ctrl+L"
+)
+
+(Choice.1114
+	Disabled:	1
+	Help:	"Removes any labels from active themes"
+	HelpTopic:	"Remove_Labels"
+	Update:	"View.RemoveThemeLabelsUpdate"
+	Label:	"Rem&ove Labels"
+	Click:	"View.RemoveThemeLabels"
+	Shortcut:	"Keys.Ctrl+R"
+)
+
+(Choice.1115
+	Disabled:	1
+	Help:	"Removes the overlapping labels from active themes, if they are still green."
+	HelpTopic:	"Remove_Overlapping_Labels"
+	Update:	"View.RemoveOverlapThemeLabelsUpdate"
+	Label:	"Remove Overlappi&ng Labels"
+	Click:	"View.RemoveOverlapThemeLabels"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1116
+	Disabled:	1
+	Help:	"Converts selected overlapping labels to symbol of selected good label"
+	HelpTopic:	"Convert_Overlapping_Labels"
+	Update:	"View.ConvertOverlapLabelsUpdate"
+	Label:	"&Convert Overlapping Labels"
+	Click:	"View.ConvertOverlapLabels"
+	Shortcut:	"Keys.Ctrl+O"
+)
+
+(Space.1117
+)
+
+(Choice.1118
+	Help:	"Opens the tables of the active themes"
+	HelpTopic:	"Open_Theme_Table"
+	Update:	"View.TabularThemesUpdate"
+	Label:	"&Table..."
+	Click:	"View.ShowTable"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1119
+	Help:	"Displays the Query Builder to select features with a logical expression"
+	HelpTopic:	"Query_Builder"
+	Update:	"View.AttributeThemesUpdate"
+	Label:	"&Query..."
+	Click:	"View.Query"
+	Shortcut:	"Keys.Ctrl+Q"
+)
+
+(Choice.1120
+	Help:	"Selects features in the active themes using another theme's features"
+	HelpTopic:	"Select_By_Theme"
+	Update:	"View.SelectableThemesUpdate"
+	Label:	"Select &By Theme..."
+	Click:	"View.SelectByTheme"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1121
+	Help:	"Unselects the selected features of all active themes"
+	HelpTopic:	"Clear_Selected_Features"
+	Update:	"View.AttributeThemesUpdate"
+	Label:	"Clear Selected &Features"
+	Click:	"View.ClearSelect"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1122
+	InternalName:	"spatial"
+)
+
+(Choice.1123
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Brings up the map query builder or map calculator associated with a grid theme"
+	HelpTopic:	"Edit_Theme_Expression@spatial.hlp"
+	Update:	"Spatial.EditExpressionUpdate"
+	Label:	"Edit The&me Expression..."
+	Click:	"Spatial.EditExpression"
+	Shortcut:	"Keys.Ctrl+E"
+)
+
+(PMenu.1124
+	InternalName:	"Spatial"
+	Child:	1125
+	Child:	1126
+	Child:	1127
+	Child:	1128
+	Child:	1129
+	Child:	1130
+	Child:	1131
+	Child:	1132
+	Child:	1133
+	Child:	1134
+	Child:	1135
+	Child:	1136
+	Child:	1137
+	Child:	1138
+	Child:	1139
+	Child:	1140
+	Child:	1141
+	Child:	1142
+	Child:	1143
+	Child:	1144
+	Child:	1145
+	Child:	1146
+	Child:	1147
+	Label:	"&Analysis"
+)
+
+(Choice.1125
+	InternalName:	"spatial"
+	Help:	"Displays the dialog box to edit the analysis properties"
+	HelpTopic:	"Analysis_Properties@spatial.hlp"
+	Update:	"View.HasThemesUpdate"
+	Label:	"&Properties..."
+	Click:	"Spatial.AnalysisProperties"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1126
+	InternalName:	"spatial"
+)
+
+(Choice.1127
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Finds continuous distances from features in a theme"
+	HelpTopic:	"Find_Distance@spatial.hlp"
+	Update:	"Spatial.HasActiveIntegerGridOrFeatureThemeUpdate"
+	Label:	"Find &Distance"
+	Click:	"Spatial.Distance"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1128
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Creates zones of proximity for features in a theme"
+	HelpTopic:	"Assign_Proximity@spatial.hlp"
+	Update:	"Spatial.HasActiveIntegerGridOrFeatureThemeUpdate"
+	Label:	"Assign Pro&ximity"
+	Click:	"Spatial.Proximity"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1129
+	InternalName:	"spatial"
+)
+
+(Choice.1130
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Creates a density surface from a point theme"
+	HelpTopic:	"Calculate_Density@spatial.hlp"
+	Update:	"Spatial.DensityUpdate"
+	Label:	"Calculate D&ensity..."
+	Click:	"Spatial.Density"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1131
+	InternalName:	"spatial"
+)
+
+(Choice.1132
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Creates a continuous surface from a point theme"
+	HelpTopic:	"Interpolate_Surface@spatial.hlp"
+	Update:	"Spatial.SurfaceUpdate"
+	Label:	"Interpolate S&urface..."
+	Click:	"Spatial.Surface"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1133
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Derives slope from a grid theme"
+	HelpTopic:	"Derive_Slope@spatial.hlp"
+	Update:	"Spatial.HasActiveGridThemeUpdate"
+	Label:	"Derive &Slope"
+	Click:	"Spatial.Slope"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1134
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Derives aspect from a grid theme"
+	HelpTopic:	"Derive_Aspect@spatial.hlp"
+	Update:	"Spatial.HasActiveGridThemeUpdate"
+	Label:	"Derive &Aspect"
+	Click:	"Spatial.Aspect"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1135
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Computes hillshade values for a grid theme"
+	HelpTopic:	"Compute_Hillshade@spatial.hlp"
+	Update:	"Spatial.HasActiveGridThemeUpdate"
+	Label:	"Compute Hi&llshade..."
+	Click:	"Spatial.Hillshade"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1136
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Creates contours from a point or grid theme"
+	HelpTopic:	"Create_Contours@spatial.hlp"
+	Update:	"Spatial.HasActiveGridOrNumericPointThemeUpdate"
+	Label:	"Create C&ontours..."
+	Click:	"Spatial.Contour"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1137
+	InternalName:	"spatial"
+)
+
+(Choice.1138
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Calculates a statistic for multiple grid themes"
+	HelpTopic:	"Cell_Statistics@spatial.hlp"
+	Update:	"Spatial.CellStatisticsUpdate"
+	Label:	"&Cell Statistics..."
+	Click:	"Spatial.CellStatistics"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1139
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Summarizes values in a grid theme within the zones of another theme"
+	HelpTopic:	"Summarize_Zones@spatial.hlp"
+	Update:	"Spatial.ZoneOperationUpdate"
+	Label:	"Summarize &Zones..."
+	Click:	"Spatial.SummarizeZones"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1140
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Creates a histogram distribution of a grid theme for each zone in another theme"
+	HelpTopic:	"Histogram_By_Zone@spatial.hlp"
+	Update:	"Spatial.ZoneOperationUpdate"
+	Label:	"&Histogram By Zone..."
+	Click:	"Spatial.ZoneHistogram"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1141
+	InternalName:	"spatial"
+	Help:	"Tabulates the area of one theme within the zones of another theme"
+	HelpTopic:	"Tabulate_Areas@spatial.hlp"
+	Update:	"Spatial.TabulateAreasUpdate"
+	Label:	"&Tabulate Areas..."
+	Click:	"Spatial.TabulateAreas"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1142
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Performs spatial selection on multiple grid themes"
+	HelpTopic:	"Map_Query@spatial.hlp"
+	Update:	"Spatial.HasGridThemeUpdate"
+	Label:	"Map &Query..."
+	Click:	"Spatial.Query"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1143
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Displays the dialog box to create a grid theme with an algebraic statement"
+	HelpTopic:	"Map_Calculator@spatial.hlp"
+	Update:	"Spatial.HasGridThemeUpdate"
+	Label:	"&Map Calculator..."
+	Click:	"Spatial.Calculator"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1144
+	InternalName:	"spatial"
+)
+
+(Choice.1145
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Calculates a statistic on a grid or point theme over a specified neighborhood"
+	HelpTopic:	"Neighborhood_Statistics@spatial.hlp"
+	Update:	"Spatial.HasActiveGridOrNumericPointThemeUpdate"
+	Label:	"&Neighborhood Statistics..."
+	Click:	"Spatial.NbrStatistics"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1146
+	InternalName:	"spatial"
+)
+
+(Choice.1147
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Reclassifies the values in a grid theme"
+	HelpTopic:	"Reclassify@spatial.hlp"
+	Update:	"Spatial.HasActiveGridThemeUpdate"
+	Label:	"&Reclassify..."
+	Click:	"Spatial.Reclassify"
+	Shortcut:	"Keys.None"
+)
+
+(PMenu.1148
+	InternalName:	"Graphics"
+	Child:	1149
+	Child:	1150
+	Child:	1151
+	Child:	1152
+	Child:	1153
+	Child:	1154
+	Child:	1155
+	Child:	1156
+	Child:	1157
+	Child:	1158
+	Child:	1159
+	Child:	1160
+	Child:	1161
+	Label:	"&Graphics"
+)
+
+(Choice.1149
+	Disabled:	1
+	Help:	"Displays the property editor for the selected graphic"
+	HelpTopic:	"Graphic_Properties"
+	Update:	"Graphic.HasSelectionUpdate"
+	Label:	"&Properties..."
+	Click:	"Graphic.Edit"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1150
+)
+
+(Choice.1151
+	Disabled:	1
+	Help:	"Displays a dialog box to adjust size and position of selected graphic"
+	HelpTopic:	"Size_and_Position"
+	Update:	"Graphic.SingleSelectionUpdate"
+	Label:	"&Size and Position..."
+	Click:	"Graphic.SizePos"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1152
+	Disabled:	1
+	Help:	"Aligns the selected graphics"
+	HelpTopic:	"Align"
+	Update:	"Graphic.HasSelectionUpdate"
+	Label:	"&Align..."
+	Click:	"Graphic.Align"
+	Shortcut:	"Keys.Ctrl+A"
+)
+
+(Space.1153
+)
+
+(Choice.1154
+	Disabled:	1
+	Help:	"Moves selected graphics in front of other graphics"
+	HelpTopic:	"Bring_to_Front_on_a_view"
+	Update:	"Graphic.HasSelectionUpdate"
+	Label:	"Bring to &Front"
+	Click:	"Graphic.ToFront"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1155
+	Disabled:	1
+	Help:	"Moves selected graphics behind other graphics"
+	HelpTopic:	"Send_to_Back_on_a_view"
+	Update:	"Graphic.HasSelectionUpdate"
+	Label:	"Send to &Back "
+	Click:	"Graphic.ToBack"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1156
+	Disabled:	1
+	Help:	"Groups selected graphics"
+	HelpTopic:	"Group_on_a_view"
+	Update:	"Graphic.GroupUpdate"
+	Label:	"&Group"
+	Click:	"Graphic.Group"
+	Shortcut:	"Keys.Ctrl+G"
+)
+
+(Choice.1157
+	Disabled:	1
+	Help:	"Ungroups selected graphics"
+	HelpTopic:	"Ungroup_on_a_view"
+	Update:	"Graphic.UngroupUpdate"
+	Label:	"&Ungroup"
+	Click:	"Graphic.Ungroup"
+	Shortcut:	"Keys.Ctrl+U"
+)
+
+(Space.1158
+)
+
+(Choice.1159
+	Disabled:	1
+	Help:	"Associates selected graphics with active themes"
+	HelpTopic:	"Attach_Graphics"
+	Update:	"View.AddGraphicsUpdate"
+	Label:	"A&ttach Graphics"
+	Click:	"View.AddGraphics"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1160
+	Disabled:	1
+	Help:	"Removes association between graphics and active themes"
+	HelpTopic:	"Detach_Graphics"
+	Update:	"View.ClearGraphicsUpdate"
+	Label:	"&Detach Graphics"
+	Click:	"View.ClearGraphics"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1161
+)
+
+(PMenu.1162
+	InternalName:	"Window"
+	Child:	1163
+	Child:	1164
+	Child:	1165
+	Child:	1166
+	Child:	1167
+	Child:	1168
+	Child:	1170
+	Child:	1171
+	Label:	"&Window"
+)
+
+(Choice.1163
+	Help:	"Arranges windows as non-overlapping tiles"
+	HelpTopic:	"Tile"
+	Label:	"&Tile"
+	Click:	"Project.Tile"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1164
+	Help:	"Arranges windows"
+	HelpTopic:	"Cascade"
+	Label:	"&Cascade"
+	Click:	"Project.Cascade"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1165
+	Help:	"Arranges iconified windows"
+	HelpTopic:	"Arrange_Icons"
+	Label:	"&Arrange Icons"
+	Click:	"Project.ArrangeIcons"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1166
+)
+
+(Choice.1167
+	Help:	"Shows the symbol window"
+	HelpTopic:	"Show_Symbol_Window"
+	Label:	"Show Symbol Window..."
+	Click:	"Project.ShowHideSymWin"
+	Shortcut:	"Keys.Ctrl+P"
+)
+
+(Space.1168
+	ObjectTag:	1169
+	Update:	"WindowMenuUpdate"
+)
+
+(AVStr.1169
+	S:	"lar_cancer.apr Lung Samples"
+)
+
+(Choice.1170
+	Help:	"Activates lar_cancer.apr"
+	Label:	"&1 lar_cancer.apr"
+	Click:	"WindowActivate"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1171
+	Help:	"Activates Lung Samples"
+	Label:	"&2 Lung Samples"
+	Click:	"WindowActivate"
+	Shortcut:	"Keys.None"
+)
+
+(PMenu.1172
+	InternalName:	"Help"
+	Child:	1173
+	Child:	1174
+	Child:	1175
+	Child:	1176
+	Label:	"&Help"
+)
+
+(Choice.1173
+	Help:	"Displays the dialog for browsing and searching ArcView's help system"
+	HelpTopic:	"Help_on_Help_Topics"
+	Label:	"Help &Topics..."
+	Click:	"Project.HelpTopics"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1174
+	Help:	"Provides instructions for how to obtain help from ArcView"
+	HelpTopic:	"Help_on_How_to_Get_Help"
+	Label:	"&How to Get Help..."
+	Click:	"Project.HelpHelp"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1175
+)
+
+(Choice.1176
+	Help:	"Provides information about ArcView"
+	HelpTopic:	"About"
+	Label:	"&About ArcView..."
+	Click:	"Project.About"
+	Shortcut:	"Keys.None"
+)
+
+(ButnBar.1177
+	Child:	1178
+	Child:	1180
+	Child:	1181
+	Child:	1183
+	Child:	1184
+	Child:	1186
+	Child:	1188
+	Child:	1190
+	Child:	1191
+	Child:	1193
+	Child:	1195
+	Child:	1197
+	Child:	1198
+	Child:	1200
+	Child:	1202
+	Child:	1204
+	Child:	1206
+	Child:	1208
+	Child:	1210
+	Child:	1211
+	Child:	1213
+	Child:	1215
+	Child:	1216
+	Child:	1218
+	Child:	1219
+)
+
+(Butn.1178
+	Help:	"Save Project//Saves the current project"
+	HelpTopic:	"Save_Project"
+	Icon:	1179
+	Click:	"Project.Save"
+)
+
+(AVIcon.1179
+	Name:	"Save"
+	Res:	"Icons.Save"
+
+)
+
+(Space.1180
+)
+
+(Butn.1181
+	Help:	"Add Theme//Inserts themes into the view"
+	HelpTopic:	"Add_Theme"
+	Icon:	1182
+	Click:	"View.Add"
+)
+
+(AVIcon.1182
+	Name:	"AddTheme"
+	Res:	"Icons.AddTheme"
+
+)
+
+(Space.1183
+)
+
+(Butn.1184
+	Help:	"Theme Properties//Displays the dialog box to edit properties of the active theme"
+	HelpTopic:	"Theme_Properties"
+	Update:	"View.ActiveThemesUpdate"
+	Icon:	1185
+	Click:	"View.ThemeProperties"
+)
+
+(AVIcon.1185
+	Name:	"Props"
+	Res:	"Icons.Props"
+
+)
+
+(Butn.1186
+	Help:	"Edit Legend//Displays the legends of the active themes"
+	HelpTopic:	"Edit_Legend"
+	Update:	"View.ActiveThemesUpdate"
+	Icon:	1187
+	Click:	"View.EditLegendClick"
+)
+
+(AVIcon.1187
+	Name:	"Legend"
+	Res:	"Icons.Legend"
+
+)
+
+(Butn.1188
+	Help:	"Open Theme Table//Opens the tables of the active themes"
+	HelpTopic:	"Open_Theme_Table"
+	Update:	"View.TabularThemesUpdate"
+	Icon:	1189
+	Click:	"View.ShowTable"
+)
+
+(AVIcon.1189
+	Name:	"Table"
+	Res:	"Icons.Table"
+
+)
+
+(Space.1190
+)
+
+(Butn.1191
+	Help:	"Find//Finds features in the active themes using the text you enter"
+	HelpTopic:	"Find"
+	Update:	"View.TabularThemesUpdate"
+	Icon:	1192
+	Click:	"View.Find"
+)
+
+(AVIcon.1192
+	Name:	"Find"
+	Res:	"Icons.Find"
+
+)
+
+(Butn.1193
+	Disabled:	1
+	Help:	"Locate Address//Locates an address in the active, matchable theme"
+	HelpTopic:	"Locate_Address"
+	Update:	"View.LocateUpdate"
+	Icon:	1194
+	Click:	"View.Locate"
+)
+
+(AVIcon.1194
+	Name:	"AddMatch"
+	Res:	"Icons.AddMatch"
+
+)
+
+(Butn.1195
+	Help:	"Query Builder//Displays the Query Builder to select features with a logical expression"
+	HelpTopic:	"Query_Builder"
+	Update:	"View.AttributeThemesUpdate"
+	Icon:	1196
+	Click:	"View.Query"
+)
+
+(AVIcon.1196
+	Name:	"QueryBuilder"
+	Res:	"Icons.QueryBuilder"
+
+)
+
+(Space.1197
+)
+
+(Butn.1198
+	Help:	"Zoom to Full Extent//Zooms to the extent of all themes"
+	HelpTopic:	"Zoom_to_Full_Extent"
+	Update:	"View.HasDataUpdate"
+	Icon:	1199
+	Click:	"View.ZoomFullExtent"
+)
+
+(AVIcon.1199
+	Name:	"ZoomView"
+	Res:	"Icons.ZoomView"
+
+)
+
+(Butn.1200
+	Help:	"Zoom to Active Theme(s)//Zooms to the extent of active themes"
+	HelpTopic:	"Zoom_to_Active_Theme"
+	Update:	"View.ActiveThemesUpdate"
+	Icon:	1201
+	Click:	"View.ZoomToThemes"
+)
+
+(AVIcon.1201
+	Name:	"ZoomTheme"
+	Res:	"Icons.ZoomTheme"
+
+)
+
+(Butn.1202
+	Help:	"Zoom to Selected//Zooms to the extent of the selected features"
+	HelpTopic:	"Zoom_to_Selected"
+	Update:	"View.SelectableThemesUpdate"
+	Icon:	1203
+	Click:	"View.ZoomToSelected"
+)
+
+(AVIcon.1203
+	Name:	"ZoomToSelected"
+	Res:	"Icons.ZoomToSelected"
+
+)
+
+(Butn.1204
+	Help:	"Zoom In//Zooms in on the center of the display"
+	HelpTopic:	"Zoom_In"
+	Update:	"View.HasDataUpdate"
+	Icon:	1205
+	Click:	"View.ZoomIn"
+)
+
+(AVIcon.1205
+	Name:	"ZoomIn"
+	Res:	"Icons.ZoomIn"
+
+)
+
+(Butn.1206
+	Help:	"Zoom Out//Zooms out from the center of the display"
+	HelpTopic:	"Zoom_Out"
+	Update:	"View.HasDataUpdate"
+	Icon:	1207
+	Click:	"View.ZoomOut"
+)
+
+(AVIcon.1207
+	Name:	"ZoomOut"
+	Res:	"Icons.ZoomOut"
+
+)
+
+(Butn.1208
+	Disabled:	1
+	Help:	"Zoom to Previous Extent//Goes back to the previous extent you were viewing"
+	HelpTopic:	"Zoom_Previous"
+	Update:	"View.UndoZoomUpdate"
+	Icon:	1209
+	Click:	"View.UndoZoom"
+)
+
+(AVIcon.1209
+	Name:	"ZoomPrevious"
+	Res:	"Icons.ZoomPrevious"
+
+)
+
+(Space.1210
+)
+
+(Butn.1211
+	Disabled:	1
+	Help:	"Select Features Using Graphic//Selects features in active themes using selected graphics"
+	HelpTopic:	"Select_Features_Using_Graphic"
+	Update:	"View.SpatialSelectUpdate"
+	Icon:	1212
+	Click:	"View.SpatialSelect"
+)
+
+(AVIcon.1212
+	Name:	"SpatialSelect"
+	Res:	"Icons.SpatialSelect"
+
+)
+
+(Butn.1213
+	Help:	"Clear Selected Features//Unselects the selected features of all active themes"
+	HelpTopic:	"Clear_Selected_Features"
+	Update:	"View.AttributeThemesUpdate"
+	Icon:	1214
+	Click:	"View.ClearSelect"
+)
+
+(AVIcon.1214
+	Name:	"SelectNone"
+	Res:	"Icons.SelectNone"
+
+)
+
+(Space.1215
+)
+
+(Butn.1216
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Histogram//Displays the histogram distribution of the values in a grid theme"
+	HelpTopic:	"Histogram@spatial.hlp"
+	Update:	"Spatial.HistogramUpdate"
+	Icon:	1217
+	Click:	"Spatial.Histogram"
+)
+
+(AVIcon.1217
+	Name:	"Histogram"
+	Res:	"Icons.Histogram"
+
+)
+
+(Space.1218
+	InternalName:	"spatial"
+)
+
+(Butn.1219
+	Help:	"Help//Gets help about the next button, tool, or menu choice you click"
+	HelpTopic:	"Help_button"
+	Icon:	1220
+	Click:	"Help.Tool"
+)
+
+(AVIcon.1220
+	Name:	"HelpTool"
+	Res:	"Icons.HelpTool"
+
+)
+
+(PopupSet.1221
+	Child:	1222
+)
+
+(Popup.1222
+	Child:	1223
+	Child:	1224
+	Child:	1225
+	Child:	1226
+	Child:	1227
+	Child:	1228
+	Child:	1229
+	Child:	1230
+	Child:	1231
+	Child:	1232
+	Child:	1233
+	Child:	1234
+	Child:	1235
+	Child:	1236
+	Child:	1237
+	Child:	1238
+	Child:	1239
+	Label:	"Menu"
+)
+
+(Choice.1223
+	Disabled:	1
+	Invisible:	1
+	Help:	"Deletes the last entered point on the line or polygon being drawn"
+	Update:	"View.DelLastPointUpdate"
+	Label:	"Delete Last Point"
+	Click:	"View.DeleteLastPoint"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1224
+	Help:	"Undo the last edit to features in a theme"
+	HelpTopic:	"Undo_Feature_Edit_on_a_view"
+	Update:	"View.UndoEditUpdate"
+	Label:	"Undo Feature Edit"
+	Click:	"View.UndoEdit"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1225
+	Disabled:	1
+	Help:	"Redo the last edit operation on a theme that was undone"
+	Update:	"View.RedoEditUpdate"
+	Label:	"Redo Feature Edit"
+	Click:	"View.RedoEdit"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1226
+)
+
+(Choice.1227
+	Help:	"Turns general snapping on"
+	Update:	"View.ToggleGeneralSnapUpdate"
+	Label:	"Enable General Snapping"
+	Click:	"View.ToggleGeneralSnap"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1228
+	Help:	"Turns interactive snapping on"
+	Update:	"View.ToggleInteractiveSnapUpdate"
+	Label:	"Enable Interactive Snapping"
+	Click:	"View.ToggleInteractiveSnap"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1229
+)
+
+(Choice.1230
+	Disabled:	1
+	Invisible:	1
+	Help:	"Snaps the next entered point to the nearest vertex within the user tolerance"
+	Update:	"View.InteractiveSnapUpdate"
+	Label:	"Snap to Vertex"
+	Click:	"View.SnapToVertex"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1231
+	Disabled:	1
+	Invisible:	1
+	Help:	"Snaps the next entered point to the nearest line segment"
+	Update:	"View.InteractiveSnapUpdate"
+	Label:	"Snap to Boundary"
+	Click:	"View.SnapToBoundary"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1232
+	Disabled:	1
+	Invisible:	1
+	Help:	"Snaps the next entered point to the nearest node common to two or more features"
+	Update:	"View.InteractiveSnapUpdate"
+	Label:	"Snap to Intersection"
+	Click:	"View.SnapToIntersection"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1233
+	Disabled:	1
+	Invisible:	1
+	Help:	"Snaps the next entered point to the nearest endpoint of an existing line"
+	Update:	"View.SnapToEndPointUpdate"
+	Label:	"Snap to Endpoint"
+	Click:	"View.SnapToEndPoint"
+	Shortcut:	"Keys.None"
+)
+
+(Space.1234
+)
+
+(Choice.1235
+	Help:	"Unselects the selected features in all active themes"
+	Update:	"View.AttributeThemesUpdate"
+	Label:	"Clear Selection"
+	Click:	"View.ClearSelect"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1236
+	Help:	"Zooms in at point where you click to bring up popup menu"
+	Update:	"View.HasDataUpdate"
+	Label:	"Zoom In"
+	Click:	"View.PopupZoomIn"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1237
+	Help:	"Zooms out from point where you click to bring up popup menu"
+	Update:	"View.HasDataUpdate"
+	Label:	"Zoom Out"
+	Click:	"View.PopupZoomOut"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1238
+	Help:	"Zooms to the extent of the selected features"
+	Update:	"View.SelectableThemesUpdate"
+	Label:	"Zoom to Selected"
+	Click:	"View.ZoomToSelected"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.1239
+	Help:	"Centers display on point where you click to bring up popup"
+	Update:	"View.HasDataUpdate"
+	Label:	"Pan"
+	Click:	"View.PopupPan"
+	Shortcut:	"Keys.None"
+)
+
+(ToolBar.1240
+	Child:	1241
+	Child:	1243
+	Child:	1245
+	Child:	1247
+	Child:	1249
+	Child:	1251
+	Child:	1253
+	Child:	1255
+	Child:	1257
+	Child:	1259
+	Child:	1261
+	Child:	1263
+	Child:	1265
+	Child:	1284
+	Child:	1289
+)
+
+(Tool.1241
+	Help:	"Identify//Provides information about a feature"
+	HelpTopic:	"Identify_tool"
+	Update:	"View.IdentifyUpdate"
+	Icon:	1242
+	Cursor:	"Cursors.ID"
+	Apply:	"View.Identify"
+)
+
+(AVIcon.1242
+	Name:	"ID"
+	Res:	"Icons.ID"
+
+)
+
+(Tool.1243
+	Help:	"Pointer//Selects, moves, and resizes graphics"
+	HelpTopic:	"Pointer_tool"
+	Update:	"View.HasDataUpdate"
+	Icon:	1244
+	Cursor:	"Cursors.Select"
+	Apply:	"View.Select"
+	Click:	"View.SelectTool"
+)
+
+(AVIcon.1244
+	Name:	"Select"
+	Res:	"Icons.Select"
+
+)
+
+(Tool.1245
+	Disabled:	1
+	Help:	"Vertex Edit//Adds, moves, and deletes vertices of features and graphics"
+	HelpTopic:	"Vertex_Edit_tool"
+	Update:	"View.SelectToEditUpdate"
+	Icon:	1246
+	Cursor:	"Cursors.SelectEdit"
+	Apply:	"View.SelectToEdit"
+	Click:	"View.SelectToEditTool"
+)
+
+(AVIcon.1246
+	Name:	"SelectEdit"
+	Res:	"Icons.SelectEdit"
+
+)
+
+(Tool.1247
+	Help:	"Select Feature//Selects features in the active themes by pointing or dragging"
+	HelpTopic:	"Select_Feature_tool"
+	Update:	"View.SelectableThemesUpdate"
+	Icon:	1248
+	Cursor:	"Cursors.Default"
+	Apply:	"View.SelectPoint"
+)
+
+(AVIcon.1248
+	Name:	"FeatureSelect"
+	Res:	"Icons.FeatureSelect"
+
+)
+
+(Tool.1249
+	Help:	"Zoom In//Zooms in at a point you click or zooms in on a rectangle you drag"
+	HelpTopic:	"Zoom_In_tool"
+	Update:	"View.HasDataUpdate"
+	Icon:	1250
+	Cursor:	"Cursors.ZoomIn"
+	Apply:	"View.ZoomInTool"
+)
+
+(AVIcon.1250
+	Name:	"ZoomInTool"
+	Res:	"Icons.ZoomInTool"
+
+)
+
+(Tool.1251
+	Help:	"Zoom Out//Zooms out from a point you click or zooms out to include a rectangle you drag"
+	HelpTopic:	"Zoom_Out_tool"
+	Update:	"View.HasDataUpdate"
+	Icon:	1252
+	Cursor:	"Cursors.ZoomOut"
+	Apply:	"View.ZoomOutTool"
+)
+
+(AVIcon.1252
+	Name:	"ZoomOutTool"
+	Res:	"Icons.ZoomOutTool"
+
+)
+
+(Tool.1253
+	Help:	"Pan//Drags the display in the direction you move the cursor"
+	HelpTopic:	"Pan_tool"
+	Update:	"View.HasDataUpdate"
+	Icon:	1254
+	Cursor:	"Cursors.Pan"
+	Apply:	"View.Pan"
+)
+
+(AVIcon.1254
+	Name:	"Pan"
+	Res:	"Icons.Pan"
+
+)
+
+(Tool.1255
+	Help:	"Measure//Measures distance"
+	HelpTopic:	"Measure_tool"
+	Update:	"View.HasDataUpdate"
+	Icon:	1256
+	Cursor:	"Cursors.Measure"
+	Apply:	"View.Measure"
+)
+
+(AVIcon.1256
+	Name:	"Measure"
+	Res:	"Icons.Measure"
+
+)
+
+(Tool.1257
+	Disabled:	1
+	Help:	"Hot Link//Follows a hot link in the active themes"
+	HelpTopic:	"Hot_Link_tool"
+	Update:	"View.HotLinkUpdate"
+	Icon:	1258
+	Cursor:	"Cursors.Media"
+	Apply:	"View.HotLink"
+)
+
+(AVIcon.1258
+	Name:	"Media"
+	Res:	"Icons.Media"
+
+)
+
+(Tool.1259
+	Disabled:	1
+	Help:	"Area of Interest//Sets the view's Area Of Interest for library-based themes"
+	HelpTopic:	"Area_Of_Interest_tool"
+	Update:	"View.AOIToolUpdate"
+	Icon:	1260
+	Cursor:	"Cursors.Default"
+	Apply:	"View.AOITool"
+)
+
+(AVIcon.1260
+	Name:	"AOI"
+	Res:	"Icons.AOI"
+
+)
+
+(Tool.1261
+	Disabled:	1
+	Help:	"Label//Labels a feature in the active theme with data from its table"
+	HelpTopic:	"Label_tool"
+	Update:	"View.LabelToolUpdate"
+	Icon:	1262
+	Cursor:	"Cursors.Tag"
+	Apply:	"View.LabelTool"
+)
+
+(AVIcon.1262
+	Name:	"Tag"
+	Res:	"Icons.Tag"
+
+)
+
+(Tool.1263
+	Help:	"Text//Creates text on the display"
+	HelpTopic:	"Text_tool"
+	Update:	"View.GraphicToolUpdate"
+	Icon:	1264
+	Cursor:	"Cursors.Text"
+	Apply:	"View.TextTool"
+	Click:	"SymWin.DisplayFontPanel"
+)
+
+(AVIcon.1264
+	Name:	"Text"
+	Res:	"Icons.Text"
+
+)
+
+(ToolMenu.1265
+	Help:	"Draw Point//Creates a point on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.PointToolUpdate"
+	Icon:	1266
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.PointTool"
+	Click:	"SymWin.DisplayMarkerPanel"
+	Child:	1267
+	Child:	1268
+	Child:	1270
+	Child:	1272
+	Child:	1274
+	Child:	1276
+	Child:	1278
+	Child:	1280
+	Child:	1282
+)
+
+(AVIcon.1266
+	Name:	"Point"
+	Res:	"Icons.Point"
+
+)
+
+(Tool.1267
+	Help:	"Draw Point//Creates a point on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.PointToolUpdate"
+	Icon:	1266
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.PointTool"
+	Click:	"SymWin.DisplayMarkerPanel"
+)
+
+(Tool.1268
+	Help:	"Draw Straight Line//Creates a line on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.GraphicToolUpdate"
+	Icon:	1269
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.LineTool"
+	Click:	"SymWin.DisplayPenPanel"
+)
+
+(AVIcon.1269
+	Name:	"SelectLine"
+	Res:	"Icons.SelectLine"
+
+)
+
+(Tool.1270
+	Help:	"Draw Line//Creates a line with two or more points on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.PolyLineToolUpdate"
+	Icon:	1271
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.PolyLineTool"
+	Click:	"SymWin.DisplayPenPanel"
+)
+
+(AVIcon.1271
+	Name:	"Lines"
+	Res:	"Icons.Lines"
+
+)
+
+(Tool.1272
+	Help:	"Draw Rectangle//Creates a rectangle on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.PolyToolUpdate"
+	Icon:	1273
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.RectTool"
+	Click:	"SymWin.DisplayFillPanel"
+)
+
+(AVIcon.1273
+	Name:	"Rect"
+	Res:	"Icons.Rect"
+
+)
+
+(Tool.1274
+	Help:	"Draw Circle//Creates a circle on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.PolyToolUpdate"
+	Icon:	1275
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.CircleTool"
+	Click:	"SymWin.DisplayFillPanel"
+)
+
+(AVIcon.1275
+	Name:	"Disk"
+	Res:	"Icons.Disk"
+
+)
+
+(Tool.1276
+	Help:	"Draw Polygon//Creates a polygon on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.PolyToolUpdate"
+	Icon:	1277
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.PolyTool"
+	Click:	"SymWin.DisplayFillPanel"
+)
+
+(AVIcon.1277
+	Name:	"Poly"
+	Res:	"Icons.Poly"
+
+)
+
+(Tool.1278
+	Disabled:	1
+	Help:	"Draw Line to Split Feature//Creates a line to split line features"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.SplitLineToolUpdate"
+	Icon:	1279
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.SplitTool"
+)
+
+(AVIcon.1279
+	Name:	"SplitLine"
+	Res:	"Icons.SplitLine"
+
+)
+
+(Tool.1280
+	Disabled:	1
+	Help:	"Draw Line to Split Polygon//Creates a line to split polygon features"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.SplitPolyToolUpdate"
+	Icon:	1281
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.SplitTool"
+)
+
+(AVIcon.1281
+	Name:	"SplitPoly"
+	Res:	"Icons.SplitPoly"
+
+)
+
+(Tool.1282
+	Disabled:	1
+	Help:	"Draw Line to Append Polygon//Appends a new polygon adjacent to other polygons"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.AutoCompleteUpdate"
+	Icon:	1283
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.AutoCompleteTool"
+)
+
+(AVIcon.1283
+	Name:	"AutoComplete"
+	Res:	"Icons.AutoComplete"
+
+)
+
+(ToolMenu.1284
+	Disabled:	1
+	Invisible:	1
+	Help:	"Snap//Sets the general snapping tolerance for the editable theme"
+	HelpTopic:	"Snap_tools"
+	Update:	"View.SnapToolUpdate"
+	Icon:	1285
+	Cursor:	"Cursors.Default"
+	Apply:	"View.SnapTool"
+	Child:	1286
+	Child:	1287
+)
+
+(AVIcon.1285
+	Name:	"SnapTool"
+	Res:	"Icons.SnapTool"
+
+)
+
+(Tool.1286
+	Disabled:	1
+	Invisible:	1
+	Help:	"Snap//Sets the general snapping tolerance for the editable theme"
+	HelpTopic:	"Snap_tools"
+	Update:	"View.SnapToolUpdate"
+	Icon:	1285
+	Cursor:	"Cursors.Default"
+	Apply:	"View.SnapTool"
+)
+
+(Tool.1287
+	Disabled:	1
+	Invisible:	1
+	Help:	"Snap//Sets the interactive snapping tolerance for the editable theme"
+	HelpTopic:	"Snap_tools"
+	Update:	"View.InteractiveSnapToolUpdate"
+	Icon:	1288
+	Cursor:	"Cursors.Default"
+	Apply:	"View.InteractiveSnapTool"
+)
+
+(AVIcon.1288
+	Name:	"SnapFeatureTool"
+	Res:	"Icons.SnapFeatureTool"
+
+)
+
+(Tool.1289
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Contour//Creates a contour based on a point you define in a view"
+	HelpTopic:	"Contour_Tool@spatial.hlp"
+	Update:	"Spatial.ContourToolUpdate"
+	Icon:	1290
+	Cursor:	"Cursors.Bullseye"
+	Apply:	"Spatial.ContourTool"
+)
+
+(AVIcon.1290
+	Name:	"Contour"
+	Res:	"Icons.Contour"
+
+)
+
+(AVIcon.1291
+	Name:	"Icon"
+	Res:	"View.Icon"
+
+)
+
+(FN.1831
+	Path:	"$HOME"
+)
+
+(TClr.1832
+	Red:	0xffff
+	Green:	0xffff
+)
+
+(AVStr.1833
+	S:	"View"
+)
+
+(AVStr.1834
+	S:	"Table"
+)
+
+(AVStr.1835
+	S:	"Chart"
+)
+
+(AVStr.1836
+	S:	"Layout"
+)
+
+(AVStr.1837
+	S:	"Script"
+)
+
+(AVStr.1838
+	S:	"Project"
+)
+
+(AVStr.1839
+	S:	"Appl"
+)
+

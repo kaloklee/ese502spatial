@@ -1,4 +1,4 @@
-function OUT = clust_sim(poly,a,m,N,opts)
+function OUT = clust_sim(poly,m,N,opts)
 
 % CLUST_SIM.M simulates the sampling distribution of average 
 % nearest-neighbor distance in a fixed polygon. It can also determine 
@@ -23,7 +23,7 @@ function OUT = clust_sim(poly,a,m,N,opts)
 
 %FUNCTIONS CALLED:  rand_loc.m, polyform.m, distance.m
 
-if nargin == 5 %parse info if exists 
+if nargin == 4 %parse info if exists 
     
     fields = fieldnames(opts);
     
@@ -62,9 +62,7 @@ for sim = 1:N
 
 	%Construct Nearest-Neighbor Distances
 
-	M = distance_mat(pts);
-
-	area = a;
+	M = distance_mat(pts);	
 
 	mx = max(max(M));
 

@@ -1,0 +1,4815 @@
+/3.0
+(ODB.1
+	Dependencies:	"$AVEXT/spatial.avx\n"
+	FirstRootClassName:	"Project"
+	Roots:	2
+	Version:	30
+)
+
+(Project.2
+	Name:	"lymphoma.apr"
+	CreationDate:	"Monday, February 19, 2001 01:01:04"
+	GUIName:	"Project"
+	Win:	3
+	CSMgr:	4
+	VisGUIWidth:	70
+	Doc:	5
+	Doc:	107
+	Doc:	76
+	Doc:	113
+	Doc:	217
+	Doc:	227
+	Doc:	322
+	Doc:	173
+	Buttons:	332
+	Buttons:	333
+	Buttons:	334
+	Dependencies:	335
+	Scripts:	336
+	Prefs:	337
+	GUI:	343
+	WorkDir:	1172
+	WinX:	-4
+	WinY:	-4
+	WinW:	1032
+	WinH:	748
+	SerialNumber:	"752151142281"
+	SelColor:	1173
+	GUINames:	1174
+	GUINames:	1175
+	GUINames:	1176
+	GUINames:	1177
+	GUINames:	1178
+	GUINames:	1179
+	GUINames:	1180
+)
+
+(DocWin.3
+	Owner:	2
+	Open:	1
+	X:	-4
+	Y:	-4
+	W:	1049
+	H:	644
+)
+
+(CSMgr.4
+)
+
+(View.5
+	Name:	"Age of Lymphoma Cases"
+	CreationDate:	"Monday, February 19, 2001 01:03:02"
+	GUIName:	"View"
+	Win:	6
+	CSMgr:	7
+	DocExts:	8
+	Graphics:	11
+	Theme:	18
+	Theme:	80
+	Dpy:	12
+	TOCWidth:	150
+)
+
+(DocWin.6
+	Owner:	5
+	X:	-4
+	Y:	-4
+	W:	1034
+	H:	644
+)
+
+(CSMgr.7
+)
+
+(SpAnEnv.8
+	CellEnum:	9
+	CellSize:	10
+	ExtEnum:	9
+	Extent:	10
+)
+
+(AVEnum.9
+	Name:	"ANALYSISENV_MAXOF"
+)
+
+(Nil.10
+)
+
+(GList.11
+	Dpy:	12
+	FormatNumb:	17
+)
+
+(MapDpy.12
+	Left:	241.67000000000002
+	Bottom:	228.50999999999999
+	Top:	428.49000000000001
+	Right:	345.73000000000002
+	Scale:	13
+	FrameTop:	6.37500000000000
+	FrameRight:	9.05208333333333
+	PageDpy:	14
+	FitToPage:	1
+	MouseLoc:	16
+)
+
+(Numb.13
+	N:	0.03187818781878
+)
+
+(PageDpy.14
+	Top:	6.37500000000000
+	Right:	9.05208333333333
+	ReportUnits:	1
+	Units:	1
+	Scale:	15
+	ZoomRight:	9.05208333333333
+	ZoomTop:	6.37500000000000
+	GridSpacingX:	0.25000000000000
+	GridSpacingY:	0.25000000000000
+)
+
+(Numb.15
+	N:	0.11047180667434
+)
+
+(PointD.16
+	x:	153.02779411764706
+	y:	419.66735294117643
+)
+
+(Numb.17
+)
+
+(FTheme.18
+	Name:	"Lymph_dat.shp"
+	Source:	19
+	Flags:	0x04
+	Legend:	33
+	Threshold:	73
+	View:	5
+	GSet:	74
+	LegEditScript:	"View.EditLegend"
+	TxPos:	75
+	Table:	76
+)
+
+(ShpSrc.19
+	Name:	20
+	FTab:	22
+)
+
+(SrcName.20
+	FileName:	21
+	Name:	"lymph_dat.shp"
+	SubName:	"Point"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.21
+	Path:	"f:/sys502/arcview/projects/lymphoma/lymph_dat.shp"
+)
+
+(FTab.22
+	Name:	"lymph_dat.dbf"
+	BTab:	23
+	Fields:	31
+	Fields:	24
+	Fields:	25
+	Fields:	26
+	Fields:	27
+	Fields:	28
+	Fields:	29
+	SelBits:	32
+	FSrc:	19
+)
+
+(dBASE.23
+	Name:	"lymph_dat.dbf"
+	Fields:	24
+	Fields:	25
+	Fields:	26
+	Fields:	27
+	Fields:	28
+	Fields:	29
+	FileName:	30
+)
+
+(Field.24
+	Name:	"X"
+	Btab:	23
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+	Pixels:	23
+)
+
+(Field.25
+	Name:	"Y"
+	Btab:	23
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+	Pixels:	23
+)
+
+(Field.26
+	Name:	"Time"
+	Btab:	23
+	Alias:	"Time"
+	Visible:	1
+	Type:	9
+	Order:	-1
+	Pixels:	29
+)
+
+(Field.27
+	Name:	"Age"
+	Btab:	23
+	Alias:	"Age"
+	Visible:	1
+	Type:	9
+	Order:	-1
+	Pixels:	25
+)
+
+(Field.28
+	Name:	"Z_10"
+	Btab:	23
+	Alias:	"Z_10"
+	Visible:	1
+	Type:	9
+	Order:	-1
+	Pixels:	30
+)
+
+(Field.29
+	Name:	"Delta"
+	Btab:	23
+	Alias:	"Delta"
+	Visible:	1
+	Type:	9
+	Order:	-1
+	Pixels:	101
+)
+
+(FN.30
+	Path:	"f:/sys502/arcview/projects/lymphoma/lymph_dat.dbf"
+)
+
+(Field.31
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	17
+	Order:	-1
+	Pixels:	41
+)
+
+(Bitmap.32
+	NumBits:	188
+
+)
+
+(Legend.33
+	LegType:	0x02
+	ClassType:	0x03
+	FieldNames:	34
+	Symbols:	35
+	Class:	61
+	Class:	62
+	Class:	63
+	Class:	64
+	Class:	65
+	Class:	66
+	Class:	67
+	StdDevs:	1.00000000000000
+	NullSym:	68
+	NullValues:	71
+	StatValues:	72
+	Precision:	-3
+)
+
+(AVStr.34
+	S:	"Age"
+)
+
+(SymList.35
+	Child:	36
+	Child:	43
+	Child:	46
+	Child:	49
+	Child:	52
+	Child:	55
+	Child:	58
+)
+
+(BMkSym.36
+	Color:	37
+	BgColor:	38
+	Font:	39
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.37
+	Red:	0xffff
+	Green:	0xffff
+)
+
+(TClr.38
+	Name:	"Transparent"
+)
+
+(NFont.39
+	Family:	40
+	Name:	41
+	Style:	42
+	Weight:	1
+	Wideness:	1
+)
+
+(AVStr.40
+	S:	"ESRI Geometric Symbols"
+)
+
+(AVStr.41
+	S:	"ESRI Geometric Symbols"
+)
+
+(AVStr.42
+	S:	"Normal"
+)
+
+(BMkSym.43
+	Color:	44
+	BgColor:	45
+	Font:	39
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.44
+	Red:	0xcd69
+	Green:	0xfeff
+	Blue:	0xfe
+)
+
+(TClr.45
+	Name:	"Transparent"
+)
+
+(BMkSym.46
+	Color:	47
+	BgColor:	48
+	Font:	39
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.47
+	Red:	0x3e8b
+	Green:	0xfeff
+	Blue:	0xfe
+)
+
+(TClr.48
+	Name:	"Transparent"
+)
+
+(BMkSym.49
+	Color:	50
+	BgColor:	51
+	Font:	39
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.50
+	Red:	0xdd
+	Green:	0xddff
+	Blue:	0x66c0
+)
+
+(TClr.51
+	Name:	"Transparent"
+)
+
+(BMkSym.52
+	Color:	53
+	BgColor:	54
+	Font:	39
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.53
+	Red:	0xa5
+	Green:	0x8709
+	Blue:	0xa5ff
+)
+
+(TClr.54
+	Name:	"Transparent"
+)
+
+(BMkSym.55
+	Color:	56
+	BgColor:	57
+	Font:	39
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.56
+	Red:	0xd9d
+	Green:	0x81
+	Blue:	0x8200
+)
+
+(TClr.57
+	Name:	"Transparent"
+)
+
+(BMkSym.58
+	Color:	59
+	BgColor:	60
+	Font:	39
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.59
+	Name:	"Transparent"
+)
+
+(TClr.60
+	Name:	"Transparent"
+)
+
+(LClass.61
+	Label:	"2 - 4"
+	MinNum:	2.00000000000000
+	MaxNum:	4.00000000000000
+	Precision:	-3
+)
+
+(LClass.62
+	Label:	"4 - 5.8"
+	MinNum:	4.00000000000000
+	MaxNum:	5.80000000000000
+	Precision:	-3
+)
+
+(LClass.63
+	Label:	"5.8 - 7.5"
+	MinNum:	5.80000000000000
+	MaxNum:	7.50000000000000
+	Precision:	-3
+)
+
+(LClass.64
+	Label:	"7.5 - 9.3"
+	MinNum:	7.50000000000000
+	MaxNum:	9.30000000000000
+	Precision:	-3
+)
+
+(LClass.65
+	Label:	"9.3 - 11"
+	MinNum:	9.30000000000000
+	MaxNum:	11.00000000000000
+	Precision:	-3
+)
+
+(LClass.66
+	Label:	"11 - 36"
+	MinNum:	11.00000000000000
+	MaxNum:	36.00000000000000
+	Precision:	-3
+)
+
+(LClass.67
+	IsNoData:	1
+	Label:	"No Data"
+	MaxNum:	-1.00000000000000
+	Precision:	-3
+)
+
+(BMkSym.68
+	Color:	69
+	BgColor:	70
+	Font:	39
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.69
+	Name:	"Transparent"
+)
+
+(TClr.70
+	Name:	"Transparent"
+)
+
+(NameDict.71
+)
+
+(NameDict.72
+)
+
+(Thresh.73
+)
+
+(GSet.74
+)
+
+(TxPosPt.75
+	HAlign:	4
+	VAlign:	3
+)
+
+(Table.76
+	Name:	"Attributes of Lymph_dat.shp"
+	CreationDate:	"Tuesday, February 20, 2001 10:05:08"
+	GUIName:	"Table"
+	Win:	77
+	CSMgr:	78
+	VTab:	22
+)
+
+(DocWin.77
+	Owner:	76
+	X:	-4
+	Y:	-4
+	W:	1034
+	H:	644
+)
+
+(CSMgr.78
+	Client:	79
+)
+
+(CSClient.79
+	Client:	18
+	ReqName:	"RespondTable"
+)
+
+(FTheme.80
+	Name:	"Lymph.shp"
+	Source:	81
+	Flags:	0x04
+	Legend:	91
+	Threshold:	104
+	View:	5
+	GSet:	105
+	LegEditScript:	"View.EditLegend"
+	TxPos:	106
+	Table:	107
+	AttrRules:	111
+	AttrRules:	112
+)
+
+(ShpSrc.81
+	Name:	82
+	FTab:	84
+)
+
+(SrcName.82
+	FileName:	83
+	Name:	"lymph.shp"
+	SubName:	"Polygon"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.83
+	Path:	"f:/sys502/arcview/projects/lymphoma/lymph.shp"
+)
+
+(FTab.84
+	Name:	"lymph.dbf"
+	BTab:	85
+	Fields:	89
+	Fields:	86
+	Fields:	87
+	SelBits:	90
+	FSrc:	81
+)
+
+(dBASE.85
+	Name:	"lymph.dbf"
+	Fields:	86
+	Fields:	87
+	FileName:	88
+)
+
+(Field.86
+	Name:	"Abra_"
+	Btab:	85
+	Alias:	"Abra_"
+	Visible:	1
+	Type:	9
+	Order:	-1
+	Pixels:	71
+)
+
+(Field.87
+	Name:	"Abra_id"
+	Btab:	85
+	Alias:	"Abra_id"
+	Visible:	1
+	Type:	9
+	Order:	-1
+	Pixels:	71
+)
+
+(FN.88
+	Path:	"f:/sys502/arcview/projects/lymphoma/lymph.dbf"
+)
+
+(Field.89
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	19
+	Order:	-1
+	Pixels:	53
+)
+
+(Bitmap.90
+	NumBits:	1
+
+)
+
+(Legend.91
+	SymType:	0x02
+	LegType:	0x01
+	ClassType:	0x03
+	Symbols:	92
+	Class:	97
+	StdDevs:	1.00000000000000
+	NullSym:	98
+	NullValues:	102
+	StatValues:	103
+	Precision:	-3
+)
+
+(SymList.92
+	Child:	93
+)
+
+(BShSym.93
+	Color:	94
+	Outline:	1
+	OutlineColor:	95
+	OutlineWidth:	0.10000000000000
+	BgColor:	96
+)
+
+(TClr.94
+	Red:	0xa5a5
+	Green:	0xa5a5
+	Blue:	0xa5a5
+)
+
+(TClr.95
+)
+
+(TClr.96
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(LClass.97
+	IsText:	1
+	Precision:	-3
+)
+
+(BShSym.98
+	Color:	99
+	Outline:	1
+	OutlineColor:	100
+	OutlineWidth:	0.10000000000000
+	BgColor:	101
+)
+
+(TClr.99
+	Name:	"Transparent"
+)
+
+(TClr.100
+	Name:	"Transparent"
+)
+
+(TClr.101
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(NameDict.102
+)
+
+(NameDict.103
+)
+
+(Thresh.104
+)
+
+(GSet.105
+)
+
+(TxPosPly.106
+	HAlign:	3
+	VAlign:	3
+)
+
+(Table.107
+	Name:	"Attributes of Lymph.shp"
+	CreationDate:	"Tuesday, February 20, 2001 10:05:08"
+	GUIName:	"Table"
+	Win:	108
+	CSMgr:	109
+	VTab:	84
+)
+
+(DocWin.108
+	Owner:	107
+	X:	-4
+	Y:	-4
+	W:	1034
+	H:	644
+)
+
+(CSMgr.109
+	Client:	110
+)
+
+(CSClient.110
+	Client:	80
+	ReqName:	"RespondTable"
+)
+
+(AttrSingle.111
+	FTab:	84
+	Field:	86
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.112
+	FTab:	84
+	Field:	87
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(Table.113
+	Name:	"Attributes of Lymph_dat.shp"
+	CreationDate:	"Tuesday, February 20, 2001 09:57:50"
+	GUIName:	"Table"
+	Win:	114
+	CSMgr:	115
+	VTab:	121
+)
+
+(DocWin.114
+	Owner:	113
+	X:	-4
+	Y:	-4
+	W:	1034
+	H:	644
+)
+
+(CSMgr.115
+	Client:	116
+)
+
+(CSClient.116
+	Client:	117
+	ReqName:	"RespondTable"
+)
+
+(FTheme.117
+	Name:	"Lymph_dat.shp"
+	Source:	118
+	Flags:	0x04
+	Legend:	132
+	Threshold:	172
+	View:	173
+	GSet:	215
+	LegEditScript:	"View.EditLegend"
+	TxPos:	216
+	Table:	113
+)
+
+(ShpSrc.118
+	Name:	119
+	FTab:	121
+)
+
+(SrcName.119
+	FileName:	120
+	Name:	"lymph_dat.shp"
+	SubName:	"Point"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.120
+	Path:	"f:/sys502/arcview/projects/lymphoma/lymph_dat.shp"
+)
+
+(FTab.121
+	Name:	"lymph_dat.dbf"
+	BTab:	122
+	Fields:	130
+	Fields:	123
+	Fields:	124
+	Fields:	125
+	Fields:	126
+	Fields:	127
+	Fields:	128
+	SelBits:	131
+	FSrc:	118
+)
+
+(dBASE.122
+	Name:	"lymph_dat.dbf"
+	Fields:	123
+	Fields:	124
+	Fields:	125
+	Fields:	126
+	Fields:	127
+	Fields:	128
+	FileName:	129
+)
+
+(Field.123
+	Name:	"X"
+	Btab:	122
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+	Pixels:	23
+)
+
+(Field.124
+	Name:	"Y"
+	Btab:	122
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+	Pixels:	23
+)
+
+(Field.125
+	Name:	"Time"
+	Btab:	122
+	Alias:	"Time"
+	Visible:	1
+	Type:	9
+	Order:	-1
+	Pixels:	29
+)
+
+(Field.126
+	Name:	"Age"
+	Btab:	122
+	Alias:	"Age"
+	Visible:	1
+	Type:	9
+	Order:	-1
+	Pixels:	25
+)
+
+(Field.127
+	Name:	"Z_10"
+	Btab:	122
+	Alias:	"Z_10"
+	Visible:	1
+	Type:	9
+	Order:	-1
+	Pixels:	37
+)
+
+(Field.128
+	Name:	"Delta"
+	Btab:	122
+	Alias:	"Delta"
+	Visible:	1
+	Type:	9
+	Order:	-1
+	Pixels:	101
+)
+
+(FN.129
+	Path:	"f:/sys502/arcview/projects/lymphoma/lymph_dat.dbf"
+)
+
+(Field.130
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	17
+	Order:	-1
+	Pixels:	41
+)
+
+(Bitmap.131
+	NumBits:	188
+
+)
+
+(Legend.132
+	LegType:	0x02
+	ClassType:	0x03
+	FieldNames:	133
+	Symbols:	134
+	Class:	160
+	Class:	161
+	Class:	162
+	Class:	163
+	Class:	164
+	Class:	165
+	Class:	166
+	StdDevs:	1.00000000000000
+	NullSym:	167
+	NullValues:	170
+	StatValues:	171
+	Precision:	-3
+)
+
+(AVStr.133
+	S:	"Time"
+)
+
+(SymList.134
+	Child:	135
+	Child:	142
+	Child:	145
+	Child:	148
+	Child:	151
+	Child:	154
+	Child:	157
+)
+
+(BMkSym.135
+	Color:	136
+	BgColor:	137
+	Font:	138
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.136
+	Red:	0xffff
+	Green:	0xffff
+)
+
+(TClr.137
+	Name:	"Transparent"
+)
+
+(NFont.138
+	Family:	139
+	Name:	140
+	Style:	141
+	Weight:	1
+	Wideness:	1
+)
+
+(AVStr.139
+	S:	"ESRI Geometric Symbols"
+)
+
+(AVStr.140
+	S:	"ESRI Geometric Symbols"
+)
+
+(AVStr.141
+	S:	"Normal"
+)
+
+(BMkSym.142
+	Color:	143
+	BgColor:	144
+	Font:	138
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.143
+	Red:	0xcd69
+	Green:	0xfeff
+	Blue:	0xfe
+)
+
+(TClr.144
+	Name:	"Transparent"
+)
+
+(BMkSym.145
+	Color:	146
+	BgColor:	147
+	Font:	138
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.146
+	Red:	0x3e8b
+	Green:	0xfeff
+	Blue:	0xfe
+)
+
+(TClr.147
+	Name:	"Transparent"
+)
+
+(BMkSym.148
+	Color:	149
+	BgColor:	150
+	Font:	138
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.149
+	Red:	0xdd
+	Green:	0xddff
+	Blue:	0x66c0
+)
+
+(TClr.150
+	Name:	"Transparent"
+)
+
+(BMkSym.151
+	Color:	152
+	BgColor:	153
+	Font:	138
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.152
+	Blue:	0xffff
+)
+
+(TClr.153
+	Name:	"Transparent"
+)
+
+(BMkSym.154
+	Color:	155
+	BgColor:	156
+	Font:	138
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.155
+	Red:	0xd9d
+	Green:	0x81
+	Blue:	0x8200
+)
+
+(TClr.156
+	Name:	"Transparent"
+)
+
+(BMkSym.157
+	Color:	158
+	BgColor:	159
+	Font:	39
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.158
+	Name:	"Transparent"
+)
+
+(TClr.159
+	Name:	"Transparent"
+)
+
+(LClass.160
+	Label:	"413 - 1714"
+	MinNum:	413.00000000000000
+	MaxNum:	1714.00000000000000
+	Precision:	-3
+)
+
+(LClass.161
+	Label:	"1715 - 2800"
+	MinNum:	1715.00000000000000
+	MaxNum:	2800.00000000000000
+	Precision:	-3
+)
+
+(LClass.162
+	Label:	"2801 - 3716"
+	MinNum:	2801.00000000000000
+	MaxNum:	3716.00000000000000
+	Precision:	-3
+)
+
+(LClass.163
+	Label:	"3717 - 4441"
+	MinNum:	3717.00000000000000
+	MaxNum:	4441.00000000000000
+	Precision:	-3
+)
+
+(LClass.164
+	Label:	"4442 - 5135"
+	MinNum:	4442.00000000000000
+	MaxNum:	5135.00000000000000
+	Precision:	-3
+)
+
+(LClass.165
+	Label:	"5136 - 5775"
+	MinNum:	5136.00000000000000
+	MaxNum:	5775.00000000000000
+	Precision:	-3
+)
+
+(LClass.166
+	IsNoData:	1
+	Label:	"No Data"
+	MaxNum:	-1.00000000000000
+	Precision:	-3
+)
+
+(BMkSym.167
+	Color:	168
+	BgColor:	169
+	Font:	39
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.168
+	Name:	"Transparent"
+)
+
+(TClr.169
+	Name:	"Transparent"
+)
+
+(NameDict.170
+)
+
+(NameDict.171
+)
+
+(Thresh.172
+)
+
+(View.173
+	Name:	"Time of Lymphoma Cases"
+	CreationDate:	"Monday, February 19, 2001 02:30:43"
+	GUIName:	"View"
+	Win:	174
+	CSMgr:	175
+	DocExts:	176
+	Graphics:	179
+	Theme:	117
+	Theme:	186
+	Dpy:	180
+	TOCWidth:	150
+)
+
+(DocWin.174
+	Owner:	173
+	X:	-4
+	Y:	-4
+	W:	1034
+	H:	644
+)
+
+(CSMgr.175
+)
+
+(SpAnEnv.176
+	CellEnum:	177
+	CellSize:	178
+	ExtEnum:	177
+	Extent:	178
+)
+
+(AVEnum.177
+	Name:	"ANALYSISENV_MAXOF"
+)
+
+(Nil.178
+)
+
+(GList.179
+	Dpy:	180
+	FormatNumb:	185
+)
+
+(MapDpy.180
+	Left:	241.67000000000002
+	Bottom:	228.50999999999999
+	Top:	428.49000000000001
+	Right:	345.73000000000002
+	Scale:	181
+	FrameTop:	6.37500000000000
+	FrameRight:	9.05208333333333
+	PageDpy:	182
+	FitToPage:	1
+	MouseLoc:	184
+)
+
+(Numb.181
+	N:	0.03187818781878
+)
+
+(PageDpy.182
+	Top:	6.37500000000000
+	Right:	9.05208333333333
+	ReportUnits:	1
+	Units:	1
+	Scale:	183
+	ZoomRight:	9.05208333333333
+	ZoomTop:	6.37500000000000
+	GridSpacingX:	0.25000000000000
+	GridSpacingY:	0.25000000000000
+)
+
+(Numb.183
+	N:	0.11047180667434
+)
+
+(PointD.184
+	x:	152.37426470588235
+	y:	427.50970588235293
+)
+
+(Numb.185
+)
+
+(FTheme.186
+	Name:	"Lymph.shp"
+	Source:	187
+	Flags:	0x04
+	Legend:	197
+	Threshold:	210
+	View:	173
+	GSet:	211
+	LegEditScript:	"View.EditLegend"
+	TxPos:	212
+	AttrRules:	213
+	AttrRules:	214
+)
+
+(ShpSrc.187
+	Name:	188
+	FTab:	190
+)
+
+(SrcName.188
+	FileName:	189
+	Name:	"lymph.shp"
+	SubName:	"Polygon"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.189
+	Path:	"f:/sys502/arcview/projects/lymphoma/lymph.shp"
+)
+
+(FTab.190
+	Name:	"lymph.dbf"
+	BTab:	191
+	Fields:	195
+	Fields:	192
+	Fields:	193
+	SelBits:	196
+	FSrc:	187
+)
+
+(dBASE.191
+	Name:	"lymph.dbf"
+	Fields:	192
+	Fields:	193
+	FileName:	194
+)
+
+(Field.192
+	Name:	"Abra_"
+	Btab:	191
+	Alias:	"Abra_"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.193
+	Name:	"Abra_id"
+	Btab:	191
+	Alias:	"Abra_id"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.194
+	Path:	"f:/sys502/arcview/projects/lymphoma/lymph.dbf"
+)
+
+(Field.195
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	19
+	Order:	-1
+)
+
+(Bitmap.196
+	NumBits:	1
+
+)
+
+(Legend.197
+	SymType:	0x02
+	LegType:	0x01
+	ClassType:	0x03
+	Symbols:	198
+	Class:	203
+	StdDevs:	1.00000000000000
+	NullSym:	204
+	NullValues:	208
+	StatValues:	209
+	Precision:	-3
+)
+
+(SymList.198
+	Child:	199
+)
+
+(BShSym.199
+	Color:	200
+	Outline:	1
+	OutlineColor:	201
+	OutlineWidth:	0.10000000000000
+	BgColor:	202
+)
+
+(TClr.200
+	Red:	0xa5a5
+	Green:	0xa5a5
+	Blue:	0xa5a5
+)
+
+(TClr.201
+)
+
+(TClr.202
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(LClass.203
+	IsText:	1
+	Precision:	-3
+)
+
+(BShSym.204
+	Color:	205
+	Outline:	1
+	OutlineColor:	206
+	OutlineWidth:	0.10000000000000
+	BgColor:	207
+)
+
+(TClr.205
+	Name:	"Transparent"
+)
+
+(TClr.206
+	Name:	"Transparent"
+)
+
+(TClr.207
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(NameDict.208
+)
+
+(NameDict.209
+)
+
+(Thresh.210
+)
+
+(GSet.211
+)
+
+(TxPosPly.212
+	HAlign:	3
+	VAlign:	3
+)
+
+(AttrSingle.213
+	FTab:	190
+	Field:	192
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.214
+	FTab:	190
+	Field:	193
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(GSet.215
+)
+
+(TxPosPt.216
+	HAlign:	4
+	VAlign:	3
+)
+
+(Table.217
+	Name:	"epi_dat.txt"
+	CreationDate:	"Monday, February 19, 2001 02:26:58"
+	GUIName:	"Table"
+	Win:	218
+	CSMgr:	219
+	VTab:	220
+)
+
+(DocWin.218
+	Owner:	217
+	X:	20
+	Y:	20
+	W:	365
+	H:	249
+)
+
+(CSMgr.219
+)
+
+(VTab.220
+	Name:	"epi_dat.txt"
+	BTab:	221
+	Fields:	222
+	Fields:	223
+	Fields:	224
+	SelBits:	226
+)
+
+(DTxt.221
+	Name:	"epi_dat.txt"
+	Fields:	222
+	Fields:	223
+	Fields:	224
+	FileName:	225
+	Delim:	44
+	FFirst:	1
+)
+
+(Field.222
+	Name:	"X"
+	Btab:	221
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Pixels:	23
+)
+
+(Field.223
+	Name:	"Y"
+	Btab:	221
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	1
+	Pixels:	23
+)
+
+(Field.224
+	Name:	"Time"
+	Btab:	221
+	Alias:	"Time"
+	Visible:	1
+	Type:	9
+	Order:	2
+	Pixels:	28
+)
+
+(FN.225
+	Path:	"f:/sys502/arcview/projects/lymphoma/epi_dat.txt"
+)
+
+(Bitmap.226
+	NumBits:	188
+
+)
+
+(View.227
+	Name:	"Epidemic "
+	CreationDate:	"Monday, February 19, 2001 01:53:37"
+	GUIName:	"View"
+	Win:	228
+	CSMgr:	229
+	DocExts:	230
+	Graphics:	231
+	Theme:	238
+	Theme:	293
+	Dpy:	232
+	TOCWidth:	150
+)
+
+(DocWin.228
+	Owner:	227
+	X:	-4
+	Y:	-4
+	W:	1034
+	H:	644
+)
+
+(CSMgr.229
+)
+
+(SpAnEnv.230
+	CellEnum:	9
+	CellSize:	10
+	ExtEnum:	9
+	Extent:	10
+)
+
+(GList.231
+	Dpy:	232
+	FormatNumb:	237
+)
+
+(MapDpy.232
+	Left:	241.67000000000002
+	Bottom:	228.50999999999999
+	Top:	428.49000000000001
+	Right:	345.73000000000002
+	Scale:	233
+	FrameTop:	6.37500000000000
+	FrameRight:	9.05208333333333
+	PageDpy:	234
+	FitToPage:	1
+	MouseLoc:	236
+)
+
+(Numb.233
+	N:	0.03187818781878
+)
+
+(PageDpy.234
+	Top:	6.37500000000000
+	Right:	9.05208333333333
+	ReportUnits:	1
+	Units:	1
+	Scale:	235
+	ZoomRight:	9.05208333333333
+	ZoomTop:	6.37500000000000
+	GridSpacingX:	0.25000000000000
+	GridSpacingY:	0.25000000000000
+)
+
+(Numb.235
+	N:	0.11047180667434
+)
+
+(PointD.236
+	x:	153.35455882352940
+	y:	404.63617647058823
+)
+
+(Numb.237
+)
+
+(FTheme.238
+	Name:	"Epi_dat.shp"
+	Source:	239
+	Flags:	0x04
+	Legend:	250
+	Threshold:	290
+	View:	227
+	GSet:	291
+	LegEditScript:	"View.EditLegend"
+	TxPos:	292
+)
+
+(ShpSrc.239
+	Name:	240
+	FTab:	242
+)
+
+(SrcName.240
+	FileName:	241
+	Name:	"epi_dat.shp"
+	SubName:	"Point"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.241
+	Path:	"d:/sys502/arcview/projects/lymphoma/epi_dat.shp"
+)
+
+(FTab.242
+	Name:	"epi_dat.dbf"
+	BTab:	243
+	Fields:	248
+	Fields:	244
+	Fields:	245
+	Fields:	246
+	SelBits:	249
+	FSrc:	239
+)
+
+(dBASE.243
+	Name:	"epi_dat.dbf"
+	Fields:	244
+	Fields:	245
+	Fields:	246
+	FileName:	247
+)
+
+(Field.244
+	Name:	"X"
+	Btab:	243
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Pixels:	23
+)
+
+(Field.245
+	Name:	"Y"
+	Btab:	243
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	1
+	Pixels:	23
+)
+
+(Field.246
+	Name:	"Time"
+	Btab:	243
+	Alias:	"Time"
+	Visible:	1
+	Type:	9
+	Order:	2
+	Pixels:	28
+)
+
+(FN.247
+	Path:	"d:/sys502/arcview/projects/lymphoma/epi_dat.dbf"
+)
+
+(Field.248
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	17
+	Order:	-1
+)
+
+(Bitmap.249
+	NumBits:	188
+
+)
+
+(Legend.250
+	LegType:	0x02
+	ClassType:	0x03
+	FieldNames:	251
+	Symbols:	252
+	Class:	278
+	Class:	279
+	Class:	280
+	Class:	281
+	Class:	282
+	Class:	283
+	Class:	284
+	StdDevs:	1.00000000000000
+	NullSym:	285
+	NullValues:	288
+	StatValues:	289
+	Precision:	-3
+)
+
+(AVStr.251
+	S:	"Time"
+)
+
+(SymList.252
+	Child:	253
+	Child:	260
+	Child:	263
+	Child:	266
+	Child:	269
+	Child:	272
+	Child:	275
+)
+
+(BMkSym.253
+	Color:	254
+	BgColor:	255
+	Font:	256
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.254
+	Red:	0xffff
+)
+
+(TClr.255
+	Name:	"Transparent"
+)
+
+(NFont.256
+	Family:	257
+	Name:	258
+	Style:	259
+	Weight:	1
+	Wideness:	1
+)
+
+(AVStr.257
+	S:	"ESRI Geometric Symbols"
+)
+
+(AVStr.258
+	S:	"ESRI Geometric Symbols"
+)
+
+(AVStr.259
+	S:	"Normal"
+)
+
+(BMkSym.260
+	Color:	261
+	BgColor:	262
+	Font:	256
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.261
+	Red:	0xfeff
+	Green:	0x3c85
+	Blue:	0xfe
+)
+
+(TClr.262
+	Name:	"Transparent"
+)
+
+(BMkSym.263
+	Color:	264
+	BgColor:	265
+	Font:	256
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.264
+	Red:	0xfeff
+	Green:	0x83f4
+	Blue:	0xfe
+)
+
+(TClr.265
+	Name:	"Transparent"
+)
+
+(BMkSym.266
+	Color:	267
+	BgColor:	268
+	Font:	256
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.267
+	Red:	0xfeff
+	Green:	0xad9f
+	Blue:	0xfe
+)
+
+(TClr.268
+	Name:	"Transparent"
+)
+
+(BMkSym.269
+	Color:	270
+	BgColor:	271
+	Font:	256
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.270
+	Red:	0xfeff
+	Green:	0xe333
+	Blue:	0xfe
+)
+
+(TClr.271
+	Name:	"Transparent"
+)
+
+(BMkSym.272
+	Color:	273
+	BgColor:	274
+	Font:	256
+	Size:	6.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.273
+	Red:	0xf715
+	Green:	0xfeff
+	Blue:	0xfe
+)
+
+(TClr.274
+	Name:	"Transparent"
+)
+
+(BMkSym.275
+	Color:	276
+	BgColor:	277
+	Font:	256
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.276
+	Name:	"Transparent"
+)
+
+(TClr.277
+	Name:	"Transparent"
+)
+
+(LClass.278
+	Label:	"1 - 19"
+	MinNum:	1.00000000000000
+	MaxNum:	19.00000000000000
+	Precision:	-3
+)
+
+(LClass.279
+	Label:	"19 - 57"
+	MinNum:	19.00000000000000
+	MaxNum:	57.00000000000000
+	Precision:	-3
+)
+
+(LClass.280
+	Label:	"57 - 95"
+	MinNum:	57.00000000000000
+	MaxNum:	95.00000000000000
+	Precision:	-3
+)
+
+(LClass.281
+	Label:	"95 - 132"
+	MinNum:	95.00000000000000
+	MaxNum:	132.00000000000000
+	Precision:	-3
+)
+
+(LClass.282
+	Label:	"132 - 170"
+	MinNum:	132.00000000000000
+	MaxNum:	170.00000000000000
+	Precision:	-3
+)
+
+(LClass.283
+	Label:	"170 - 188"
+	MinNum:	170.00000000000000
+	MaxNum:	188.00000000000000
+	Precision:	-3
+)
+
+(LClass.284
+	IsNoData:	1
+	Label:	"No Data"
+	MaxNum:	-1.00000000000000
+	Precision:	-3
+)
+
+(BMkSym.285
+	Color:	286
+	BgColor:	287
+	Font:	256
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.286
+	Name:	"Transparent"
+)
+
+(TClr.287
+	Name:	"Transparent"
+)
+
+(NameDict.288
+)
+
+(NameDict.289
+)
+
+(Thresh.290
+)
+
+(GSet.291
+)
+
+(TxPosPt.292
+	HAlign:	4
+	VAlign:	3
+)
+
+(FTheme.293
+	Name:	"Lymph.shp"
+	Source:	294
+	Flags:	0x04
+	Legend:	304
+	Threshold:	317
+	View:	227
+	GSet:	318
+	LegEditScript:	"View.EditLegend"
+	TxPos:	319
+	AttrRules:	320
+	AttrRules:	321
+)
+
+(ShpSrc.294
+	Name:	295
+	FTab:	297
+)
+
+(SrcName.295
+	FileName:	296
+	Name:	"lymph.shp"
+	SubName:	"Polygon"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.296
+	Path:	"f:/sys502/arcview/projects/lymphoma/lymph.shp"
+)
+
+(FTab.297
+	Name:	"lymph.dbf"
+	BTab:	298
+	Fields:	302
+	Fields:	299
+	Fields:	300
+	SelBits:	303
+	FSrc:	294
+)
+
+(dBASE.298
+	Name:	"lymph.dbf"
+	Fields:	299
+	Fields:	300
+	FileName:	301
+)
+
+(Field.299
+	Name:	"Abra_"
+	Btab:	298
+	Alias:	"Abra_"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.300
+	Name:	"Abra_id"
+	Btab:	298
+	Alias:	"Abra_id"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.301
+	Path:	"f:/sys502/arcview/projects/lymphoma/lymph.dbf"
+)
+
+(Field.302
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	19
+	Order:	-1
+)
+
+(Bitmap.303
+	NumBits:	1
+
+)
+
+(Legend.304
+	SymType:	0x02
+	LegType:	0x01
+	ClassType:	0x03
+	Symbols:	305
+	Class:	310
+	StdDevs:	1.00000000000000
+	NullSym:	311
+	NullValues:	315
+	StatValues:	316
+	Precision:	-3
+)
+
+(SymList.305
+	Child:	306
+)
+
+(BShSym.306
+	Color:	307
+	Outline:	1
+	OutlineColor:	308
+	OutlineWidth:	0.10000000000000
+	BgColor:	309
+)
+
+(TClr.307
+	Red:	0xa5a5
+	Green:	0xa5a5
+	Blue:	0xa5a5
+)
+
+(TClr.308
+)
+
+(TClr.309
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(LClass.310
+	IsText:	1
+	Precision:	-3
+)
+
+(BShSym.311
+	Color:	312
+	Outline:	1
+	OutlineColor:	313
+	OutlineWidth:	0.10000000000000
+	BgColor:	314
+)
+
+(TClr.312
+	Name:	"Transparent"
+)
+
+(TClr.313
+	Name:	"Transparent"
+)
+
+(TClr.314
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(NameDict.315
+)
+
+(NameDict.316
+)
+
+(Thresh.317
+)
+
+(GSet.318
+)
+
+(TxPosPly.319
+	HAlign:	3
+	VAlign:	3
+)
+
+(AttrSingle.320
+	FTab:	297
+	Field:	299
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(AttrSingle.321
+	FTab:	297
+	Field:	300
+	UnionRule:	1
+	SplitRule:	1
+)
+
+(Table.322
+	Name:	"epidemic.txt"
+	CreationDate:	"Monday, February 19, 2001 01:54:34"
+	GUIName:	"Table"
+	Win:	323
+	CSMgr:	324
+	VTab:	325
+)
+
+(DocWin.323
+	Owner:	322
+	X:	-4
+	Y:	-4
+	W:	1034
+	H:	644
+)
+
+(CSMgr.324
+)
+
+(VTab.325
+	Name:	"epidemic.txt"
+	BTab:	326
+	Fields:	327
+	Fields:	328
+	Fields:	329
+	SelBits:	331
+)
+
+(DTxt.326
+	Name:	"epidemic.txt"
+	Fields:	327
+	Fields:	328
+	Fields:	329
+	FileName:	330
+	Delim:	44
+	FFirst:	1
+)
+
+(Field.327
+	Name:	"X"
+	Btab:	326
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Pixels:	23
+)
+
+(Field.328
+	Name:	"Y"
+	Btab:	326
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	1
+	Pixels:	23
+)
+
+(Field.329
+	Name:	"Time"
+	Btab:	326
+	Alias:	"Time"
+	Visible:	1
+	Type:	9
+	Order:	2
+	Pixels:	29
+)
+
+(FN.330
+	Path:	"f:/sys502/arcview/projects/lymphoma/epidemic.txt"
+)
+
+(Bitmap.331
+	NumBits:	188
+
+)
+
+(LButn.332
+	HelpTopic:	"New_button"
+	Update:	"Doc.NewUpdate"
+	Label:	"&New"
+	Click:	"View.New"
+)
+
+(LButn.333
+	HelpTopic:	"Open_button"
+	Update:	"Doc.OpenUpdate"
+	Label:	"&Open"
+	Click:	"Doc.Open"
+)
+
+(LButn.334
+	HelpTopic:	"Print_button"
+	Update:	"Doc.ActionUpdate"
+	Label:	"P&rint"
+	Click:	"Doc.Action"
+)
+
+(FN.335
+	Path:	"$AVEXT/spatial.avx"
+)
+
+(NameDict.336
+)
+
+(NameDict.337
+	Obj:	338
+)
+
+(AVDict.338
+	InternalName:	"Spatial Analyst"
+	Key:	339
+	Key:	340
+	Value:	341
+	Value:	342
+)
+
+(AVStr.339
+	S:	"Loaded"
+)
+
+(AVStr.340
+	S:	"Version"
+)
+
+(Bool.341
+	Truth:	1
+)
+
+(Numb.342
+	N:	1001.00000000000000
+)
+
+(DocGUI.343
+	Name:	"View"
+	Type:	"View"
+	Modified:	1
+	Visible:	1
+	MenuBar:	344
+	ButnBar:	513
+	Popups:	560
+	ToolBar:	579
+	NewScript:	"View.New"
+	OpenScript:	"Doc.Open"
+	ActionScript:	"Doc.Action"
+	NewUpdateScript:	"Doc.NewUpdate"
+	OpenUpdateScript:	"Doc.OpenUpdate"
+	ActionUpdateScript:	"Doc.ActionUpdate"
+	Title:	"Views"
+	Icon:	632
+)
+
+(MenuBar.344
+	Child:	345
+	Child:	365
+	Child:	385
+	Child:	406
+	Child:	436
+	Child:	460
+	Child:	484
+	Child:	498
+	Child:	508
+)
+
+(PMenu.345
+	InternalName:	"File"
+	Child:	346
+	Child:	347
+	Child:	348
+	Child:	349
+	Child:	350
+	Child:	351
+	Child:	352
+	Child:	353
+	Child:	354
+	Child:	355
+	Child:	356
+	Child:	357
+	Child:	358
+	Child:	359
+	Child:	360
+	Child:	361
+	Child:	362
+	Child:	363
+	Child:	364
+	Label:	"&File"
+)
+
+(Choice.346
+	Help:	"Closes the active component"
+	HelpTopic:	"Close"
+	Label:	"&Close"
+	Click:	"Project.CloseDoc"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.347
+	Help:	"Closes all components"
+	HelpTopic:	"Close_All"
+	Label:	"Close &All"
+	Click:	"Project.CloseAll"
+	Shortcut:	"Keys.None"
+)
+
+(Space.348
+)
+
+(Choice.349
+	Help:	"Allows you to specify the current working directory"
+	HelpTopic:	"Set_Working_Directory"
+	Label:	"Set &Working Directory..."
+	Click:	"Project.SetProjectWorkDir"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.350
+	Help:	"Saves the current project"
+	HelpTopic:	"Save_Project"
+	Label:	"&Save Project"
+	Click:	"Project.Save"
+	Shortcut:	"Keys.Ctrl+S"
+)
+
+(Space.351
+)
+
+(Choice.352
+	Help:	"Prints the view"
+	HelpTopic:	"Print"
+	Label:	"&Print..."
+	Click:	"View.Print"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.353
+	Help:	"Edits the printer and the printing options"
+	HelpTopic:	"Print_Setup"
+	Label:	"P&rint Setup..."
+	Click:	"Project.PrintSetup"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.354
+	Help:	"Exports the view"
+	HelpTopic:	"Export"
+	Update:	"View.HasThemesUpdate"
+	Label:	"&Export..."
+	Click:	"View.ExportDisp"
+	Shortcut:	"Keys.None"
+)
+
+(Space.355
+)
+
+(Choice.356
+	InternalName:	"spatial"
+	Help:	"Displays the dialog box to delete, edit, and copy grid data sets"
+	HelpTopic:	"Manage_Grids@spatial.hlp"
+	Label:	"&Manage Grids..."
+	Click:	"Spatial.ManageGrids"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.357
+	InternalName:	"spatial"
+	Help:	"Imports ASCII, binary, DEM, and DTED files to grid data sets"
+	HelpTopic:	"Import_Grids@spatial.hlp"
+	Label:	"&Import Grids..."
+	Click:	"Spatial.Import"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.358
+	InternalName:	"spatial"
+	Help:	"Exports grid data sets to ASCII or binary files"
+	HelpTopic:	"Export_Grids@spatial.hlp"
+	Label:	"Export &Grids..."
+	Click:	"Spatial.Export"
+	Shortcut:	"Keys.None"
+)
+
+(Space.359
+	InternalName:	"spatial"
+)
+
+(Choice.360
+	InternalName:	"spatial"
+	Help:	"Displays the dialog box to delete, edit, and copy grid data sets"
+	HelpTopic:	"Manage_Grids@spatial.hlp"
+	Label:	"&Manage Grids..."
+	Click:	"Spatial.ManageGrids"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.361
+	InternalName:	"spatial"
+	Help:	"Imports ASCII, binary, DEM, and DTED files to grid data sets"
+	HelpTopic:	"Import_Grids@spatial.hlp"
+	Label:	"&Import Grids..."
+	Click:	"Spatial.Import"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.362
+	InternalName:	"spatial"
+	Help:	"Exports grid data sets to ASCII or binary files"
+	HelpTopic:	"Export_Grids@spatial.hlp"
+	Label:	"Export &Grids..."
+	Click:	"Spatial.Export"
+	Shortcut:	"Keys.None"
+)
+
+(Space.363
+	InternalName:	"spatial"
+)
+
+(Choice.364
+	Help:	"Exits ArcView"
+	HelpTopic:	"Exit"
+	Label:	"E&xit"
+	Click:	"Project.Exit"
+	Shortcut:	"Keys.None"
+)
+
+(PMenu.365
+	InternalName:	"Edit"
+	Child:	366
+	Child:	367
+	Child:	368
+	Child:	369
+	Child:	370
+	Child:	371
+	Child:	372
+	Child:	373
+	Child:	374
+	Child:	375
+	Child:	376
+	Child:	377
+	Child:	378
+	Child:	379
+	Child:	380
+	Child:	381
+	Child:	382
+	Child:	383
+	Child:	384
+	Label:	"&Edit"
+)
+
+(Choice.366
+	Disabled:	1
+	Help:	"Cuts the active themes to the clipboard"
+	HelpTopic:	"Cut_Themes"
+	Update:	"View.ActiveDeletableThemesUpdate"
+	Label:	"Cut T&hemes"
+	Click:	"View.CutThemes"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.367
+	Disabled:	1
+	Help:	"Copies the active themes to the clipboard"
+	HelpTopic:	"Copy_Themes"
+	Update:	"View.ActiveThemesUpdate"
+	Label:	"Cop&y Themes"
+	Click:	"View.CopyThemes"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.368
+	Disabled:	1
+	Help:	"Removes the active themes from the view"
+	HelpTopic:	"Delete_Themes"
+	Update:	"View.ActiveDeletableThemesUpdate"
+	Label:	"De&lete Themes"
+	Click:	"View.DeleteThemes"
+	Shortcut:	"Keys.None"
+)
+
+(Space.369
+)
+
+(Choice.370
+	Disabled:	1
+	Help:	"Undo the last edit to graphics on a view"
+	HelpTopic:	"Undo_Graphic_Edit_on_a_view"
+	Update:	"View.UndoEditUpdate"
+	Label:	"&Undo Graphic Edit"
+	Click:	"View.UndoEdit"
+	Shortcut:	"Keys.Ctrl+Z"
+)
+
+(Choice.371
+	Disabled:	1
+	Invisible:	1
+	Help:	"Redo the last edit operation on a theme that was undone"
+	HelpTopic:	"Redo_Edit_on_a_view"
+	Update:	"View.RedoEditUpdate"
+	Label:	"&Redo Feature Edit"
+	Click:	"View.RedoEdit"
+	Shortcut:	"Keys.Ctrl+Y"
+)
+
+(Space.372
+)
+
+(Choice.373
+	Disabled:	1
+	Help:	"Cuts the selected graphics to the clipboard"
+	HelpTopic:	"Cut_Graphics"
+	Update:	"View.CutUpdate"
+	Label:	"Cu&t Graphics"
+	Click:	"View.CutGraphics"
+	Shortcut:	"Keys.Ctrl+X"
+)
+
+(Choice.374
+	Disabled:	1
+	Help:	"Copies the selected graphics to the clipboard"
+	HelpTopic:	"Copy_Graphics"
+	Update:	"View.CopyUpdate"
+	Label:	"&Copy Graphics"
+	Click:	"View.CopyGraphics"
+	Shortcut:	"Keys.Ctrl+C"
+)
+
+(Choice.375
+	Disabled:	1
+	Help:	"Removes the selected graphics from the view"
+	HelpTopic:	"Delete_Graphics"
+	Update:	"View.DeleteUpdate"
+	Label:	"&Delete Graphics"
+	Click:	"View.DeleteGraphics"
+	Shortcut:	"Keys.Del"
+)
+
+(Space.376
+)
+
+(Choice.377
+	Disabled:	1
+	Help:	"Combines the selected polygons"
+	HelpTopic:	"Combine_Graphics"
+	Update:	"View.CombineUpdate"
+	Label:	"Com&bine Graphics"
+	Click:	"View.CombineGraphics"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.378
+	Disabled:	1
+	Help:	"Unions the selected graphics to create a new graphic"
+	HelpTopic:	"Union_Graphics"
+	Update:	"View.UnionUpdate"
+	Label:	"U&nion Graphics"
+	Click:	"View.UnionGraphics"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.379
+	Disabled:	1
+	Help:	"Subtracts one selected polygon from the other selected polygon"
+	HelpTopic:	"Subtract_Graphics"
+	Update:	"View.SubtractUpdate"
+	Label:	"&Subtract Graphics"
+	Click:	"View.SubtractGraphics"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.380
+	Disabled:	1
+	Help:	"Creates a new polygon from the area  of overlap between the selected polygons"
+	HelpTopic:	"Intersect_Graphics"
+	Update:	"View.IntersectUpdate"
+	Label:	"&Intersect Graphics"
+	Click:	"View.IntersectGraphics"
+	Shortcut:	"Keys.None"
+)
+
+(Space.381
+)
+
+(Choice.382
+	Help:	"Inserts the contents of the clipboard"
+	HelpTopic:	"Paste"
+	Update:	"View.PasteUpdate"
+	Label:	"&Paste"
+	Click:	"View.Paste"
+	Shortcut:	"Keys.Ctrl+V"
+)
+
+(Space.383
+)
+
+(Choice.384
+	Disabled:	1
+	Help:	"Selects all graphics in the view"
+	HelpTopic:	"Select_All_Graphics"
+	Update:	"View.HasGraphicsUpdate"
+	Label:	"Select &All Graphics"
+	Click:	"Graphic.SelectAll"
+	Shortcut:	"Keys.None"
+)
+
+(PMenu.385
+	InternalName:	"View"
+	Child:	386
+	Child:	387
+	Child:	388
+	Child:	389
+	Child:	390
+	Child:	391
+	Child:	392
+	Child:	393
+	Child:	394
+	Child:	395
+	Child:	396
+	Child:	397
+	Child:	398
+	Child:	399
+	Child:	400
+	Child:	401
+	Child:	402
+	Child:	403
+	Child:	404
+	Child:	405
+	Label:	"&View"
+)
+
+(Choice.386
+	Help:	"Displays the dialog box to edit properties of the view"
+	HelpTopic:	"View_Properties"
+	Label:	"&Properties..."
+	Click:	"View.Properties"
+	Shortcut:	"Keys.None"
+)
+
+(Space.387
+)
+
+(Choice.388
+	Help:	"Inserts themes into the view"
+	HelpTopic:	"Add_Theme"
+	Label:	"&Add Theme..."
+	Click:	"View.Add"
+	Shortcut:	"Keys.Ctrl+T"
+)
+
+(Choice.389
+	Disabled:	1
+	Help:	"Displays a dialog box to create a geocoded theme"
+	HelpTopic:	"Geocode_Addresses"
+	Update:	"View.GeocodeUpdate"
+	Label:	"&Geocode Addresses..."
+	Click:	"View.Geocode"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.390
+	Help:	"Displays a dialog box to create an XY or dynamic segmentation event-based theme "
+	HelpTopic:	"Add_Event_Theme"
+	Update:	"View.AddEventUpdate"
+	Label:	"Add &Event Theme..."
+	Click:	"View.AddEvent"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.391
+	Help:	"Creates a new theme"
+	HelpTopic:	"New_Theme"
+	Label:	"&New Theme..."
+	Click:	"View.NewTheme"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.392
+	Help:	"Makes all themes visible"
+	HelpTopic:	"Themes_On_Themes_Off"
+	Update:	"View.HasThemesUpdate"
+	Label:	"&Themes On"
+	Click:	"View.ThemesOn"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.393
+	Help:	"Makes all themes invisible"
+	HelpTopic:	"Themes_On_Themes_Off"
+	Update:	"View.HasThemesUpdate"
+	Label:	"T&hemes Off"
+	Click:	"View.ThemesOff"
+	Shortcut:	"Keys.Esc"
+)
+
+(Space.394
+)
+
+(Choice.395
+	Help:	"Create a Layout from the View"
+	HelpTopic:	"Layout_menu_choice"
+	Update:	"View.HasThemesUpdate"
+	Label:	"La&yout..."
+	Click:	"View.Layout"
+	Shortcut:	"Keys.None"
+)
+
+(Space.396
+)
+
+(Choice.397
+	Help:	"Zooms to the extent of all themes"
+	HelpTopic:	"Zoom_to_Full_Extent"
+	Update:	"View.HasDataUpdate"
+	Label:	"Full E&xtent"
+	Click:	"View.ZoomFullExtent"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.398
+	Help:	"Zooms in on the center of the display"
+	HelpTopic:	"Zoom_In"
+	Update:	"View.HasDataUpdate"
+	Label:	"Zoom &In"
+	Click:	"View.ZoomIn"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.399
+	Help:	"Zooms out from the center of the display"
+	HelpTopic:	"Zoom_Out"
+	Update:	"View.HasDataUpdate"
+	Label:	"Zoom &Out"
+	Click:	"View.ZoomOut"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.400
+	Disabled:	1
+	Help:	"Zooms to the extent of active themes"
+	HelpTopic:	"Zoom_to_Active_Theme"
+	Update:	"View.ActiveThemesUpdate"
+	Label:	"&Zoom To Themes"
+	Click:	"View.ZoomToThemes"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.401
+	Disabled:	1
+	Help:	"Zooms to the extent of the selected features"
+	HelpTopic:	"Zoom_to_Selected"
+	Update:	"View.SelectableThemesUpdate"
+	Label:	"Zoom To &Selected"
+	Click:	"View.ZoomToSelected"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.402
+	Disabled:	1
+	Help:	"Goes back to the previous extent you were viewing"
+	HelpTopic:	"Zoom_Previous"
+	Update:	"View.UndoZoomUpdate"
+	Label:	"Zoom Pre&vious"
+	Click:	"View.UndoZoom"
+	Shortcut:	"Keys.None"
+)
+
+(Space.403
+)
+
+(Choice.404
+	Disabled:	1
+	Help:	"Finds features in the active themes using the text you enter"
+	HelpTopic:	"Find"
+	Update:	"View.TabularThemesUpdate"
+	Label:	"&Find..."
+	Click:	"View.Find"
+	Shortcut:	"Keys.Ctrl+F"
+)
+
+(Choice.405
+	Disabled:	1
+	Help:	"Locates an address in the active, matchable theme"
+	HelpTopic:	"Locate_Address"
+	Update:	"View.LocateUpdate"
+	Label:	"&Locate Address..."
+	Click:	"View.Locate"
+	Shortcut:	"Keys.None"
+)
+
+(PMenu.406
+	InternalName:	"Theme"
+	Child:	407
+	Child:	408
+	Child:	409
+	Child:	410
+	Child:	411
+	Child:	412
+	Child:	413
+	Child:	414
+	Child:	415
+	Child:	416
+	Child:	417
+	Child:	418
+	Child:	419
+	Child:	420
+	Child:	421
+	Child:	422
+	Child:	423
+	Child:	424
+	Child:	425
+	Child:	426
+	Child:	427
+	Child:	428
+	Child:	429
+	Child:	430
+	Child:	431
+	Child:	432
+	Child:	433
+	Child:	434
+	Child:	435
+	Label:	"&Theme"
+)
+
+(Choice.407
+	Disabled:	1
+	Help:	"Displays the dialog box to edit properties of the active theme"
+	HelpTopic:	"Theme_Properties"
+	Update:	"View.ActiveThemesUpdate"
+	Label:	"&Properties..."
+	Click:	"View.ThemeProperties"
+	Shortcut:	"Keys.None"
+)
+
+(Space.408
+)
+
+(Choice.409
+	Disabled:	1
+	Help:	"Starts or stops editing of shapefile"
+	HelpTopic:	"Start_Stop_Editing_in_a_view"
+	Update:	"View.ToggleEditingUpdate"
+	Label:	"Start &Editing"
+	Click:	"View.ToggleEditing"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.410
+	Disabled:	1
+	Help:	"Save edits to the source shapefile"
+	HelpTopic:	"Save_edits_theme"
+	Update:	"View.SaveEditsUpdate"
+	Label:	"Save Ed&its"
+	Click:	"View.SaveEdits"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.411
+	Disabled:	1
+	Help:	"Saves edits to a new shapefile"
+	HelpTopic:	"Save_edits_as_theme"
+	Update:	"View.SaveEditsUpdate"
+	Label:	"Save E&dits As..."
+	Click:	"View.SaveEditsAs"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.412
+	Disabled:	1
+	Help:	"Converts a theme to a shapefile"
+	HelpTopic:	"Convert_to_Shapefile"
+	Update:	"View.ExportUpdate"
+	Label:	"Convert to &Shapefile..."
+	Click:	"View.Export"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.413
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Converts themes to grid themes"
+	HelpTopic:	"Convert_to_Grid@spatial.hlp"
+	Update:	"Spatial.ConvertToGridUpdate"
+	Label:	"Convert to &Grid..."
+	Click:	"Spatial.ConvertToGrid"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.414
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Saves the data set associated with a grid theme as a permanent data set"
+	HelpTopic:	"Save_Data_Set@spatial.hlp"
+	Update:	"Spatial.SaveDataSetUpdate"
+	Label:	"Sa&ve Data Set..."
+	Click:	"Spatial.SaveDataSet"
+	Shortcut:	"Keys.Ctrl+D"
+)
+
+(Choice.415
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Converts themes to grid themes"
+	HelpTopic:	"Convert_to_Grid@spatial.hlp"
+	Update:	"Spatial.ConvertToGridUpdate"
+	Label:	"Convert to &Grid..."
+	Click:	"Spatial.ConvertToGrid"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.416
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Saves the data set associated with a grid theme as a permanent data set"
+	HelpTopic:	"Save_Data_Set@spatial.hlp"
+	Update:	"Spatial.SaveDataSetUpdate"
+	Label:	"Sa&ve Data Set..."
+	Click:	"Spatial.SaveDataSet"
+	Shortcut:	"Keys.Ctrl+D"
+)
+
+(Space.417
+)
+
+(Choice.418
+	Disabled:	1
+	Help:	"Displays the legends of the active themes"
+	HelpTopic:	"Edit_Legend"
+	Update:	"View.ActiveThemesUpdate"
+	Label:	"Edit &Legend..."
+	Click:	"View.EditLegendClick"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.419
+	Disabled:	1
+	Help:	"Shows or hides the active themes' legends"
+	HelpTopic:	"Hide_show_Legend"
+	Update:	"View.ActiveThemesUpdate"
+	Label:	"&Hide/Show Legend"
+	Click:	"View.ToggleLegend"
+	Shortcut:	"Keys.None"
+)
+
+(Space.420
+)
+
+(Choice.421
+	Disabled:	1
+	Help:	"Displays the Re-match dialog for re-matching addresses"
+	HelpTopic:	"Re_match_Addresses"
+	Update:	"View.EditMatchUpdate"
+	Label:	"&Re-match Addresses..."
+	Click:	"View.EditMatch"
+	Shortcut:	"Keys.None"
+)
+
+(Space.422
+)
+
+(Choice.423
+	Disabled:	1
+	Help:	"Labels features in active, visible themes"
+	HelpTopic:	"Auto_label"
+	Update:	"View.LabelThemesUpdate"
+	Label:	"&Auto-label..."
+	Click:	"View.LabelThemes"
+	Shortcut:	"Keys.Ctrl+L"
+)
+
+(Choice.424
+	Disabled:	1
+	Help:	"Removes any labels from active themes"
+	HelpTopic:	"Remove_Labels"
+	Update:	"View.RemoveThemeLabelsUpdate"
+	Label:	"Rem&ove Labels"
+	Click:	"View.RemoveThemeLabels"
+	Shortcut:	"Keys.Ctrl+R"
+)
+
+(Choice.425
+	Disabled:	1
+	Help:	"Removes the overlapping labels from active themes, if they are still green."
+	HelpTopic:	"Remove_Overlapping_Labels"
+	Update:	"View.RemoveOverlapThemeLabelsUpdate"
+	Label:	"Remove Overlappi&ng Labels"
+	Click:	"View.RemoveOverlapThemeLabels"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.426
+	Disabled:	1
+	Help:	"Converts selected overlapping labels to symbol of selected good label"
+	HelpTopic:	"Convert_Overlapping_Labels"
+	Update:	"View.ConvertOverlapLabelsUpdate"
+	Label:	"&Convert Overlapping Labels"
+	Click:	"View.ConvertOverlapLabels"
+	Shortcut:	"Keys.Ctrl+O"
+)
+
+(Space.427
+)
+
+(Choice.428
+	Disabled:	1
+	Help:	"Opens the tables of the active themes"
+	HelpTopic:	"Open_Theme_Table"
+	Update:	"View.TabularThemesUpdate"
+	Label:	"&Table..."
+	Click:	"View.ShowTable"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.429
+	Disabled:	1
+	Help:	"Displays the Query Builder to select features with a logical expression"
+	HelpTopic:	"Query_Builder"
+	Update:	"View.AttributeThemesUpdate"
+	Label:	"&Query..."
+	Click:	"View.Query"
+	Shortcut:	"Keys.Ctrl+Q"
+)
+
+(Choice.430
+	Disabled:	1
+	Help:	"Selects features in the active themes using another theme's features"
+	HelpTopic:	"Select_By_Theme"
+	Update:	"View.SelectableThemesUpdate"
+	Label:	"Select &By Theme..."
+	Click:	"View.SelectByTheme"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.431
+	Disabled:	1
+	Help:	"Unselects the selected features of all active themes"
+	HelpTopic:	"Clear_Selected_Features"
+	Update:	"View.AttributeThemesUpdate"
+	Label:	"Clear Selected &Features"
+	Click:	"View.ClearSelect"
+	Shortcut:	"Keys.None"
+)
+
+(Space.432
+	InternalName:	"spatial"
+)
+
+(Choice.433
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Brings up the map query builder or map calculator associated with a grid theme"
+	HelpTopic:	"Edit_Theme_Expression@spatial.hlp"
+	Update:	"Spatial.EditExpressionUpdate"
+	Label:	"Edit The&me Expression..."
+	Click:	"Spatial.EditExpression"
+	Shortcut:	"Keys.Ctrl+E"
+)
+
+(Space.434
+	InternalName:	"spatial"
+)
+
+(Choice.435
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Brings up the map query builder or map calculator associated with a grid theme"
+	HelpTopic:	"Edit_Theme_Expression@spatial.hlp"
+	Update:	"Spatial.EditExpressionUpdate"
+	Label:	"Edit The&me Expression..."
+	Click:	"Spatial.EditExpression"
+	Shortcut:	"Keys.Ctrl+E"
+)
+
+(PMenu.436
+	InternalName:	"Spatial"
+	Child:	437
+	Child:	438
+	Child:	439
+	Child:	440
+	Child:	441
+	Child:	442
+	Child:	443
+	Child:	444
+	Child:	445
+	Child:	446
+	Child:	447
+	Child:	448
+	Child:	449
+	Child:	450
+	Child:	451
+	Child:	452
+	Child:	453
+	Child:	454
+	Child:	455
+	Child:	456
+	Child:	457
+	Child:	458
+	Child:	459
+	Label:	"&Analysis"
+)
+
+(Choice.437
+	InternalName:	"spatial"
+	Help:	"Displays the dialog box to edit the analysis properties"
+	HelpTopic:	"Analysis_Properties@spatial.hlp"
+	Update:	"View.HasThemesUpdate"
+	Label:	"&Properties..."
+	Click:	"Spatial.AnalysisProperties"
+	Shortcut:	"Keys.None"
+)
+
+(Space.438
+	InternalName:	"spatial"
+)
+
+(Choice.439
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Finds continuous distances from features in a theme"
+	HelpTopic:	"Find_Distance@spatial.hlp"
+	Update:	"Spatial.HasActiveIntegerGridOrFeatureThemeUpdate"
+	Label:	"Find &Distance"
+	Click:	"Spatial.Distance"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.440
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Creates zones of proximity for features in a theme"
+	HelpTopic:	"Assign_Proximity@spatial.hlp"
+	Update:	"Spatial.HasActiveIntegerGridOrFeatureThemeUpdate"
+	Label:	"Assign Pro&ximity"
+	Click:	"Spatial.Proximity"
+	Shortcut:	"Keys.None"
+)
+
+(Space.441
+	InternalName:	"spatial"
+)
+
+(Choice.442
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Creates a density surface from a point theme"
+	HelpTopic:	"Calculate_Density@spatial.hlp"
+	Update:	"Spatial.DensityUpdate"
+	Label:	"Calculate D&ensity..."
+	Click:	"Spatial.Density"
+	Shortcut:	"Keys.None"
+)
+
+(Space.443
+	InternalName:	"spatial"
+)
+
+(Choice.444
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Creates a continuous surface from a point theme"
+	HelpTopic:	"Interpolate_Surface@spatial.hlp"
+	Update:	"Spatial.SurfaceUpdate"
+	Label:	"Interpolate S&urface..."
+	Click:	"Spatial.Surface"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.445
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Derives slope from a grid theme"
+	HelpTopic:	"Derive_Slope@spatial.hlp"
+	Update:	"Spatial.HasActiveGridThemeUpdate"
+	Label:	"Derive &Slope"
+	Click:	"Spatial.Slope"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.446
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Derives aspect from a grid theme"
+	HelpTopic:	"Derive_Aspect@spatial.hlp"
+	Update:	"Spatial.HasActiveGridThemeUpdate"
+	Label:	"Derive &Aspect"
+	Click:	"Spatial.Aspect"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.447
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Computes hillshade values for a grid theme"
+	HelpTopic:	"Compute_Hillshade@spatial.hlp"
+	Update:	"Spatial.HasActiveGridThemeUpdate"
+	Label:	"Compute Hi&llshade..."
+	Click:	"Spatial.Hillshade"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.448
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Creates contours from a point or grid theme"
+	HelpTopic:	"Create_Contours@spatial.hlp"
+	Update:	"Spatial.HasActiveGridOrNumericPointThemeUpdate"
+	Label:	"Create C&ontours..."
+	Click:	"Spatial.Contour"
+	Shortcut:	"Keys.None"
+)
+
+(Space.449
+	InternalName:	"spatial"
+)
+
+(Choice.450
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Calculates a statistic for multiple grid themes"
+	HelpTopic:	"Cell_Statistics@spatial.hlp"
+	Update:	"Spatial.CellStatisticsUpdate"
+	Label:	"&Cell Statistics..."
+	Click:	"Spatial.CellStatistics"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.451
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Summarizes values in a grid theme within the zones of another theme"
+	HelpTopic:	"Summarize_Zones@spatial.hlp"
+	Update:	"Spatial.ZoneOperationUpdate"
+	Label:	"Summarize &Zones..."
+	Click:	"Spatial.SummarizeZones"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.452
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Creates a histogram distribution of a grid theme for each zone in another theme"
+	HelpTopic:	"Histogram_By_Zone@spatial.hlp"
+	Update:	"Spatial.ZoneOperationUpdate"
+	Label:	"&Histogram By Zone..."
+	Click:	"Spatial.ZoneHistogram"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.453
+	InternalName:	"spatial"
+	Help:	"Tabulates the area of one theme within the zones of another theme"
+	HelpTopic:	"Tabulate_Areas@spatial.hlp"
+	Update:	"Spatial.TabulateAreasUpdate"
+	Label:	"&Tabulate Areas..."
+	Click:	"Spatial.TabulateAreas"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.454
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Performs spatial selection on multiple grid themes"
+	HelpTopic:	"Map_Query@spatial.hlp"
+	Update:	"Spatial.HasGridThemeUpdate"
+	Label:	"Map &Query..."
+	Click:	"Spatial.Query"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.455
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Displays the dialog box to create a grid theme with an algebraic statement"
+	HelpTopic:	"Map_Calculator@spatial.hlp"
+	Update:	"Spatial.HasGridThemeUpdate"
+	Label:	"&Map Calculator..."
+	Click:	"Spatial.Calculator"
+	Shortcut:	"Keys.None"
+)
+
+(Space.456
+	InternalName:	"spatial"
+)
+
+(Choice.457
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Calculates a statistic on a grid or point theme over a specified neighborhood"
+	HelpTopic:	"Neighborhood_Statistics@spatial.hlp"
+	Update:	"Spatial.HasActiveGridOrNumericPointThemeUpdate"
+	Label:	"&Neighborhood Statistics..."
+	Click:	"Spatial.NbrStatistics"
+	Shortcut:	"Keys.None"
+)
+
+(Space.458
+	InternalName:	"spatial"
+)
+
+(Choice.459
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Reclassifies the values in a grid theme"
+	HelpTopic:	"Reclassify@spatial.hlp"
+	Update:	"Spatial.HasActiveGridThemeUpdate"
+	Label:	"&Reclassify..."
+	Click:	"Spatial.Reclassify"
+	Shortcut:	"Keys.None"
+)
+
+(PMenu.460
+	InternalName:	"Spatial"
+	Child:	461
+	Child:	462
+	Child:	463
+	Child:	464
+	Child:	465
+	Child:	466
+	Child:	467
+	Child:	468
+	Child:	469
+	Child:	470
+	Child:	471
+	Child:	472
+	Child:	473
+	Child:	474
+	Child:	475
+	Child:	476
+	Child:	477
+	Child:	478
+	Child:	479
+	Child:	480
+	Child:	481
+	Child:	482
+	Child:	483
+	Label:	"&Analysis"
+)
+
+(Choice.461
+	InternalName:	"spatial"
+	Help:	"Displays the dialog box to edit the analysis properties"
+	HelpTopic:	"Analysis_Properties@spatial.hlp"
+	Update:	"View.HasThemesUpdate"
+	Label:	"&Properties..."
+	Click:	"Spatial.AnalysisProperties"
+	Shortcut:	"Keys.None"
+)
+
+(Space.462
+	InternalName:	"spatial"
+)
+
+(Choice.463
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Finds continuous distances from features in a theme"
+	HelpTopic:	"Find_Distance@spatial.hlp"
+	Update:	"Spatial.HasActiveIntegerGridOrFeatureThemeUpdate"
+	Label:	"Find &Distance"
+	Click:	"Spatial.Distance"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.464
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Creates zones of proximity for features in a theme"
+	HelpTopic:	"Assign_Proximity@spatial.hlp"
+	Update:	"Spatial.HasActiveIntegerGridOrFeatureThemeUpdate"
+	Label:	"Assign Pro&ximity"
+	Click:	"Spatial.Proximity"
+	Shortcut:	"Keys.None"
+)
+
+(Space.465
+	InternalName:	"spatial"
+)
+
+(Choice.466
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Creates a density surface from a point theme"
+	HelpTopic:	"Calculate_Density@spatial.hlp"
+	Update:	"Spatial.DensityUpdate"
+	Label:	"Calculate D&ensity..."
+	Click:	"Spatial.Density"
+	Shortcut:	"Keys.None"
+)
+
+(Space.467
+	InternalName:	"spatial"
+)
+
+(Choice.468
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Creates a continuous surface from a point theme"
+	HelpTopic:	"Interpolate_Surface@spatial.hlp"
+	Update:	"Spatial.SurfaceUpdate"
+	Label:	"Interpolate S&urface..."
+	Click:	"Spatial.Surface"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.469
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Derives slope from a grid theme"
+	HelpTopic:	"Derive_Slope@spatial.hlp"
+	Update:	"Spatial.HasActiveGridThemeUpdate"
+	Label:	"Derive &Slope"
+	Click:	"Spatial.Slope"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.470
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Derives aspect from a grid theme"
+	HelpTopic:	"Derive_Aspect@spatial.hlp"
+	Update:	"Spatial.HasActiveGridThemeUpdate"
+	Label:	"Derive &Aspect"
+	Click:	"Spatial.Aspect"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.471
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Computes hillshade values for a grid theme"
+	HelpTopic:	"Compute_Hillshade@spatial.hlp"
+	Update:	"Spatial.HasActiveGridThemeUpdate"
+	Label:	"Compute Hi&llshade..."
+	Click:	"Spatial.Hillshade"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.472
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Creates contours from a point or grid theme"
+	HelpTopic:	"Create_Contours@spatial.hlp"
+	Update:	"Spatial.HasActiveGridOrNumericPointThemeUpdate"
+	Label:	"Create C&ontours..."
+	Click:	"Spatial.Contour"
+	Shortcut:	"Keys.None"
+)
+
+(Space.473
+	InternalName:	"spatial"
+)
+
+(Choice.474
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Calculates a statistic for multiple grid themes"
+	HelpTopic:	"Cell_Statistics@spatial.hlp"
+	Update:	"Spatial.CellStatisticsUpdate"
+	Label:	"&Cell Statistics..."
+	Click:	"Spatial.CellStatistics"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.475
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Summarizes values in a grid theme within the zones of another theme"
+	HelpTopic:	"Summarize_Zones@spatial.hlp"
+	Update:	"Spatial.ZoneOperationUpdate"
+	Label:	"Summarize &Zones..."
+	Click:	"Spatial.SummarizeZones"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.476
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Creates a histogram distribution of a grid theme for each zone in another theme"
+	HelpTopic:	"Histogram_By_Zone@spatial.hlp"
+	Update:	"Spatial.ZoneOperationUpdate"
+	Label:	"&Histogram By Zone..."
+	Click:	"Spatial.ZoneHistogram"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.477
+	InternalName:	"spatial"
+	Help:	"Tabulates the area of one theme within the zones of another theme"
+	HelpTopic:	"Tabulate_Areas@spatial.hlp"
+	Update:	"Spatial.TabulateAreasUpdate"
+	Label:	"&Tabulate Areas..."
+	Click:	"Spatial.TabulateAreas"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.478
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Performs spatial selection on multiple grid themes"
+	HelpTopic:	"Map_Query@spatial.hlp"
+	Update:	"Spatial.HasGridThemeUpdate"
+	Label:	"Map &Query..."
+	Click:	"Spatial.Query"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.479
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Displays the dialog box to create a grid theme with an algebraic statement"
+	HelpTopic:	"Map_Calculator@spatial.hlp"
+	Update:	"Spatial.HasGridThemeUpdate"
+	Label:	"&Map Calculator..."
+	Click:	"Spatial.Calculator"
+	Shortcut:	"Keys.None"
+)
+
+(Space.480
+	InternalName:	"spatial"
+)
+
+(Choice.481
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Calculates a statistic on a grid or point theme over a specified neighborhood"
+	HelpTopic:	"Neighborhood_Statistics@spatial.hlp"
+	Update:	"Spatial.HasActiveGridOrNumericPointThemeUpdate"
+	Label:	"&Neighborhood Statistics..."
+	Click:	"Spatial.NbrStatistics"
+	Shortcut:	"Keys.None"
+)
+
+(Space.482
+	InternalName:	"spatial"
+)
+
+(Choice.483
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Reclassifies the values in a grid theme"
+	HelpTopic:	"Reclassify@spatial.hlp"
+	Update:	"Spatial.HasActiveGridThemeUpdate"
+	Label:	"&Reclassify..."
+	Click:	"Spatial.Reclassify"
+	Shortcut:	"Keys.None"
+)
+
+(PMenu.484
+	InternalName:	"Graphics"
+	Child:	485
+	Child:	486
+	Child:	487
+	Child:	488
+	Child:	489
+	Child:	490
+	Child:	491
+	Child:	492
+	Child:	493
+	Child:	494
+	Child:	495
+	Child:	496
+	Child:	497
+	Label:	"&Graphics"
+)
+
+(Choice.485
+	Disabled:	1
+	Help:	"Displays the property editor for the selected graphic"
+	HelpTopic:	"Graphic_Properties"
+	Update:	"Graphic.HasSelectionUpdate"
+	Label:	"&Properties..."
+	Click:	"Graphic.Edit"
+	Shortcut:	"Keys.None"
+)
+
+(Space.486
+)
+
+(Choice.487
+	Disabled:	1
+	Help:	"Displays a dialog box to adjust size and position of selected graphic"
+	HelpTopic:	"Size_and_Position"
+	Update:	"Graphic.SingleSelectionUpdate"
+	Label:	"&Size and Position..."
+	Click:	"Graphic.SizePos"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.488
+	Disabled:	1
+	Help:	"Aligns the selected graphics"
+	HelpTopic:	"Align"
+	Update:	"Graphic.HasSelectionUpdate"
+	Label:	"&Align..."
+	Click:	"Graphic.Align"
+	Shortcut:	"Keys.Ctrl+A"
+)
+
+(Space.489
+)
+
+(Choice.490
+	Disabled:	1
+	Help:	"Moves selected graphics in front of other graphics"
+	HelpTopic:	"Bring_to_Front_on_a_view"
+	Update:	"Graphic.HasSelectionUpdate"
+	Label:	"Bring to &Front"
+	Click:	"Graphic.ToFront"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.491
+	Disabled:	1
+	Help:	"Moves selected graphics behind other graphics"
+	HelpTopic:	"Send_to_Back_on_a_view"
+	Update:	"Graphic.HasSelectionUpdate"
+	Label:	"Send to &Back "
+	Click:	"Graphic.ToBack"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.492
+	Disabled:	1
+	Help:	"Groups selected graphics"
+	HelpTopic:	"Group_on_a_view"
+	Update:	"Graphic.GroupUpdate"
+	Label:	"&Group"
+	Click:	"Graphic.Group"
+	Shortcut:	"Keys.Ctrl+G"
+)
+
+(Choice.493
+	Disabled:	1
+	Help:	"Ungroups selected graphics"
+	HelpTopic:	"Ungroup_on_a_view"
+	Update:	"Graphic.UngroupUpdate"
+	Label:	"&Ungroup"
+	Click:	"Graphic.Ungroup"
+	Shortcut:	"Keys.Ctrl+U"
+)
+
+(Space.494
+)
+
+(Choice.495
+	Disabled:	1
+	Help:	"Associates selected graphics with active themes"
+	HelpTopic:	"Attach_Graphics"
+	Update:	"View.AddGraphicsUpdate"
+	Label:	"A&ttach Graphics"
+	Click:	"View.AddGraphics"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.496
+	Disabled:	1
+	Help:	"Removes association between graphics and active themes"
+	HelpTopic:	"Detach_Graphics"
+	Update:	"View.ClearGraphicsUpdate"
+	Label:	"&Detach Graphics"
+	Click:	"View.ClearGraphics"
+	Shortcut:	"Keys.None"
+)
+
+(Space.497
+)
+
+(PMenu.498
+	InternalName:	"Window"
+	Child:	499
+	Child:	500
+	Child:	501
+	Child:	502
+	Child:	503
+	Child:	504
+	Child:	506
+	Child:	507
+	Label:	"&Window"
+)
+
+(Choice.499
+	Help:	"Arranges windows as non-overlapping tiles"
+	HelpTopic:	"Tile"
+	Label:	"&Tile"
+	Click:	"Project.Tile"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.500
+	Help:	"Arranges windows"
+	HelpTopic:	"Cascade"
+	Label:	"&Cascade"
+	Click:	"Project.Cascade"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.501
+	Help:	"Arranges iconified windows"
+	HelpTopic:	"Arrange_Icons"
+	Label:	"&Arrange Icons"
+	Click:	"Project.ArrangeIcons"
+	Shortcut:	"Keys.None"
+)
+
+(Space.502
+)
+
+(Choice.503
+	Help:	"Shows the symbol window"
+	HelpTopic:	"Show_Symbol_Window"
+	Label:	"Show Symbol Window..."
+	Click:	"Project.ShowHideSymWin"
+	Shortcut:	"Keys.Ctrl+P"
+)
+
+(Space.504
+	ObjectTag:	505
+	Update:	"WindowMenuUpdate"
+)
+
+(AVStr.505
+	S:	"lymphoma.apr Age of Lymphoma Cases"
+)
+
+(Choice.506
+	Help:	"Activates lymphoma.apr"
+	Label:	"&1 lymphoma.apr"
+	Click:	"WindowActivate"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.507
+	Help:	"Activates Age of Lymphoma Cases"
+	Label:	"&2 Age of Lymphoma Cases"
+	Click:	"WindowActivate"
+	Shortcut:	"Keys.None"
+)
+
+(PMenu.508
+	InternalName:	"Help"
+	Child:	509
+	Child:	510
+	Child:	511
+	Child:	512
+	Label:	"&Help"
+)
+
+(Choice.509
+	Help:	"Displays the dialog for browsing and searching ArcView's help system"
+	HelpTopic:	"Help_on_Help_Topics"
+	Label:	"Help &Topics..."
+	Click:	"Project.HelpTopics"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.510
+	Help:	"Provides instructions for how to obtain help from ArcView"
+	HelpTopic:	"Help_on_How_to_Get_Help"
+	Label:	"&How to Get Help..."
+	Click:	"Project.HelpHelp"
+	Shortcut:	"Keys.None"
+)
+
+(Space.511
+)
+
+(Choice.512
+	Help:	"Provides information about ArcView"
+	HelpTopic:	"About"
+	Label:	"&About ArcView..."
+	Click:	"Project.About"
+	Shortcut:	"Keys.None"
+)
+
+(ButnBar.513
+	Child:	514
+	Child:	516
+	Child:	517
+	Child:	519
+	Child:	520
+	Child:	522
+	Child:	524
+	Child:	526
+	Child:	527
+	Child:	529
+	Child:	531
+	Child:	533
+	Child:	534
+	Child:	536
+	Child:	538
+	Child:	540
+	Child:	542
+	Child:	544
+	Child:	546
+	Child:	547
+	Child:	549
+	Child:	551
+	Child:	552
+	Child:	554
+	Child:	555
+	Child:	557
+	Child:	558
+)
+
+(Butn.514
+	Help:	"Save Project//Saves the current project"
+	HelpTopic:	"Save_Project"
+	Icon:	515
+	Click:	"Project.Save"
+)
+
+(AVIcon.515
+	Name:	"Save"
+	Res:	"Icons.Save"
+
+)
+
+(Space.516
+)
+
+(Butn.517
+	Help:	"Add Theme//Inserts themes into the view"
+	HelpTopic:	"Add_Theme"
+	Icon:	518
+	Click:	"View.Add"
+)
+
+(AVIcon.518
+	Name:	"AddTheme"
+	Res:	"Icons.AddTheme"
+
+)
+
+(Space.519
+)
+
+(Butn.520
+	Disabled:	1
+	Help:	"Theme Properties//Displays the dialog box to edit properties of the active theme"
+	HelpTopic:	"Theme_Properties"
+	Update:	"View.ActiveThemesUpdate"
+	Icon:	521
+	Click:	"View.ThemeProperties"
+)
+
+(AVIcon.521
+	Name:	"Props"
+	Res:	"Icons.Props"
+
+)
+
+(Butn.522
+	Disabled:	1
+	Help:	"Edit Legend//Displays the legends of the active themes"
+	HelpTopic:	"Edit_Legend"
+	Update:	"View.ActiveThemesUpdate"
+	Icon:	523
+	Click:	"View.EditLegendClick"
+)
+
+(AVIcon.523
+	Name:	"Legend"
+	Res:	"Icons.Legend"
+
+)
+
+(Butn.524
+	Disabled:	1
+	Help:	"Open Theme Table//Opens the tables of the active themes"
+	HelpTopic:	"Open_Theme_Table"
+	Update:	"View.TabularThemesUpdate"
+	Icon:	525
+	Click:	"View.ShowTable"
+)
+
+(AVIcon.525
+	Name:	"Table"
+	Res:	"Icons.Table"
+
+)
+
+(Space.526
+)
+
+(Butn.527
+	Disabled:	1
+	Help:	"Find//Finds features in the active themes using the text you enter"
+	HelpTopic:	"Find"
+	Update:	"View.TabularThemesUpdate"
+	Icon:	528
+	Click:	"View.Find"
+)
+
+(AVIcon.528
+	Name:	"Find"
+	Res:	"Icons.Find"
+
+)
+
+(Butn.529
+	Disabled:	1
+	Help:	"Locate Address//Locates an address in the active, matchable theme"
+	HelpTopic:	"Locate_Address"
+	Update:	"View.LocateUpdate"
+	Icon:	530
+	Click:	"View.Locate"
+)
+
+(AVIcon.530
+	Name:	"AddMatch"
+	Res:	"Icons.AddMatch"
+
+)
+
+(Butn.531
+	Disabled:	1
+	Help:	"Query Builder//Displays the Query Builder to select features with a logical expression"
+	HelpTopic:	"Query_Builder"
+	Update:	"View.AttributeThemesUpdate"
+	Icon:	532
+	Click:	"View.Query"
+)
+
+(AVIcon.532
+	Name:	"QueryBuilder"
+	Res:	"Icons.QueryBuilder"
+
+)
+
+(Space.533
+)
+
+(Butn.534
+	Help:	"Zoom to Full Extent//Zooms to the extent of all themes"
+	HelpTopic:	"Zoom_to_Full_Extent"
+	Update:	"View.HasDataUpdate"
+	Icon:	535
+	Click:	"View.ZoomFullExtent"
+)
+
+(AVIcon.535
+	Name:	"ZoomView"
+	Res:	"Icons.ZoomView"
+
+)
+
+(Butn.536
+	Disabled:	1
+	Help:	"Zoom to Active Theme(s)//Zooms to the extent of active themes"
+	HelpTopic:	"Zoom_to_Active_Theme"
+	Update:	"View.ActiveThemesUpdate"
+	Icon:	537
+	Click:	"View.ZoomToThemes"
+)
+
+(AVIcon.537
+	Name:	"ZoomTheme"
+	Res:	"Icons.ZoomTheme"
+
+)
+
+(Butn.538
+	Disabled:	1
+	Help:	"Zoom to Selected//Zooms to the extent of the selected features"
+	HelpTopic:	"Zoom_to_Selected"
+	Update:	"View.SelectableThemesUpdate"
+	Icon:	539
+	Click:	"View.ZoomToSelected"
+)
+
+(AVIcon.539
+	Name:	"ZoomToSelected"
+	Res:	"Icons.ZoomToSelected"
+
+)
+
+(Butn.540
+	Help:	"Zoom In//Zooms in on the center of the display"
+	HelpTopic:	"Zoom_In"
+	Update:	"View.HasDataUpdate"
+	Icon:	541
+	Click:	"View.ZoomIn"
+)
+
+(AVIcon.541
+	Name:	"ZoomIn"
+	Res:	"Icons.ZoomIn"
+
+)
+
+(Butn.542
+	Help:	"Zoom Out//Zooms out from the center of the display"
+	HelpTopic:	"Zoom_Out"
+	Update:	"View.HasDataUpdate"
+	Icon:	543
+	Click:	"View.ZoomOut"
+)
+
+(AVIcon.543
+	Name:	"ZoomOut"
+	Res:	"Icons.ZoomOut"
+
+)
+
+(Butn.544
+	Disabled:	1
+	Help:	"Zoom to Previous Extent//Goes back to the previous extent you were viewing"
+	HelpTopic:	"Zoom_Previous"
+	Update:	"View.UndoZoomUpdate"
+	Icon:	545
+	Click:	"View.UndoZoom"
+)
+
+(AVIcon.545
+	Name:	"ZoomPrevious"
+	Res:	"Icons.ZoomPrevious"
+
+)
+
+(Space.546
+)
+
+(Butn.547
+	Disabled:	1
+	Help:	"Select Features Using Graphic//Selects features in active themes using selected graphics"
+	HelpTopic:	"Select_Features_Using_Graphic"
+	Update:	"View.SpatialSelectUpdate"
+	Icon:	548
+	Click:	"View.SpatialSelect"
+)
+
+(AVIcon.548
+	Name:	"SpatialSelect"
+	Res:	"Icons.SpatialSelect"
+
+)
+
+(Butn.549
+	Disabled:	1
+	Help:	"Clear Selected Features//Unselects the selected features of all active themes"
+	HelpTopic:	"Clear_Selected_Features"
+	Update:	"View.AttributeThemesUpdate"
+	Icon:	550
+	Click:	"View.ClearSelect"
+)
+
+(AVIcon.550
+	Name:	"SelectNone"
+	Res:	"Icons.SelectNone"
+
+)
+
+(Space.551
+)
+
+(Butn.552
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Histogram//Displays the histogram distribution of the values in a grid theme"
+	HelpTopic:	"Histogram@spatial.hlp"
+	Update:	"Spatial.HistogramUpdate"
+	Icon:	553
+	Click:	"Spatial.Histogram"
+)
+
+(AVIcon.553
+	Name:	"Histogram"
+	Res:	"Icons.Histogram"
+
+)
+
+(Space.554
+	InternalName:	"spatial"
+)
+
+(Butn.555
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Histogram//Displays the histogram distribution of the values in a grid theme"
+	HelpTopic:	"Histogram@spatial.hlp"
+	Update:	"Spatial.HistogramUpdate"
+	Icon:	556
+	Click:	"Spatial.Histogram"
+)
+
+(AVIcon.556
+	Name:	"Histogram"
+	Res:	"Icons.Histogram"
+
+)
+
+(Space.557
+	InternalName:	"spatial"
+)
+
+(Butn.558
+	Help:	"Help//Gets help about the next button, tool, or menu choice you click"
+	HelpTopic:	"Help_button"
+	Icon:	559
+	Click:	"Help.Tool"
+)
+
+(AVIcon.559
+	Name:	"HelpTool"
+	Res:	"Icons.HelpTool"
+
+)
+
+(PopupSet.560
+	Child:	561
+)
+
+(Popup.561
+	Child:	562
+	Child:	563
+	Child:	564
+	Child:	565
+	Child:	566
+	Child:	567
+	Child:	568
+	Child:	569
+	Child:	570
+	Child:	571
+	Child:	572
+	Child:	573
+	Child:	574
+	Child:	575
+	Child:	576
+	Child:	577
+	Child:	578
+	Label:	"Menu"
+)
+
+(Choice.562
+	Disabled:	1
+	Invisible:	1
+	Help:	"Deletes the last entered point on the line or polygon being drawn"
+	Update:	"View.DelLastPointUpdate"
+	Label:	"Delete Last Point"
+	Click:	"View.DeleteLastPoint"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.563
+	Help:	"Undo the last edit to features in a theme"
+	HelpTopic:	"Undo_Feature_Edit_on_a_view"
+	Update:	"View.UndoEditUpdate"
+	Label:	"Undo Feature Edit"
+	Click:	"View.UndoEdit"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.564
+	Disabled:	1
+	Help:	"Redo the last edit operation on a theme that was undone"
+	Update:	"View.RedoEditUpdate"
+	Label:	"Redo Feature Edit"
+	Click:	"View.RedoEdit"
+	Shortcut:	"Keys.None"
+)
+
+(Space.565
+)
+
+(Choice.566
+	Help:	"Turns general snapping on"
+	Update:	"View.ToggleGeneralSnapUpdate"
+	Label:	"Enable General Snapping"
+	Click:	"View.ToggleGeneralSnap"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.567
+	Help:	"Turns interactive snapping on"
+	Update:	"View.ToggleInteractiveSnapUpdate"
+	Label:	"Enable Interactive Snapping"
+	Click:	"View.ToggleInteractiveSnap"
+	Shortcut:	"Keys.None"
+)
+
+(Space.568
+)
+
+(Choice.569
+	Disabled:	1
+	Invisible:	1
+	Help:	"Snaps the next entered point to the nearest vertex within the user tolerance"
+	Update:	"View.InteractiveSnapUpdate"
+	Label:	"Snap to Vertex"
+	Click:	"View.SnapToVertex"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.570
+	Disabled:	1
+	Invisible:	1
+	Help:	"Snaps the next entered point to the nearest line segment"
+	Update:	"View.InteractiveSnapUpdate"
+	Label:	"Snap to Boundary"
+	Click:	"View.SnapToBoundary"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.571
+	Disabled:	1
+	Invisible:	1
+	Help:	"Snaps the next entered point to the nearest node common to two or more features"
+	Update:	"View.InteractiveSnapUpdate"
+	Label:	"Snap to Intersection"
+	Click:	"View.SnapToIntersection"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.572
+	Disabled:	1
+	Invisible:	1
+	Help:	"Snaps the next entered point to the nearest endpoint of an existing line"
+	Update:	"View.SnapToEndPointUpdate"
+	Label:	"Snap to Endpoint"
+	Click:	"View.SnapToEndPoint"
+	Shortcut:	"Keys.None"
+)
+
+(Space.573
+)
+
+(Choice.574
+	Help:	"Unselects the selected features in all active themes"
+	Update:	"View.AttributeThemesUpdate"
+	Label:	"Clear Selection"
+	Click:	"View.ClearSelect"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.575
+	Help:	"Zooms in at point where you click to bring up popup menu"
+	Update:	"View.HasDataUpdate"
+	Label:	"Zoom In"
+	Click:	"View.PopupZoomIn"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.576
+	Help:	"Zooms out from point where you click to bring up popup menu"
+	Update:	"View.HasDataUpdate"
+	Label:	"Zoom Out"
+	Click:	"View.PopupZoomOut"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.577
+	Help:	"Zooms to the extent of the selected features"
+	Update:	"View.SelectableThemesUpdate"
+	Label:	"Zoom to Selected"
+	Click:	"View.ZoomToSelected"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.578
+	Help:	"Centers display on point where you click to bring up popup"
+	Update:	"View.HasDataUpdate"
+	Label:	"Pan"
+	Click:	"View.PopupPan"
+	Shortcut:	"Keys.None"
+)
+
+(ToolBar.579
+	Child:	580
+	Child:	582
+	Child:	584
+	Child:	586
+	Child:	588
+	Child:	590
+	Child:	592
+	Child:	594
+	Child:	596
+	Child:	598
+	Child:	600
+	Child:	602
+	Child:	604
+	Child:	623
+	Child:	628
+	Child:	630
+)
+
+(Tool.580
+	Disabled:	1
+	Help:	"Identify//Provides information about a feature"
+	HelpTopic:	"Identify_tool"
+	Update:	"View.IdentifyUpdate"
+	Icon:	581
+	Cursor:	"Cursors.ID"
+	Apply:	"View.Identify"
+)
+
+(AVIcon.581
+	Name:	"ID"
+	Res:	"Icons.ID"
+
+)
+
+(Tool.582
+	Help:	"Pointer//Selects, moves, and resizes graphics"
+	HelpTopic:	"Pointer_tool"
+	Update:	"View.HasDataUpdate"
+	Icon:	583
+	Cursor:	"Cursors.Select"
+	Apply:	"View.Select"
+	Click:	"View.SelectTool"
+)
+
+(AVIcon.583
+	Name:	"Select"
+	Res:	"Icons.Select"
+
+)
+
+(Tool.584
+	Disabled:	1
+	Help:	"Vertex Edit//Adds, moves, and deletes vertices of features and graphics"
+	HelpTopic:	"Vertex_Edit_tool"
+	Update:	"View.SelectToEditUpdate"
+	Icon:	585
+	Cursor:	"Cursors.SelectEdit"
+	Apply:	"View.SelectToEdit"
+	Click:	"View.SelectToEditTool"
+)
+
+(AVIcon.585
+	Name:	"SelectEdit"
+	Res:	"Icons.SelectEdit"
+
+)
+
+(Tool.586
+	Disabled:	1
+	Help:	"Select Feature//Selects features in the active themes by pointing or dragging"
+	HelpTopic:	"Select_Feature_tool"
+	Update:	"View.SelectableThemesUpdate"
+	Icon:	587
+	Cursor:	"Cursors.Default"
+	Apply:	"View.SelectPoint"
+)
+
+(AVIcon.587
+	Name:	"FeatureSelect"
+	Res:	"Icons.FeatureSelect"
+
+)
+
+(Tool.588
+	Help:	"Zoom In//Zooms in at a point you click or zooms in on a rectangle you drag"
+	HelpTopic:	"Zoom_In_tool"
+	Update:	"View.HasDataUpdate"
+	Icon:	589
+	Cursor:	"Cursors.ZoomIn"
+	Apply:	"View.ZoomInTool"
+)
+
+(AVIcon.589
+	Name:	"ZoomInTool"
+	Res:	"Icons.ZoomInTool"
+
+)
+
+(Tool.590
+	Help:	"Zoom Out//Zooms out from a point you click or zooms out to include a rectangle you drag"
+	HelpTopic:	"Zoom_Out_tool"
+	Update:	"View.HasDataUpdate"
+	Icon:	591
+	Cursor:	"Cursors.ZoomOut"
+	Apply:	"View.ZoomOutTool"
+)
+
+(AVIcon.591
+	Name:	"ZoomOutTool"
+	Res:	"Icons.ZoomOutTool"
+
+)
+
+(Tool.592
+	Help:	"Pan//Drags the display in the direction you move the cursor"
+	HelpTopic:	"Pan_tool"
+	Update:	"View.HasDataUpdate"
+	Icon:	593
+	Cursor:	"Cursors.Pan"
+	Apply:	"View.Pan"
+)
+
+(AVIcon.593
+	Name:	"Pan"
+	Res:	"Icons.Pan"
+
+)
+
+(Tool.594
+	Help:	"Measure//Measures distance"
+	HelpTopic:	"Measure_tool"
+	Update:	"View.HasDataUpdate"
+	Icon:	595
+	Cursor:	"Cursors.Measure"
+	Apply:	"View.Measure"
+)
+
+(AVIcon.595
+	Name:	"Measure"
+	Res:	"Icons.Measure"
+
+)
+
+(Tool.596
+	Disabled:	1
+	Help:	"Hot Link//Follows a hot link in the active themes"
+	HelpTopic:	"Hot_Link_tool"
+	Update:	"View.HotLinkUpdate"
+	Icon:	597
+	Cursor:	"Cursors.Media"
+	Apply:	"View.HotLink"
+)
+
+(AVIcon.597
+	Name:	"Media"
+	Res:	"Icons.Media"
+
+)
+
+(Tool.598
+	Disabled:	1
+	Help:	"Area of Interest//Sets the view's Area Of Interest for library-based themes"
+	HelpTopic:	"Area_Of_Interest_tool"
+	Update:	"View.AOIToolUpdate"
+	Icon:	599
+	Cursor:	"Cursors.Default"
+	Apply:	"View.AOITool"
+)
+
+(AVIcon.599
+	Name:	"AOI"
+	Res:	"Icons.AOI"
+
+)
+
+(Tool.600
+	Disabled:	1
+	Help:	"Label//Labels a feature in the active theme with data from its table"
+	HelpTopic:	"Label_tool"
+	Update:	"View.LabelToolUpdate"
+	Icon:	601
+	Cursor:	"Cursors.Tag"
+	Apply:	"View.LabelTool"
+)
+
+(AVIcon.601
+	Name:	"Tag"
+	Res:	"Icons.Tag"
+
+)
+
+(Tool.602
+	Help:	"Text//Creates text on the display"
+	HelpTopic:	"Text_tool"
+	Update:	"View.GraphicToolUpdate"
+	Icon:	603
+	Cursor:	"Cursors.Text"
+	Apply:	"View.TextTool"
+	Click:	"SymWin.DisplayFontPanel"
+)
+
+(AVIcon.603
+	Name:	"Text"
+	Res:	"Icons.Text"
+
+)
+
+(ToolMenu.604
+	Help:	"Draw Point//Creates a point on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.PointToolUpdate"
+	Icon:	605
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.PointTool"
+	Click:	"SymWin.DisplayMarkerPanel"
+	Child:	606
+	Child:	607
+	Child:	609
+	Child:	611
+	Child:	613
+	Child:	615
+	Child:	617
+	Child:	619
+	Child:	621
+)
+
+(AVIcon.605
+	Name:	"Point"
+	Res:	"Icons.Point"
+
+)
+
+(Tool.606
+	Help:	"Draw Point//Creates a point on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.PointToolUpdate"
+	Icon:	605
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.PointTool"
+	Click:	"SymWin.DisplayMarkerPanel"
+)
+
+(Tool.607
+	Help:	"Draw Straight Line//Creates a line on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.GraphicToolUpdate"
+	Icon:	608
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.LineTool"
+	Click:	"SymWin.DisplayPenPanel"
+)
+
+(AVIcon.608
+	Name:	"SelectLine"
+	Res:	"Icons.SelectLine"
+
+)
+
+(Tool.609
+	Help:	"Draw Line//Creates a line with two or more points on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.PolyLineToolUpdate"
+	Icon:	610
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.PolyLineTool"
+	Click:	"SymWin.DisplayPenPanel"
+)
+
+(AVIcon.610
+	Name:	"Lines"
+	Res:	"Icons.Lines"
+
+)
+
+(Tool.611
+	Help:	"Draw Rectangle//Creates a rectangle on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.PolyToolUpdate"
+	Icon:	612
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.RectTool"
+	Click:	"SymWin.DisplayFillPanel"
+)
+
+(AVIcon.612
+	Name:	"Rect"
+	Res:	"Icons.Rect"
+
+)
+
+(Tool.613
+	Help:	"Draw Circle//Creates a circle on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.PolyToolUpdate"
+	Icon:	614
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.CircleTool"
+	Click:	"SymWin.DisplayFillPanel"
+)
+
+(AVIcon.614
+	Name:	"Disk"
+	Res:	"Icons.Disk"
+
+)
+
+(Tool.615
+	Help:	"Draw Polygon//Creates a polygon on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.PolyToolUpdate"
+	Icon:	616
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.PolyTool"
+	Click:	"SymWin.DisplayFillPanel"
+)
+
+(AVIcon.616
+	Name:	"Poly"
+	Res:	"Icons.Poly"
+
+)
+
+(Tool.617
+	Disabled:	1
+	Help:	"Draw Line to Split Feature//Creates a line to split line features"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.SplitLineToolUpdate"
+	Icon:	618
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.SplitTool"
+)
+
+(AVIcon.618
+	Name:	"SplitLine"
+	Res:	"Icons.SplitLine"
+
+)
+
+(Tool.619
+	Disabled:	1
+	Help:	"Draw Line to Split Polygon//Creates a line to split polygon features"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.SplitPolyToolUpdate"
+	Icon:	620
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.SplitTool"
+)
+
+(AVIcon.620
+	Name:	"SplitPoly"
+	Res:	"Icons.SplitPoly"
+
+)
+
+(Tool.621
+	Disabled:	1
+	Help:	"Draw Line to Append Polygon//Appends a new polygon adjacent to other polygons"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.AutoCompleteUpdate"
+	Icon:	622
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.AutoCompleteTool"
+)
+
+(AVIcon.622
+	Name:	"AutoComplete"
+	Res:	"Icons.AutoComplete"
+
+)
+
+(ToolMenu.623
+	Disabled:	1
+	Invisible:	1
+	Help:	"Snap//Sets the general snapping tolerance for the editable theme"
+	HelpTopic:	"Snap_tools"
+	Update:	"View.SnapToolUpdate"
+	Icon:	624
+	Cursor:	"Cursors.Default"
+	Apply:	"View.SnapTool"
+	Child:	625
+	Child:	626
+)
+
+(AVIcon.624
+	Name:	"SnapTool"
+	Res:	"Icons.SnapTool"
+
+)
+
+(Tool.625
+	Disabled:	1
+	Invisible:	1
+	Help:	"Snap//Sets the general snapping tolerance for the editable theme"
+	HelpTopic:	"Snap_tools"
+	Update:	"View.SnapToolUpdate"
+	Icon:	624
+	Cursor:	"Cursors.Default"
+	Apply:	"View.SnapTool"
+)
+
+(Tool.626
+	Disabled:	1
+	Invisible:	1
+	Help:	"Snap//Sets the interactive snapping tolerance for the editable theme"
+	HelpTopic:	"Snap_tools"
+	Update:	"View.InteractiveSnapToolUpdate"
+	Icon:	627
+	Cursor:	"Cursors.Default"
+	Apply:	"View.InteractiveSnapTool"
+)
+
+(AVIcon.627
+	Name:	"SnapFeatureTool"
+	Res:	"Icons.SnapFeatureTool"
+
+)
+
+(Tool.628
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Contour//Creates a contour based on a point you define in a view"
+	HelpTopic:	"Contour_Tool@spatial.hlp"
+	Update:	"Spatial.ContourToolUpdate"
+	Icon:	629
+	Cursor:	"Cursors.Bullseye"
+	Apply:	"Spatial.ContourTool"
+)
+
+(AVIcon.629
+	Name:	"Contour"
+	Res:	"Icons.Contour"
+
+)
+
+(Tool.630
+	InternalName:	"spatial"
+	Disabled:	1
+	Help:	"Contour//Creates a contour based on a point you define in a view"
+	HelpTopic:	"Contour_Tool@spatial.hlp"
+	Update:	"Spatial.ContourToolUpdate"
+	Icon:	631
+	Cursor:	"Cursors.Bullseye"
+	Apply:	"Spatial.ContourTool"
+)
+
+(AVIcon.631
+	Name:	"Contour"
+	Res:	"Icons.Contour"
+
+)
+
+(AVIcon.632
+	Name:	"Icon"
+	Res:	"View.Icon"
+
+)
+
+(FN.1172
+	Path:	"$HOME"
+)
+
+(TClr.1173
+	Red:	0xffff
+	Green:	0xffff
+)
+
+(AVStr.1174
+	S:	"View"
+)
+
+(AVStr.1175
+	S:	"Table"
+)
+
+(AVStr.1176
+	S:	"Chart"
+)
+
+(AVStr.1177
+	S:	"Layout"
+)
+
+(AVStr.1178
+	S:	"Script"
+)
+
+(AVStr.1179
+	S:	"Project"
+)
+
+(AVStr.1180
+	S:	"Appl"
+)
+

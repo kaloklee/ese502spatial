@@ -1,42 +1,69 @@
-function OUT = dist_wts(L,varargin)
+function W = dist_wts(L,info)
 
 %DIST_WTS computes a variety of weight matrices as functions of 
-%         pairwise distances between centroids.
+%         pairwise distances between centroids.All matrices are 
+%         row normalized.
 
-%Written by: TONY E. SMITH, 3/28/98
+%Written by: TONY E. SMITH, 3/28/98 [modified 6/1/09]
 
 %INPUTS: L = (Nx2) coordinate matrix (Xi,Yi),i=1:N
-%        'varargin'specifies the weight matrix desired. In the 
-%        following options, the equality 'varargin = a,b,c' means
-%        means that the arguments in dist_wts are (L,a,b,c).
-%   
-%         varargin = 1  yields the nearest-neighbor matrix, W, with 
+%
+%        info = structure of weight matrix specifications.
+%
+%             info.type: specifies the TYPE of weight matrix desired. 
+%                        
+%             info.type = 1  yields the nearest-neighbor matrix, W, with 
 %                       Wij > 0 denoting that j is a nearest neighbor
-%                       of i. Rows are normalized, so that there are
-%                       k nearest neighbors, each will have value 1/k)
+%                       of i. 
 %
-%         varargin = 2  yields a SYMMETRIC nearest-neighbor matrix, W,
-%                       Wij > 0 iff either i or j is a nearest neighbor 
-%                       of the other.
+%             info.type = 2  yields a SYMMETRIC nearest-neighbor matrix, W,
+%                        Wij > 0 iff either i or j is a nearest neighbor 
+%                        of the other.
 %
-%         varargin = 3,d,s  yields a matrix indicating all neighbors, j, 
-%                           within distance d of i. To include i in the 
-%                           count, write s=1 and otherwise, write s=0.
-%                           Here, Wij = 1/k if there are k such neighbors.
+%             info.type = [3,d,s]  yields a matrix indicating all neighbors, j, 
+%                              within distance d of i. To include i in the 
+%                              count, write s=1 and otherwise, write s=0.
+%                              
+%             info.type = [4,a,s]  yields an exponential gravity-model form
 %
-%         varargin = 4,a,s  yields an exponential gravity-model form
+%                              Wij = exp(-a d(ij)) 
 %
-%                           Wij = exp(-a d(ij))/SUMk(exp(-a d(ik)) 
+%                              where dij is FRACTIONAL distance with dij = 1 
+%                              for the maximum pairwise distance. To include 
+%                              the value Wii write s=1, and otherwise write s=0.
 %
-%                    where dij is FRACTIONAL distance with dij = 1 for the
-%                    maximum pairwise distance. To include the value Wii 
-%                    write s=1, and otherwise write s=0.
+%             info.type = [5,a,s]   yields an power gravity-model form
+%
+%                              Wij = d(ij)^(-a) 
+%
+%                              where dij is FRACTIONAL distance with dij = 1 
+%                              for the maximum pairwise distance. 
+%                              [NOTE: You will get a WARNING if there is at 
+%                              least more than one point has the same location.
+%                              To include the value Wii write s=1, and otherwise 
+%                              write s=0.]
+%   
+%              info.type = [6,k,b,s]  yields a double-power form
+%
+%                              Wij = [1 - (dij/b)^k]^k , dij <= b
+%                                  = 0  ,  dij > b
+%
+%                              where b is a bandwidth for the function, and
+%                              where k is a positive integer power (usually
+%                              k = 2 or higher).To include the value Wii 
+%                              write s=1, and otherwise write s=0
 %
 %
-%OUTPUTS: OUT{1} = (NxN) weight matrix (in sparse form) for the option 
+%          info.norm: (optional) normalization. Default is NO normalization
+%
+%              info.norm = 1  if row normalization is desired
+%
+%              info.norm = 2  if max-eigenvalue normalization is desired
+%
+%
+% OUTPUT: W = (NxN) weight matrix (in sparse form) for the option 
 %                   specified.
-%         OUT{2} = (Nx2) matrix of (ordered)nonzero point pairs
-%                   [useful for certain types of analyses]
+
 
 N = length(L(:,1)) ;
 
@@ -44,9 +71,10 @@ D = distance_mat(L);  %Make distance matrix
 
 u = ones(N,1); %Unit column vector
 
-W = zeros(N) ;
+W = sparse(N,N) ;
 
-if varargin{1} == 1
+if info.type == 1
+    
    
    D = D + diag(D*u); %Eliminate diagonal elements as n-neighbors.   
     
@@ -54,14 +82,12 @@ if varargin{1} == 1
                          %neighbors are now exactly the zero elements).
    
    D = spones(sparse(D + eye(N))); %Converts all nonzero elements to ones
-   										  %(adding Identity matrix preserves the
+   								   %(adding Identity matrix preserves the
                                    %dimension of the sparse matrix). 
    
-   D = u*u' - D ; %Leaves ones in exactly the n-neighbor positions.
-        
-   D = inv(diag(D*u)) * D ; %Row normalizes D
-   
-elseif varargin{1} == 2
+   W = sparse(u*u' - D) ; %Leaves ones in exactly the n-neighbor positions.        
+    
+elseif info.type == 2
    
    D = D + diag(D*u); %Eliminate diagonal elements as n-neighbors.   
     
@@ -69,22 +95,25 @@ elseif varargin{1} == 2
                          %neighbors are now exactly the zero elements).
    
    D = spones(sparse(D + eye(N))); %Converts all nonzero elements to ones
-   										  %(adding Identity matrix preserves the
+   								   %(adding Identity matrix preserves the
                                    %dimension of the sparse matrix). 
    
-   D = u*u' - D ; %Leaves ones in exactly the n-neighbor positions.
+   D = sparse(u*u' - D) ; %Leaves ones in exactly the n-neighbor positions.
    
-   D = max(D,D') ; %SYMMETRIZES the matrix D so Dij = 1 iff either i or j
-                   %is a nearest neighbor of the other.
-        
-   D = inv(diag(D*u)) * D ; %Row normalizes D
-   
+   W = max(D,D') ; %SYMMETRIZES the matrix D so Dij = 1 iff either i or j
+                   %is a nearest neighbor of the other. 
 
-elseif varargin{1} == 3
+elseif info.type(1) == 3
+    
+   if length(info.type) ~= 3
+    
+    error('MUST HAVE FULL INFORMATION FOR TYPE 3');
+    
+    end
    
-   d = varargin{2} ;
+   d = info.type(2) ;
    
-   s = varargin{3} ;
+   s = info.type(3) ;
    
    if s == 0
       
@@ -96,55 +125,131 @@ elseif varargin{1} == 3
    
    D = spones(sparse(D)); %sets all undesired points to one.
    
-   D = u*u' - D ; %Leaves ones in exactly the d-neighbor positions.
+   W = sparse(u*u' - D); %Leaves ones in exactly the d-neighbor positions.   
+    
    
-   for i = 1:N
-      
-      if max(D(i,:)) > 0
-         
-         D(i,:)  = D(i,:)/(D(i,:)*u) ; %Normalize all nonzero rows
-         
-      end
-      
-   end
+elseif info.type(1) == 4  
+    
+    if length(info.type) ~= 3
+    
+    error('MUST HAVE FULL INFORMATION FOR TYPE 4');
+    
+    end
    
-else % Assumed here that varargin{1}= 4
+   a = info.type(2) ;
    
-   a = varargin{2} ;
-   
-   s = varargin{3} ;
+   s = info.type(3) ;
    
    d = max(max(D)) ;
    
-   D = exp(-(a/d)*D) ;
+   W = exp(-(a/d)*D) ;
    
    if s == 0
       
-      D = D - diag(diag(D)) ;
+      W = W - diag(diag(W)) ;
+      
+   end   
+   
+     
+elseif info.type(1) == 5
+    
+    if length(info.type) ~= 3
+    
+    error('MUST HAVE FULL INFORMATION FOR TYPE 5');
+    
+    end
+    
+    a = info.type(2) ;
+    
+    s = info.type(3);
+
+    n = size(D,1);
+
+    D = D/max(max(D)) + eye(n);
+
+    D = D.^(-a) ;  
+
+    if isinf(max(max(D)))
+
+       error('ONE OR MORE DISTANCES IS ZERO');
+
+    end
+
+   if s == 0
+      
+      W = D - diag(diag(D)) ; % Remove diagonal elements
+      
+   end   
+    
+else % assumes info.type(1) == 6
+    
+    if length(info.type) ~= 4
+    
+    error('MUST HAVE FULL INFORMATION FOR TYPE 6');
+    
+    end
+    
+    k = info.type(2);
+    
+    b = info.type(3);
+    
+    s = info.type(4);
+    
+    d = max(max(D));
+
+    d_pos = min(min(D + d*eye(N)));  %calculates min positive distance  
+
+    if b < d_pos        
+
+        error(['BANDWIDTH MUST EXCEED SMALLEST POSITIVE DISTANCE = ',num2str(d_pos)]);
+
+    end
+
+    U = ones(N); %Unit column vector
+
+    W = (U - (D/b).^k).^k;
+
+    Z = (D <= b);
+
+    W = sparse(W.*Z); %makes all wij's with dij > b equal to zero.
+    
+    if s == 0
+      
+      W = W - diag(diag(W)) ; % Remove diagonal elements
       
    end
-   
-   D = inv(diag(D*u)) * D ; %Row normalizes D
-   
+     
 end
 
-if varargin{1} == 4
-   
-   OUT{1} = D ;
-   
-   OUT{2} = [] ;
-   
-else
-   
-   OUT{1} = sparse(D) ;
-   
-   [x,y,z] = find(D) ;
-   
-   DD(:,1) = x ;
-   DD(:,2) = y ;
-   
-   OUT{2} = sortrows(DD);
-   
-end
 
+% Finally, normalize if desired
+
+if isfield(info,'norm');
+       
+       if info.norm == 1
+           
+           W = row_norm(W) ; %Row normalizes D
+           
+       elseif info.norm == 2 
+           
+           W = sparse(W);
+           
+           if isinf(max(max(W)))
+               
+               error('W has one or more infinite elements');
+               
+           else % The following version of eigs SILENTLY computes
+                % the largest eigenvalue of W
+               
+               options.disp = 0; 
+               
+               max_eig = abs(max(eigs(W,1,'lm',options)));
+              
+               W = W/max_eig;
+              
+           end
+           
+       end
+       
+   end  
 

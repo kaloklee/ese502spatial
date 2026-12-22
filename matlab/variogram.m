@@ -13,6 +13,8 @@ function [DAT,maxdist,bin_size,bin_last] = variogram(M,opts);
 %                             to be considered. (Default = Dmax/2)
 %              opts.binmax = maximum number of bins to be used.
 %                            (Default = 100)
+%              opts.binsize = min points per bin (Default =30)
+
 %
 %OUTPUTS: DAT = (bX2)-matrix with OUT(i)=(Di,Vi),i=1:b
 %                Li = lag distance value for bin i
@@ -70,6 +72,8 @@ dist_flag = 0;
 
 bin_flag = 0;
 
+size_flag = 0;
+
 if nargin == 2 % parse user input options
     
     fields = fieldnames(opts);
@@ -84,7 +88,11 @@ if nargin == 2 % parse user input options
             
         elseif strcmp(fields{i},'binmax')
             
-            bin_flag = 1;           
+            bin_flag = 1; 
+            
+        elseif strcmp(fields{i},'binsize')
+            
+            size_flag = 1;
         
         end;
         
@@ -118,6 +126,14 @@ else
     
 end
 
+if size_flag == 1;
+    
+    ptnum = opts.binsize;
+    
+else ptnum = 30;
+    
+end
+
 % Check maxdist
    
 if Dmin >= maxdist 
@@ -141,15 +157,15 @@ n0_S = sum(S(:,3) <= maxdist); %Number of distances <= maxdist
 
 bin_size = ceil(n0_S/binmax);
 
-if bin_size >= 30 % Binmax constraint is in effect
+if bin_size >= ptnum % Binmax constraint is in effect
     
     N = bin_size*binmax;
     
     bin_num = binmax;
     
-else % must use 30 in each bin
+else % must use  in each bin
     
-    bin_size = 30;
+    bin_size = ptnum;
     
     bin_num = ceil(n0_S/bin_size);
     

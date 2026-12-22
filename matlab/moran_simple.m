@@ -1,6 +1,6 @@
 function [I,z,P] = moran_simple(y,W)
 
-%MORAN_SIMPLE is the special case of MORAN.m with X = ones(n,1).
+%MORAN_SIMPLE is the special case of MORAN_TEST.m with X = ones(n,1).
 
 %Written by: TONY E. SMITH, 4/09/2011
 

@@ -31,6 +31,7 @@ function OUT = polyform(X)
 %            Fk  Lk]
 %            where, for example, [F1 L1] = [2 n1+1]
 
+dbstop if error;
 
 n = length(X(:,1)) ;
 

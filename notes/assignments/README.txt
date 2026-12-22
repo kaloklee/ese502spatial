@@ -1,0 +1,3 @@
+Those of you who took Eugene's course last semester will know that when he was my TA, he wrote a marvelous set of "crib notes" for each assignment. I am distributing his notes for the first two assignments to all of you. But please be aware (as I state at the beginning of the notes) that these are NOT meant to be an outline that you follow mechanically in doing the assignments. Rather they offer you a set of suggestions, or a checklist of things you might want to think about in your writeup. Think about how YOU might best present the main ideas to the reader. 
+
+Finally, I am giving you only notes for the first two assignments in order to "wean" you from this mental crutch. By Assignment 3 you should be able to construct your OWN organizational notes for each study. 

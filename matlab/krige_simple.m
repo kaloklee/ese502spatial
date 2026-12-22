@@ -34,19 +34,11 @@ V = M(:,3) ;
 
 D = distance_mat(M(:,1:2)) ;
 
-C = p(2)*U*U' - spher_mat(p,D) ;
+C = p(2)*U*U' - spher_mat(p,D) + (p(3)*eye(n)) ;
 
 clear('D');
 
-%Correct C on diagonal (where nugget effect appears)
-
-C = C + (p(3)*eye(n)) ;
-
-A = chol(C)';
-        
-AA = A\eye(n) ; 
-
-mu = AA*U\AA*V ; % same as (U'*inv(C)*V)/(U'*inv(C)*U) ;
+mu = mean(V) ; % same as (U'*inv(C)*V)/(U'*inv(C)*U) ;
 
 
 %Compute Kriged Values

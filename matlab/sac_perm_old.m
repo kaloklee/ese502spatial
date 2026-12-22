@@ -3,24 +3,22 @@ function DAT = sac_perm(z,W,n)
 %SAC_PERM performs a random-permutation test of Spatial 
 %Autocorrelation (SAC) for a given set of residuals
 %using Moran's I as well as the least-squares estimate 
-%of rho, the product-moment correlation statistic, r,
-%and the spatial Durbin-Watson statistic, d.
+%of rho, and the product-moment correlation statistic, r.
 
 
-%Written by: TONY E. SMITH, 5/19/00
+%Written by: TONY E. SMITH, 5/19/00 [modified 4/02/08]
 
 %INPUTS: (i)    z = Nx1 vector of data values for test
-%        (ii)   W = NxN weight matrix of spatial relations
-%                   (assumed to be ROW STANDARDIZED)
+%        (ii)   W = NxN weight matrix of spatial relations%                  
 %        (iii)  n = number of simulations to be run
 %
-%OUTPUT: DAT = (n+1,4)-matrix of index values. 
+%OUTPUT: DAT = (n+1,3)-matrix of index values. 
 %              (i)  First row contains actual values based on z.
 %              (ii) Last n rows contain the random-sample values 
 
 %SCREEN OUTPUTS: (1) Table showing the range (MIN,MAX) of random sample 
-%                    values for each of the four indices (I, rho, r, D-W). 
-%                (2) Table of actual (I, rho, r, D-W) values for data
+%                    values for each of the four indices (I, rho, r). 
+%                (2) Table of actual (I, rho, r) values for data
 %                    listing significance (P-value) for each index.
 %                    Low values of "SIG" indicate the presence of 
 %                    significant spatial autocorrelation.
@@ -39,6 +37,12 @@ u = ones(N,1);
 
 z = z - mean(z)*u;  %Put z in deviation form 
 
+DAT = zeros(n+1,3);
+
+if ~issparse(W)
+    W = sparse(W);  % Be sure W is sparse
+end
+
 %Compute Initial Stats
 
 I0 = (z'*W*z)/(z'*z) ;
@@ -47,11 +51,9 @@ rho_0 = (z'*W*z)/(z'*W'*W*z) ;
 
 r_0 = (z'*W*z)/(norm(z)*norm(W*z)) ;
 
-d_0 = (norm(z - W*z)/norm(z))^2 ;
+Cnt = zeros(3,1); %vector of counts
 
-Cnt = zeros(4,1); %vector of counts
-
-v = [I0,rho_0,r_0,d_0]' ;
+v = [I0,rho_0,r_0]' ;
 
 DAT(1,:) = v';
 
@@ -64,19 +66,23 @@ for i = 1:n
    
    %Compute random permutation of locations
    
-   P = randperm(N); %MatLab Routine
+   % P = randperm(N); %MatLab Routine
    
+   R = rand(N,1);
+    
+   [~,P] = sort(R);  % Train's trick
+   
+   zi = z(P);
+    
    %Compute Stats
    
-   I = (z(P)'*W*z(P))/(z(P)'*z(P)) ;
+   I = (zi'*W*zi)/(zi'*zi) ;
    
-   rho = (z(P)'*W*z(P))/(z(P)'*W'*W*z(P)) ;
+   rho = (zi'*W*zi)/(zi'*W'*W*zi) ;
 
-   r = (z(P)'*W*z(P))/(norm(z(P))*norm(W*z(P))) ;
-
-   d = (norm(z(P) - W*z(P))/norm(z(P)))^2 ;
-   
-   DAT(i+1,:) = [I,rho,r,d];
+   r = (zi'*W*zi)/(norm(zi)*norm(W*zi)) ;
+    
+   DAT(i+1,:) = [I,rho,r];
    
    if I > I0  %compare Moran values
        
@@ -108,16 +114,6 @@ for i = 1:n
        
    end
    
-   if d < d_0  %compare Durbin-Watson values
-       
-       Cnt(4) = Cnt(4) + 1;
-       
-   elseif d == d_0
-           
-       Cnt(4) = Cnt(4) + .5;
-       
-   end   
-   
    waitbar(i/n)
    
 end %end for
@@ -128,7 +124,7 @@ close(h)
 
 P_vals = (Cnt+1)/(n+1); %add one to Cnt [so Cnt(i)=0 yields Pi = 1/(n+1)]
 
-C = zeros(4,2);
+C = zeros(3,2);
 
 C(:,1) = DAT(1,:)';
 
@@ -144,7 +140,7 @@ MIN = min(M);
    
 %Make Value-Range Display
    
-info.cnames = strvcat('Moran','rho','corr','D-W');
+info.cnames = strvcat('Moran','rho','corr');
 info.rnames = strvcat('INDEX','MAX','MIN');
   
 mat(1,:) = MAX;
@@ -158,7 +154,7 @@ mprint_new(mat,info) %Display Regression Results
 
 %Make Table of Results
 
-info.rnames = strvcat('INDEX','Moran','rho','corr','D-W');
+info.rnames = strvcat('INDEX','Moran','rho','corr');
 info.cnames = strvcat('VALUE','SIGNIF');
   
 disp(' ');

@@ -151,7 +151,7 @@ for i = 1:N
    
    Z = U(K) ;
    
-   KRIGE(i) = mu + (c' + ((1 - Z'*CC*c)/(Z'*CC*Z)))*CC*RES(K) ;     
+   KRIGE(i) = mu + c'*CC*RES(K);  
      
    ERR_VAR = p(2) - c'*CC*c + ((1 - Z'*CC*c)^2)/(Z'*CC*Z) ;
    

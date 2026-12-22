@@ -1,0 +1,527 @@
+/3.0
+(ODB.1
+	FirstRootClassName:	"Project"
+	Roots:	2
+	Version:	30
+)
+
+(Project.2
+	Name:	"volcanos.apr"
+	CreationDate:	"Sunday, December 31, 2000 06:30:56"
+	GUIName:	"Project"
+	Win:	3
+	CSMgr:	4
+	VisGUIWidth:	70
+	Doc:	5
+	ActiveDoc:	5
+	Buttons:	72
+	Buttons:	73
+	Buttons:	74
+	Scripts:	75
+	WorkDir:	831
+	WinX:	11
+	WinY:	4
+	WinW:	623
+	WinH:	472
+	SerialNumber:	"709891110684"
+	SelColor:	832
+	GUINames:	833
+	GUINames:	834
+	GUINames:	835
+	GUINames:	836
+	GUINames:	837
+	GUINames:	838
+	GUINames:	839
+)
+
+(DocWin.3
+	Owner:	2
+	Open:	1
+	X:	5
+	Y:	5
+	W:	243
+	H:	318
+)
+
+(CSMgr.4
+)
+
+(View.5
+	Name:	"Volcano Locations "
+	CreationDate:	"Sunday, December 31, 2000 06:31:00"
+	GUIName:	"View"
+	Win:	6
+	CSMgr:	7
+	Graphics:	8
+	Theme:	15
+	Theme:	45
+	Dpy:	9
+	TOCWidth:	150
+)
+
+(DocWin.6
+	Owner:	5
+	Open:	1
+	X:	-4
+	Y:	-4
+	W:	625
+	H:	368
+)
+
+(CSMgr.7
+)
+
+(GList.8
+	Dpy:	9
+	FormatNumb:	14
+)
+
+(MapDpy.9
+	Left:	136.54999999999990
+	Bottom:	577.19999999999982
+	Top:	4422.80000000000020
+	Right:	2940.45000000000030
+	Scale:	10
+	FrameTop:	3.50000000000000
+	FrameRight:	4.79166666666667
+	PageDpy:	11
+	FitToPage:	1
+	MouseLoc:	13
+)
+
+(Numb.10
+	N:	0.00091013105887
+)
+
+(PageDpy.11
+	Top:	3.50000000000000
+	Right:	4.79166666666667
+	ReportUnits:	1
+	Units:	1
+	Scale:	12
+	ZoomRight:	4.79166666666667
+	ZoomTop:	3.50000000000000
+	GridSpacingX:	0.25000000000000
+	GridSpacingY:	0.25000000000000
+)
+
+(Numb.12
+	N:	96.00000000000000
+)
+
+(PointD.13
+	x:	-842.10952380952403
+	y:	4411.35476190476220
+)
+
+(Numb.14
+)
+
+(FTheme.15
+	Name:	"Volcano_pts.shp"
+	Source:	16
+	Flags:	0x06
+	Legend:	27
+	Threshold:	42
+	View:	5
+	GSet:	43
+	LegEditScript:	"View.EditLegend"
+	TxPos:	44
+)
+
+(ShpSrc.16
+	Name:	17
+	FTab:	19
+)
+
+(SrcName.17
+	FileName:	18
+	Name:	"volcano_pts.shp"
+	SubName:	"Point"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.18
+	Path:	"d:/sys502/arcview/projects/volcanos/volcano_pts.shp"
+)
+
+(FTab.19
+	Name:	"volcano_pts.dbf"
+	BTab:	20
+	Fields:	25
+	Fields:	21
+	Fields:	22
+	Fields:	23
+	SelBits:	26
+	FSrc:	16
+)
+
+(dBASE.20
+	Name:	"volcano_pts.dbf"
+	Fields:	21
+	Fields:	22
+	Fields:	23
+	FileName:	24
+)
+
+(Field.21
+	Name:	"X"
+	Btab:	20
+	Alias:	"X"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.22
+	Name:	"Y"
+	Btab:	20
+	Alias:	"Y"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.23
+	Name:	"Join"
+	Btab:	20
+	Alias:	"Join"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.24
+	Path:	"d:/sys502/arcview/projects/volcanos/volcano_pts.dbf"
+)
+
+(Field.25
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	17
+	Order:	-1
+)
+
+(Bitmap.26
+	NumBits:	120
+
+)
+
+(Legend.27
+	LegType:	0x01
+	ClassType:	0x03
+	Symbols:	28
+	Class:	36
+	StdDevs:	1.00000000000000
+	NullSym:	37
+	NullValues:	40
+	StatValues:	41
+	Precision:	-3
+)
+
+(SymList.28
+	Child:	29
+)
+
+(BMkSym.29
+	Color:	30
+	BgColor:	31
+	Font:	32
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.30
+	Red:	0x75a
+	Green:	0xc73
+	Blue:	0xde39
+)
+
+(TClr.31
+	Name:	"Transparent"
+)
+
+(NFont.32
+	Family:	33
+	Name:	34
+	Style:	35
+	Weight:	1
+	Wideness:	1
+)
+
+(AVStr.33
+	S:	"ESRI Geometric Symbols"
+)
+
+(AVStr.34
+	S:	"ESRI Geometric Symbols"
+)
+
+(AVStr.35
+	S:	"Normal"
+)
+
+(LClass.36
+	IsText:	1
+	Precision:	-3
+)
+
+(BMkSym.37
+	Color:	38
+	BgColor:	39
+	Font:	32
+	Size:	8.00000000000000
+	Pattern:	35
+	Angle:	360.00000000000000
+)
+
+(TClr.38
+	Name:	"Transparent"
+)
+
+(TClr.39
+	Name:	"Transparent"
+)
+
+(NameDict.40
+)
+
+(NameDict.41
+)
+
+(Thresh.42
+)
+
+(GSet.43
+)
+
+(TxPosPt.44
+	HAlign:	4
+	VAlign:	3
+)
+
+(FTheme.45
+	Name:	"Uganda_bnd.shp"
+	Source:	46
+	Flags:	0x07
+	Legend:	56
+	Threshold:	69
+	View:	5
+	GSet:	70
+	LegEditScript:	"View.EditLegend"
+	TxPos:	71
+)
+
+(ShpSrc.46
+	Name:	47
+	FTab:	49
+)
+
+(SrcName.47
+	FileName:	48
+	Name:	"uganda_bnd.shp"
+	SubName:	"Polygon"
+	OwnerClass:	"ShpSrc"
+)
+
+(FN.48
+	Path:	"d:/sys502/arcview/projects/volcanos/uganda_bnd.shp"
+)
+
+(FTab.49
+	Name:	"uganda_bnd.dbf"
+	BTab:	50
+	Fields:	54
+	Fields:	51
+	Fields:	52
+	SelBits:	55
+	FSrc:	46
+)
+
+(dBASE.50
+	Name:	"uganda_bnd.dbf"
+	Fields:	51
+	Fields:	52
+	FileName:	53
+)
+
+(Field.51
+	Name:	"Area"
+	Btab:	50
+	Alias:	"Area"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(Field.52
+	Name:	"Perimeter"
+	Btab:	50
+	Alias:	"Perimeter"
+	Visible:	1
+	Type:	9
+	Order:	-1
+)
+
+(FN.53
+	Path:	"d:/sys502/arcview/projects/volcanos/uganda_bnd.dbf"
+)
+
+(Field.54
+	Name:	"Shape"
+	Alias:	"Shape"
+	Visible:	1
+	Type:	19
+	Order:	-1
+)
+
+(Bitmap.55
+	NumBits:	1
+
+)
+
+(Legend.56
+	SymType:	0x02
+	LegType:	0x01
+	ClassType:	0x03
+	Symbols:	57
+	Class:	62
+	StdDevs:	1.00000000000000
+	NullSym:	63
+	NullValues:	67
+	StatValues:	68
+	Precision:	-3
+)
+
+(SymList.57
+	Child:	58
+)
+
+(BShSym.58
+	Color:	59
+	Outline:	1
+	OutlineColor:	60
+	OutlineWidth:	0.10000000000000
+	BgColor:	61
+)
+
+(TClr.59
+	Green:	0xffff
+)
+
+(TClr.60
+)
+
+(TClr.61
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(LClass.62
+	IsText:	1
+	Precision:	-3
+)
+
+(BShSym.63
+	Color:	64
+	Outline:	1
+	OutlineColor:	65
+	OutlineWidth:	0.10000000000000
+	BgColor:	66
+)
+
+(TClr.64
+	Name:	"Transparent"
+)
+
+(TClr.65
+	Name:	"Transparent"
+)
+
+(TClr.66
+	Red:	0xffff
+	Green:	0xffff
+	Blue:	0xffff
+)
+
+(NameDict.67
+)
+
+(NameDict.68
+)
+
+(Thresh.69
+)
+
+(GSet.70
+)
+
+(TxPosPly.71
+	HAlign:	3
+	VAlign:	3
+)
+
+(LButn.72
+	HelpTopic:	"New_button"
+	Update:	"Doc.NewUpdate"
+	Label:	"&New"
+	Click:	"View.New"
+)
+
+(LButn.73
+	HelpTopic:	"Open_button"
+	Update:	"Doc.OpenUpdate"
+	Label:	"&Open"
+	Click:	"Doc.Open"
+)
+
+(LButn.74
+	HelpTopic:	"Print_button"
+	Update:	"Doc.ActionUpdate"
+	Label:	"P&rint"
+	Click:	"Doc.Action"
+)
+
+(NameDict.75
+)
+
+(FN.831
+	Path:	"$HOME"
+)
+
+(TClr.832
+	Red:	0xffff
+	Green:	0xffff
+)
+
+(AVStr.833
+	S:	"View"
+)
+
+(AVStr.834
+	S:	"Table"
+)
+
+(AVStr.835
+	S:	"Chart"
+)
+
+(AVStr.836
+	S:	"Layout"
+)
+
+(AVStr.837
+	S:	"Script"
+)
+
+(AVStr.838
+	S:	"Project"
+)
+
+(AVStr.839
+	S:	"Appl"
+)
+

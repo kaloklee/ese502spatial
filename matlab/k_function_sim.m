@@ -41,7 +41,7 @@ end
 
 %Raw Count of Points
 
-C = count(loc,b,Dmax);
+C = count_k(loc,b,Dmax);
 
 C = C'; 
 
@@ -78,7 +78,7 @@ for i = 1:sims
    
    %Raw Count of Points
 
-	C = count(loc,b,Dmax);
+	C = count_k(loc,b,Dmax);
 
 	C = C';
 

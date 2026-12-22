@@ -42,8 +42,6 @@ function results = ols_ts(y,X,info);
 %        results.rho_hat = estimate of autocorrelation
 %        results.dw   = Durbin-Watson pval
 
-dbstop if error;
-
 
 [n k] = size(X);
 

@@ -36,8 +36,6 @@ if max(k,N)==k
 end
 
 
-p = k + 3 ;
-
 for i = 1:N
    
    D = sqrt( (L(i,1)-L(:,1)).^2 + (L(i,2) - L(:,2)).^2 ); %distances to i

@@ -1,4 +1,4 @@
-function var_plot(DAT)
+function var_plot_bold(DAT)
 
 %VAR_PLOT uses the output of VAR_SPHER to plot the empirical 
 %variogram and spherical fit.

@@ -1,4 +1,4 @@
-function DAT = sac_perm(z,W,n)
+function DAT = sac_perm(z,W,N);
 
 %SAC_PERM performs a random-permutation test of Spatial 
 %Autocorrelation (SAC) for a given set of residuals
@@ -6,14 +6,13 @@ function DAT = sac_perm(z,W,n)
 %of rho, and the product-moment correlation statistic, r.
 
 
-%Written by: TONY E. SMITH, 5/19/00 [modified 4/02/08]
+%Written by: TONY E. SMITH, 5/19/00 [modified 4/02/08, 3/03/14]
 
-%INPUTS: (i)    z = Nx1 vector of data values for test
-%        (ii)   W = NxN weight matrix of spatial relations
-%                   (assumed to be ROW STANDARDIZED)
-%        (iii)  n = number of simulations to be run
+%INPUTS: (i)    z = nx1 vector of data values for test
+%        (ii)   W = nxn weight matrix of spatial relations                  
+%        (iii)  N = number of simulations to be run
 %
-%OUTPUT: DAT = (n+1,3)-matrix of index values. 
+%OUTPUT: DAT = (N+1,3)-matrix of index values. 
 %              (i)  First row contains actual values based on z.
 %              (ii) Last n rows contain the random-sample values 
 
@@ -32,13 +31,13 @@ function DAT = sac_perm(z,W,n)
 %       ranking of the observed value in the middle of all tied values  
 
 
-N = length(z);
+n = length(z);
 
-u = ones(N,1);
+u = ones(n,1);
 
 z = z - mean(z)*u;  %Put z in deviation form 
 
-DAT = zeros(n+1,3);
+DAT = zeros(N+1,3);
 
 if ~issparse(W)
     W = sparse(W);  % Be sure W is sparse
@@ -46,15 +45,19 @@ end
 
 %Compute Initial Stats
 
-I0 = (z'*W*z)/(z'*z) ;
+c = n/sum(sum(W));
 
-rho_0 = (z'*W*z)/(z'*W'*W*z) ;
+W = c*W;  % standardize W
+
+I0 = (z'*W*z)/(z'*z) ;
 
 r_0 = (z'*W*z)/(norm(z)*norm(W*z)) ;
 
+rho_0 = (z'*W*z)/(z'*W'*W*z) ;
+
 Cnt = zeros(3,1); %vector of counts
 
-v = [I0,rho_0,r_0]' ;
+v = [I0,r_0,rho_0]' ;
 
 DAT(1,:) = v';
 
@@ -63,13 +66,13 @@ DAT(1,:) = v';
 
 h = waitbar(0,'Start Simulations...');
 
-for i = 1:n
+for i = 1:N
    
    %Compute random permutation of locations
    
    % P = randperm(N); %MatLab Routine
    
-   R = rand(N,1);
+   R = rand(n,1);
     
    [~,P] = sort(R);  % Train's trick
    
@@ -79,11 +82,11 @@ for i = 1:n
    
    I = (zi'*W*zi)/(zi'*zi) ;
    
-   rho = (zi'*W*zi)/(zi'*W'*W*zi) ;
-
    r = (zi'*W*zi)/(norm(zi)*norm(W*zi)) ;
+   
+   rho = (zi'*W*zi)/(zi'*W'*W*zi) ;
     
-   DAT(i+1,:) = [I,rho,r];
+   DAT(i+1,:) = [I,r,rho];
    
    if I > I0  %compare Moran values
        
@@ -95,27 +98,28 @@ for i = 1:n
        
    end
     
-   if rho > rho_0  %compare rho values
+             
+   if r > r_0  %compare correlation values
        
        Cnt(2) = Cnt(2) + 1;
        
-   elseif rho == rho_0
+   elseif r == r_0
            
        Cnt(2) = Cnt(2) + .5;
-       
+              
    end
-           
-   if r > r_0  %compare correlation values
+   
+   if rho > rho_0  %compare rho values
        
        Cnt(3) = Cnt(3) + 1;
        
-   elseif r == r_0
+   elseif rho == rho_0
            
        Cnt(3) = Cnt(3) + .5;
        
    end
    
-   waitbar(i/n)
+   waitbar(i/N)
    
 end %end for
 
@@ -123,7 +127,7 @@ close(h)
 
 %Construct P-value
 
-P_vals = (Cnt+1)/(n+1); %add one to Cnt [so Cnt(i)=0 yields Pi = 1/(n+1)]
+P_vals = (Cnt+1)/(N+1); %add one to Cnt [so Cnt(i)=0 yields Pi = 1/(N+1)]
 
 C = zeros(3,2);
 
@@ -133,7 +137,7 @@ C(:,2) = P_vals;
    
 %MAKE SCREEN OUTPUT
 
-M = DAT(2:n+1,:);
+M = DAT(2:N+1,:);
 
 MAX = max(M); 
    
@@ -141,7 +145,7 @@ MIN = min(M);
    
 %Make Value-Range Display
    
-info.cnames = strvcat('Moran','rho','corr');
+info.cnames = strvcat('Moran','corr','rho');
 info.rnames = strvcat('INDEX','MAX','MIN');
   
 mat(1,:) = MAX;
@@ -155,7 +159,7 @@ mprint_new(mat,info) %Display Regression Results
 
 %Make Table of Results
 
-info.rnames = strvcat('INDEX','Moran','rho','corr');
+info.rnames = strvcat('INDEX','Moran','corr','rho');
 info.cnames = strvcat('VALUE','SIGNIF');
   
 disp(' ');

@@ -35,7 +35,7 @@ end
 
 %Raw Count of Points
 
-C = count(loc,b,Dmax);
+C = count_k(loc,b,Dmax);
 
 
 %Normalize Counts

@@ -13,4 +13,4 @@ W = full( sprand(n,n,.2) );
 
 W = W - diag(diag(W));
 
-isreal(eig(W))
+isreal(eig(W));
