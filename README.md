@@ -6,7 +6,7 @@ This repository was created with Prof. Smith's permission to preserve these cour
 
 ## Attribution & References
 
-All original MATLAB routines, accompanying datasets, and lecture notes are the work of **Prof. Tony E. Smith** (University of Pennsylvania):
+All original MATLAB routines, accompanying datasets, and lecture notes are the work of **Prof. Tony E. Smith** (University of Pennsylvania), who authored the entire *Notebook on Spatial Data Analysis* and all of its accompanying MATLAB programs himself and generously made them freely available to his students and to the broader research community. Preserving and sharing decades of rigorous scholarship and teaching materials in this way is a truly generous gift from an extraordinary educator.
 
 - **Prof. Tony E. Smith's Homepage:** https://www.engineering.upenn.edu/~tesmith/
 - ***Notebook on Spatial Data Analysis* (Online Lecture Notes):** https://www.engineering.upenn.edu/~tesmith/NOTEBOOK/index.html
